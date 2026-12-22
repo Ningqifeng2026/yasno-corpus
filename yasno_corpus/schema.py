@@ -7,7 +7,7 @@
 
 from __future__ import annotations
 
-VERSION = "1.10.0"
+VERSION = "1.11.0"
 CORPUS_NAME = "Yasno ru-zh corpus"
 CORPUS_URL = "https://github.com/Ningqifeng2026/yasno-corpus"
 DATA_LICENSE = "CC-BY-4.0"

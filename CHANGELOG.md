@@ -2,6 +2,21 @@
 
 本项目遵循「数据版本 + 代码同仓」的简单约定，`schema.VERSION` 与 `pyproject.toml` 的版本号保持一致。
 
+## v1.11.0 — 2026-12-22
+
+**新增导出器：`yasno_corpus.export` / 控制台命令 `yasno-export` —— 语料表导出 Anki 可导入 TSV 或通用 CSV；数据本身（3555 词库 / 180 专名 / 1000 术语 / 500 借词 / 250 句 / 600 评测）不变。**
+
+- **`yasno_corpus/export.py` + `pyproject.toml` 入口 `yasno-export`**：
+  - `--format anki`（仅 `--table lexicon`）：Anki「文本文件」导入格式，带 5 行头 `#separator:tab` / `#html:true` / `#notetype:Basic` / `#deck:Yasno::词库` / `#tags column:3`；
+    正面 = 带重音的词形（`apply_stress`）+ 词性 / 性 / 体小字提示；背面 = 中文释义 + 性 + 体（含对应体）+ 备注 + 例句（俄 / 中）+ 出处；标签 = `yasno-lexicon <难度> <领域> <词性>`；`--deck` 可自定义牌组名，`--no-examples` 去掉例句。
+  - `--format csv`（全部 6 张表）：UTF-8 带 BOM（写文件默认开启，Excel 双击不乱码），`lexicon` 表比 TSV 多一列 `stressed`（带重音符的词形）；CRLF 行尾，标准 CSV 引号转义。
+  - 过滤：`--levels A1,A2` / `--domains daily,travel` / `--pos noun,verb`（值必须合法；对没有该列的表使用过滤 → 退出码 2）；`--out FILE`（缺省写标准输出）、`--json`（只输出 `{format,table,rows,out}` 统计）。
+  - 退出码：0 成功 · 2 参数 / 过滤值错误或 anki 用了非 lexicon 表 · 1 过滤后没有词条。
+  - 函数接口：`lexicon_rows`、`filter_rows`、`check_filters`、`anki_lexicon`（`anki_front` / `anki_back` / `anki_tags`）、`csv_header` / `csv_rows` / `to_csv`；CLI `main(argv)`。
+- **测试**：新增 6 项导出测试（过滤 / Anki 头与列 / 例句开关 / CSV `stressed` 列 / CLI 写文件与 BOM / 错误退出码），总数 60 → **66 passed**。
+- **版本号**：`schema.VERSION`、`pyproject.toml`、`CITATION.cff`、README 徽章与数据一览同步 1.11.0；README 新增「导出（Anki / CSV）」小节。
+- **dist 资产**：数据文件不变（`ru-zh-corpus-v1.jsonl` 5906 条、`ru-zh-corpus-v1.sqlite`、`manifest.json` 版本号同步 1.11.0；导出示例见 README）。
+
 ## v1.10.0 — 2026-12-22
 
 **词库再扩容 2630 → 3555 条（+925）：定向补齐 C1/C2 高阶词、语言/文学/科学/教育/医疗等领域名词、形容词与副词、动词体对应与固定搭配。**

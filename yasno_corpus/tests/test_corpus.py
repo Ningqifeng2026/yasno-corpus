@@ -820,3 +820,96 @@ def test_stats_cli_lexicon_section(capsys):
     assert rc == 0
     assert "词库" in out and "词性" in out  # 统计块
     assert "未完成体" in out and "完成体" in out
+
+# ---------------------------------------------------------------- 导出（export）
+
+def test_export_filter_and_rows(corpus):
+    from yasno_corpus import export as ex_mod
+
+    rows = ex_mod.lexicon_rows(corpus, levels=("A1",), domains=("daily",), pos=("noun",))
+    assert rows, "A1/daily/noun 应该有词条"
+    assert all(r["level"] == "A1" and r["domain"] == "daily" and r["pos"] == "noun" for r in rows)
+    assert len(rows) < len(corpus.lexicon())
+    # 过滤值不认识 → ValueError；没有该列的表用 --levels → ValueError
+    with pytest.raises(ValueError):
+        ex_mod.check_filters("lexicon", levels=("Z9",))
+    with pytest.raises(ValueError):
+        ex_mod.check_filters("names", levels=("A1",))
+    with pytest.raises(ValueError):
+        ex_mod.check_filters("bogus")
+
+
+def test_export_anki_lexicon(corpus):
+    from yasno_corpus import export as ex_mod
+
+    rows = ex_mod.lexicon_rows(corpus, levels=("A1",), domains=("daily",), pos=("noun",))
+    text = ex_mod.anki_lexicon(corpus, rows=rows)
+    lines = text.rstrip("\n").split("\n")
+    assert lines[:5] == ["#separator:tab", "#html:true", "#notetype:Basic", "#deck:Yasno::词库", "#tags column:3"]
+    data = lines[5:]
+    assert len(data) == len(rows)
+    cols = [ln.split("\t") for ln in data]
+    assert all(len(c) == 3 for c in cols)
+    front, back, tags = cols[0]
+    assert "\u0301" in front  # 正面是带重音的词形
+    assert "<b>" in back and "来源：Yasno ru-zh corpus" in back
+    assert tags.split()[0] == "yasno-lexicon" and "a1" in tags.split() and "noun" in tags.split()
+    # 每个词条的正面都是带重音的（整个词库都有 stress）
+    assert all("\u0301" in c[0] for c in cols)
+    # --deck 自定义牌组名
+    assert "#deck:My::Deck" in ex_mod.anki_lexicon(corpus, rows=rows[:1], deck="My::Deck")
+
+
+def test_export_anki_without_examples(corpus):
+    from yasno_corpus import export as ex_mod
+
+    row = corpus.lexicon()[0]
+    with_ex = ex_mod.anki_back(row, include_examples=True)
+    without = ex_mod.anki_back(row, include_examples=False)
+    assert row["example_ru"] in with_ex
+    assert row["example_ru"] not in without
+
+
+def test_export_csv_lexicon(corpus):
+    from yasno_corpus import export as ex_mod
+
+    rows = ex_mod.lexicon_rows(corpus, pos=("noun",))
+    text = ex_mod.to_csv("lexicon", rows)
+    lines = text.splitlines()
+    assert lines[0].split(",")[:4] == ["ru", "stressed", "stress", "zh"]
+    assert "stressed" in ex_mod.csv_header("lexicon")
+    import csv as _csv
+    import io as _io
+
+    recs = list(_csv.DictReader(_io.StringIO(text)))
+    assert len(recs) == len(rows)
+    assert all(r["stressed"].replace("\u0301", "") == r["ru"] for r in recs)
+    assert all(r["pos"] == "noun" for r in recs)
+
+
+def test_export_cli_csv_and_anki(tmp_path, capsys):
+    from yasno_corpus import export as ex_mod
+
+    csv_path = tmp_path / "lex.csv"
+    rc = ex_mod.main(["--format", "csv", "--table", "lexicon", "--pos", "noun", "--levels", "A1", "--out", str(csv_path), "--json"])
+    assert rc == 0
+    raw = csv_path.read_bytes()
+    assert raw.startswith(b"\xef\xbb\xbf")  # 写文件默认带 BOM
+    info = json.loads(capsys.readouterr().out.strip().splitlines()[-1])
+    assert info["format"] == "csv" and info["table"] == "lexicon" and info["rows"] > 0
+
+    anki_path = tmp_path / "anki.tsv"
+    rc = ex_mod.main(["--format", "anki", "--levels", "A2", "--out", str(anki_path)])
+    assert rc == 0
+    text = anki_path.read_text(encoding="utf-8")
+    assert text.startswith("#separator:tab\n") and "#deck:Yasno::词库" in text
+    assert len(text.rstrip("\n").split("\n")) >= 6
+
+
+def test_export_cli_errors(capsys):
+    from yasno_corpus import export as ex_mod
+
+    assert ex_mod.main(["--levels", "Z9"]) == 2
+    assert ex_mod.main(["--format", "anki", "--table", "names"]) == 2
+    assert ex_mod.main(["--format", "csv", "--table", "lexicon", "--levels", "C1", "--domains", "legal"]) == 1
+    assert "没有符合条件" in capsys.readouterr().err

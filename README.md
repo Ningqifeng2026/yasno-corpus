@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-brightgreen.svg)](LICENSE-CC-BY-4.0.txt)
 [![License: GPL v3](https://img.shields.io/badge/code-GPL%203.0-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/data-v1.10.0-orange.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/data-v1.11.0-orange.svg)](CHANGELOG.md)
 [![Python](https://img.shields.io/badge/python-%E2%89%A53.10-3776AB.svg)](pyproject.toml)
 
 > 一个开放、可机读、可复现的**俄汉双语共享语料资产**：平行句、专名/地名/机构名对照、术语表、不变格外来词表、带重音的详细词库，以及带标签的翻译评测集。
@@ -12,7 +12,7 @@
 
 ---
 
-## 数据一览（v1.10.0）
+## 数据一览（v1.11.0）
 
 | 文件 | 内容 | 条数 | 说明 |
 |---|---|---:|---|
@@ -149,7 +149,7 @@ $ python -m yasno_corpus.lookup говорить --examples 0
 
 ```text
 $ python -m yasno_corpus.stats
-Yasno ru-zh corpus v1.10.0
+Yasno ru-zh corpus v1.11.0
 总计    平行句 601 · 评测集 180 · 专名 1000 · 术语 500 · 外来词 250 · 词库 3555
 
 平行句 601
@@ -191,7 +191,7 @@ Yasno ru-zh corpus v1.10.0
 
 ```text
 $ python -m yasno_corpus.audit
-Yasno ru-zh corpus v1.10.0 · 质量体检
+Yasno ru-zh corpus v1.11.0 · 质量体检
 总计    平行句 601 · 评测集 180 · 专名 1000 · 术语 500 · 外来词 250 · 词库 3555
 
 同译名（中文相同、俄语不同；多为异名/近义，供人工复核）
@@ -215,6 +215,42 @@ Yasno ru-zh corpus v1.10.0 · 质量体检
 - `--json` 输出完整结构 `{version, threshold, totals, zh_duplicates, near_duplicates, cross_table, gaps, problems}`；`--data-dir DIR` 指定数据目录；`--threshold 0.9` 调整近重复阈值（必须在 `(0, 1]` 内，否则退出码 2）。
 - **退出码**：`0` 无告警；`1` 句子/评测集存在近重复或同译文重复（`problems > 0`），适合放进 CI 或提交前检查。
 - **Python 调用**：`from yasno_corpus.audit import audit, near_duplicates, cross_table, gaps`。
+
+### 导出 CLI（`export`）—— Anki / CSV
+
+`pip install` 之后也可以直接用控制台命令 `yasno-export`（等价于 `python -m yasno_corpus.export`）。它把语料表导出成 **Anki 可导入的 TSV** 或 **Excel 能直接打开的 CSV**：
+
+```bash
+# Anki：A1+A2 的日常名词，自定义牌组名
+python -m yasno_corpus.export --format anki --levels A1,A2 --domains daily --pos noun --out yasno-a1a2.tsv
+# CSV：整个词库（带 stressed 列，UTF-8 BOM，Excel 直接双击）
+python -m yasno_corpus.export --format csv --table lexicon --out yasno-lexicon.csv
+# 其它表：专名 / 术语 / 外来词 / 平行句 / 评测集（CSV）
+python -m yasno_corpus.export --format csv --table names --out names.csv
+```
+
+- **Anki 格式**（仅 `--table lexicon`）：文件头 5 行 `#separator:tab` / `#html:true` / `#notetype:Basic` / `#deck:Yasno::词库` / `#tags column:3`，之后每行「正面 \t 背面 \t 标签」：
+  - 正面 = 带重音的词形（`молоко́`）+ 一行小字提示（名词 · 中性 / 未完成体）；
+  - 背面 = 中文释义 + 性 + 体（含对应体）+ 备注 + 例句（俄 / 中）+ 出处（CC-BY-4.0）；
+  - 标签 = `yasno-lexicon <难度> <领域> <词性>`（如 `yasno-lexicon a1 daily noun`）。
+  - `--deck "Yasno::日常旅游"` 自定义牌组名；`--no-examples` 背面不带例句。
+  - 导入：Anki →「文件 → 导入」选 `.tsv`，分隔符选 Tab，勾选「允许 HTML」。
+- **CSV 格式**（全部 6 张表）：写文件时默认 UTF-8 带 BOM（Excel 不乱码），CRLF 行尾，标准引号转义；`lexicon` 的列是
+  `ru, stressed, stress, zh, pos, gender, aspect, pair, level, domain, example_ru, example_zh, note, source, status`。
+- **过滤**：`--levels A1,A2` / `--domains daily,travel` / `--pos noun,verb`（对没有该列的表使用过滤会报错）；`--out FILE`（缺省写标准输出）；`--json` 只输出 `{format, table, rows, out}`。
+- **退出码**：`0` 成功 · `2` 参数 / 过滤值错误，或 `--format anki` 用了非 `lexicon` 表 · `1` 过滤后没有词条。
+- **Python 调用**：`from yasno_corpus.export import anki_lexicon, to_csv, lexicon_rows, filter_rows, main`。
+
+```text
+$ python -m yasno_corpus.export --format anki --levels A1 --domains daily --pos noun --deck "Yasno::A1日常名词" --out daily-a1.tsv
+# daily-a1.tsv 前几行（制表符用 ⇥ 示意）：
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Yasno::A1日常名词
+#tags column:3
+молоко́<br><small>名词 · 中性</small>⇥<b>牛奶</b><br><small>备注：中性名词；变格时重音后移：молока́。</small><br>Дети пьют молоко на завтрак.<br><small>孩子们早餐喝牛奶。</small><br><small>来源：Yasno ru-zh corpus · CC-BY-4.0</small>⇥yasno-lexicon a1 daily noun
+```
 
 ### 分发产物（`dist/`，随 Release 提供）
 
@@ -283,7 +319,7 @@ Yasno ru-zh corpus v1.10.0 · 质量体检
 见 [`CITATION.cff`](CITATION.cff)：
 
 ```
-大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.10.0) [Data set]. CC-BY-4.0.
+大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.11.0) [Data set]. CC-BY-4.0.
 https://github.com/Ningqifeng2026/yasno-corpus
 ```
 
