@@ -69,6 +69,38 @@ def _zh_groups(rows: List[Dict[str, str]], id_key: str) -> List[Dict[str, object
     return out
 
 
+def _drop_aspect_partners(
+    groups: List[Dict[str, object]], rows: List[Dict[str, str]]
+) -> List[Dict[str, object]]:
+    """词库专用：完成体/未完成体对应词共享译名属正常情况，不计入同译名。"""
+    pair_map: Dict[str, set] = {}
+    by_key: Dict[str, Dict[str, str]] = {}
+    for r in rows:
+        k = fold(r.get("ru", ""))
+        if not k:
+            continue
+        by_key[k] = r
+        if r.get("pair"):
+            pair_map.setdefault(k, set()).add(fold(r["pair"]))
+    out: List[Dict[str, object]] = []
+    for g in groups:
+        keys = [fold(k) for k in g["ru"]]
+        kept = []
+        for k in keys:
+            partners = pair_map.get(k, set())
+            if any(
+                o != k and (o in partners or k in pair_map.get(o, set()))
+                for o in keys
+            ):
+                continue
+            kept.append(k)
+        if len(kept) >= 2 and all(k in by_key for k in kept):
+            g2 = dict(g)
+            g2["ru"] = [by_key[k]["ru"] for k in kept]
+            g2["count"] = len(kept)
+            out.append(g2)
+    return out
+
 def near_duplicates(
     rows: List[Dict[str, str]], threshold: float = DEFAULT_THRESHOLD
 ) -> List[Dict[str, object]]:
@@ -159,7 +191,7 @@ def audit(
         "names": _zh_groups(c.names(), "ru"),
         "terms": _zh_groups(c.terms(), "ru"),
         "loanwords": _zh_groups(c.loanwords(), "ru"),
-        "lexicon": _zh_groups(c.lexicon(), "ru"),
+        "lexicon": _drop_aspect_partners(_zh_groups(c.lexicon(), "ru"), c.lexicon()),
     }
     near = near_duplicates(sents + ev, threshold)
     ct = cross_table(c)

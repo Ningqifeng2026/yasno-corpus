@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "yasno-corpus"
-version = "1.7.0"
+version = "1.8.0"
 description = "Yasno ru-zh corpus — open Russian–Chinese parallel sentences, names/terms glossary, detailed lexicon and benchmark (CC-BY-4.0)"
 readme = "README.md"
 requires-python = ">=3.10"

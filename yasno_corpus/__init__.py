@@ -18,7 +18,7 @@
     c.lookup_name("Пушкин")      # -> {"ru": "Пушкин", "zh": "普希金", ...}
     c.lookup_term("сервер")      # -> {"ru": "сервер", "zh": "服务器", ...}
     c.lookup("Москва")           # -> ("name", {...})
-    c.lookup_lexicon("говорить") # -> {"ru": "говорить", "stress": "7", ...}
+    c.lookup_lexicon("говорить") # -> {"ru": "говорить", "stress": "6", ...}
 """
 
 from . import schema
