@@ -7,7 +7,7 @@
 
 from __future__ import annotations
 
-VERSION = "1.6.0"
+VERSION = "1.7.0"
 CORPUS_NAME = "Yasno ru-zh corpus"
 CORPUS_URL = "https://github.com/Ningqifeng2026/yasno-corpus"
 DATA_LICENSE = "CC-BY-4.0"
@@ -20,6 +20,12 @@ TERM_COLUMNS = ("ru", "zh", "alt", "domain", "note", "source", "status")
 LOAN_COLUMNS = ("ru", "gender", "declension", "zh", "example", "note", "source")
 SENTENCE_COLUMNS = ("id", "ru", "zh", "domain", "level", "license", "source")
 EVAL_COLUMNS = ("id", "ru", "zh", "tags", "license", "source")
+#: 详细词库：原形 / 重音位置（1 起，指向 ru 中的重读元音）/ 中文释义 / 词性 / 性 /
+#: 体 / 对应体 / 难度 / 领域 / 例句 / 备注 / 来源 / 状态
+LEXICON_COLUMNS = (
+    "ru", "stress", "zh", "pos", "gender", "aspect", "pair",
+    "level", "domain", "example_ru", "example_zh", "note", "source", "status",
+)
 
 #: 文件名 -> (列, 主键, 是否是「必需非空」的列)
 TABLES = {
@@ -53,6 +59,12 @@ TABLES = {
         "key": "id",
         "required": ("id", "ru", "zh", "tags", "license", "source"),
     },
+    "lexicon": {
+        "file": "lexicon.tsv",
+        "columns": LEXICON_COLUMNS,
+        "key": "ru",
+        "required": ("ru", "stress", "zh", "pos", "level", "domain", "source", "status"),
+    },
 }
 
 # ---------------------------------------------------------------- 枚举
@@ -85,3 +97,26 @@ EVAL_TAGS = {
     "word_order", "idiom", "colloquial", "long", "short", "punct",
     "polysemy", "preposition", "particle",
 }
+
+# ---------------------------------------------------------------- 词库（lexicon）
+#: 词性：与常见俄语词典缩写对应（noun = сущ., verb = глаг., adj = прил., …）
+PARTS_OF_SPEECH = {
+    "noun": "名词",
+    "verb": "动词",
+    "adj": "形容词",
+    "adv": "副词",
+    "pron": "代词",
+    "num": "数词",
+    "prep": "前置词",
+    "conj": "连接词",
+    "particle": "语气词",
+    "interj": "感叹词",
+    "pred": "述语（状态词）",
+    "phrase": "固定搭配",
+}
+#: 词库允许的性：m/f/n（单数）、mf（通性）、pl（只有复数）、""（非名词）
+LEX_GENDERS = {"m", "f", "n", "mf", "pl", ""}
+#: 体：ipf（未完成体）/ pf（完成体）/ ""（非动词或两体同形）
+ASPECTS = {"ipf", "pf", ""}
+#: 俄语元音字母（stress 必须指向其中之一）
+VOWELS = set("аеёиоуыэюяАЕЁИОУЫЭЮЯ")

@@ -1,0 +1,915 @@
+ru	stress	zh	pos	gender	aspect	pair	level	domain	example_ru	example_zh	note	source	status
+хлеб	3	面包	noun	m			A1	daily	Утром мы едим хлеб с маслом.	早上我们吃面包配黄油。	阳性名词；复数 хлеба́ 指谷物、面包种类。	yasno-original	verified
+молоко	6	牛奶	noun	n			A1	daily	Дети пьют молоко на завтрак.	孩子们早餐喝牛奶。	中性名词；变格时重音后移：молока́。	yasno-original	verified
+вода	2	水	noun	f			A1	daily	В чайнике ещё есть горячая вода.	水壶里还有热水。	阴性名词；变格时重音移后：воды́, во́ду, водо́й。	yasno-original	verified
+чай	2	茶	noun	m			A1	daily	Хочешь чаю с лимоном?	你想喝柠檬茶吗？	阳性名词；口语中有部分格 ча́ю。	yasno-original	verified
+кофе	2	咖啡	noun	m			A1	daily	Я пью кофе без сахара.	我喝咖啡不加糖。	不变格，标准语中为阳性。	yasno-original	verified
+сахар	2	糖	noun	m			A1	daily	Положи в чай одну ложку сахара.	往茶里放一勺糖。	阳性名词；复数 са́хары 罕用。	yasno-original	verified
+соль	2	盐	noun	f			A2	daily	Передай, пожалуйста, соль.	请把盐递过来。	阴性名词，第三变格法。	yasno-original	verified
+суп	2	汤	noun	m			A1	daily	На обед мы ели горячий суп.	午饭我们喝了热汤。	阳性名词；复数 супы́。	yasno-original	verified
+каша	2	粥	noun	f			A1	daily	Бабушка варит кашу на молоке.	奶奶用牛奶煮粥。	阴性名词，常指俄式谷物粥。	yasno-original	verified
+рыба	2	鱼	noun	f			A1	daily	Я не ем рыбу, но люблю креветки.	我不吃鱼，但喜欢虾。	阴性名词，重音在 ы。	yasno-original	verified
+мясо	2	肉	noun	n			A1	daily	В этом блюде нет мяса.	这道菜里没有肉。	中性名词；复数 мяса́ 指肉类。	yasno-original	verified
+сыр	2	奶酪	noun	m			A1	daily	Этот сыр очень вкусный.	这种奶酪很好吃。	阳性名词；复数 сыры́。	yasno-original	verified
+яйцо	1	蛋	noun	n			A1	daily	На завтрак я сварил яйцо.	早饭我煮了一个蛋。	中性名词；单数第二格 яйца́，复数 я́йца。	yasno-original	verified
+масло	2	黄油；油	noun	n			A1	daily	Намажь масло на хлеб.	把黄油涂在面包上。	中性名词；расти́тельное ма́сло 植物油。	yasno-original	verified
+салат	4	沙拉；生菜	noun	m			A1	daily	На ужин я приготовила салат.	晚饭我做了沙拉。	阳性名词。	yasno-original	verified
+яблоко	1	苹果	noun	n			A1	daily	Это яблоко такое сладкое!	这个苹果真甜！	中性名词；复数 я́блоки，第二格复数 я́блок。	yasno-original	verified
+апельсин	7	橙子	noun	m			A1	daily	Купи, пожалуйста, килограмм апельсинов.	请买一公斤橙子。	阳性名词，重音在末音节。	yasno-original	verified
+банан	4	香蕉	noun	m			A1	daily	Обезьяны любят бананы.	猴子喜欢香蕉。	阳性名词，重音在第二音节。	yasno-original	verified
+картофель	5	土豆	noun	m			A1	daily	Мама чистит картофель на ужин.	妈妈在削土豆准备晚饭。	阳性名词，通常只用单数；口语也说 карто́шка。	yasno-original	verified
+помидор	6	西红柿	noun	m			A1	daily	Добавь в салат два помидора.	往沙拉里加两个西红柿。	阳性名词，重音在末音节。	yasno-original	verified
+огурец	5	黄瓜	noun	m			A2	daily	Свежие огурцы очень полезны.	新鲜黄瓜很有益处。	阳性名词，变格时 е 脱落：огурца́。	yasno-original	verified
+лук	2	洋葱；弓	noun	m			A2	daily	От лука я плачу.	切洋葱我会流泪。	阳性名词，重音固定不变。	yasno-original	verified
+чеснок	5	大蒜	noun	m			A2	daily	Чеснок хорошо убивает бактерии.	大蒜能很好地杀菌。	阳性名词，重音在末尾，通常不用复数。	yasno-original	verified
+лимон	4	柠檬	noun	m			A1	daily	В чай я всегда кладу лимон.	我喝茶总放柠檬。	阳性名词。	yasno-original	verified
+груша	3	梨；梨树	noun	f			A1	daily	В саду растёт большая груша.	果园里长着一棵大梨树。	阴性名词。	yasno-original	verified
+клубника	6	草莓	noun	f			A2	daily	Летом мы собираем клубнику в лесу.	夏天我们在树林里采草莓。	阴性名词，重音在 ни́。	yasno-original	verified
+вишня	2	樱桃；樱桃树	noun	f			A2	daily	В этом пироге есть вишня.	这个馅饼里有樱桃。	阴性名词。	yasno-original	verified
+арбуз	4	西瓜	noun	m			A2	daily	Этот арбуз весит пять килограммов.	这个西瓜重五公斤。	阳性名词，重音在第二音节。	yasno-original	verified
+конфета	2	糖果	noun	f			A1	daily	Ребёнок взял одну конфету.	孩子拿了一颗糖。	阴性名词，常用复数 ко́нфеты。	yasno-original	verified
+шоколад	6	巧克力	noun	m			A1	daily	Он подарил ей коробку шоколада.	他送了她一盒巧克力。	阳性名词，重音在末音节。	yasno-original	verified
+печенье	4	饼干	noun	n			A2	daily	К чаю мы купили печенье.	我们买了饼干配茶。	中性名词，重音在 че́。	yasno-original	verified
+торт	2	蛋糕	noun	m			A1	daily	Этот торт испекла моя сестра.	这个蛋糕是我姐姐烤的。	阳性名词，复数 то́рты。	yasno-original	verified
+блюдо	3	菜肴；盘子	noun	n			A2	daily	Это национальное русское блюдо.	这是一道俄罗斯民族菜。	中性名词，复数 блю́да。	yasno-original	verified
+завтрак	2	早餐	noun	m			A1	daily	На завтрак у меня каша и чай.	我早餐吃粥和茶。	阳性名词，动词 за́втракать。	yasno-original	verified
+обед	3	午餐	noun	m			A1	daily	В час дня мы идём на обед.	一点钟我们去吃午饭。	阳性名词，动词 обе́дать。	yasno-original	verified
+ужин	1	晚餐	noun	m			A1	daily	Ужин будет готов через десять минут.	晚饭十分钟后就好。	阳性名词，动词 у́жинать。	yasno-original	verified
+бутерброд	8	三明治	noun	m			A1	daily	Я съел бутерброд с сыром.	我吃了一个奶酪三明治。	阳性名词，源自德语。	yasno-original	verified
+дом	2	房子；家	noun	m			A1	daily	Мой дом находится недалеко от парка.	我家离公园不远。	阳性名词；复数 дома́，前置格 до́ме / дому́。	yasno-original	verified
+квартира	6	公寓	noun	f			A1	daily	Мы снимаем небольшую квартиру.	我们租了一套不大的公寓。	阴性名词。	yasno-original	verified
+комната	2	房间	noun	f			A1	daily	В комнате светло и тепло.	房间里明亮又暖和。	阴性名词。	yasno-original	verified
+кухня	2	厨房	noun	f			A1	daily	Мы вместе готовим ужин на кухне.	我们一起在厨房做晚饭。	阴性名词。	yasno-original	verified
+спальня	3	卧室	noun	f			A2	daily	Спальня у них очень маленькая.	他们的卧室很小。	阴性名词，来自 спать。	yasno-original	verified
+окно	1	窗户	noun	n			A1	daily	Открой окно, здесь душно.	把窗户打开，这里很闷。	中性名词；复数 о́кна，第二格复数 о́кон。	yasno-original	verified
+дверь	3	门	noun	f			A1	daily	Закрой, пожалуйста, дверь.	请把门关上。	阴性名词，第三变格法。	yasno-original	verified
+стена	5	墙	noun	f			A1	daily	На стене висит картина.	墙上挂着一幅画。	阴性名词；变格重音移后：стены́, сте́ну。	yasno-original	verified
+пол	2	地板	noun	m			A1	daily	Кот спит на полу.	猫在地板上睡觉。	阳性名词；前置格 на полу́。	yasno-original	verified
+потолок	6	天花板	noun	m			A2	daily	Потолок в этой комнате очень высокий.	这个房间的天花板很高。	阳性名词，重音在末音节。	yasno-original	verified
+ключ	3	钥匙；泉	noun	m			A1	daily	Я потерял ключ от квартиры.	我丢了公寓钥匙。	阳性名词。	yasno-original	verified
+стол	3	桌子	noun	m			A1	daily	Книги лежат на столе.	书放在桌子上。	阳性名词；变格重音在后：стола́。	yasno-original	verified
+стул	3	椅子	noun	m			A1	daily	Сядь на стул, пожалуйста.	请坐到椅子上。	阳性名词；复数 сту́лья。	yasno-original	verified
+кровать	5	床	noun	f			A1	daily	Я читаю перед сном в кровати.	我睡前在床上看书。	阴性名词，第三变格法。	yasno-original	verified
+шкаф	3	柜子	noun	m			A1	daily	Одежда висит в шкафу.	衣服挂在柜子里。	阳性名词；前置格 в шкафу́。	yasno-original	verified
+диван	4	沙发	noun	m			A1	daily	На диване спит собака.	沙发上睡着一只狗。	阳性名词。	yasno-original	verified
+лампа	2	灯	noun	f			A1	daily	Включи лампу, стало темно.	把灯打开，天黑了。	阴性名词。	yasno-original	verified
+зеркало	2	镜子	noun	n			A2	daily	Она посмотрела на себя в зеркало.	她照了照镜子。	中性名词；复数 зеркала́。	yasno-original	verified
+ковёр	4	地毯	noun	m			A2	daily	На полу лежит пушистый ковёр.	地板上铺着一块毛茸茸的地毯。	阳性名词；变格时 ё → е：ковра́。	yasno-original	verified
+холодильник	6	冰箱	noun	m			A1	daily	Молоко стоит в холодильнике.	牛奶在冰箱里。	阳性名词。	yasno-original	verified
+плита	5	炉灶；石板	noun	f			A2	daily	Суп варится на плите.	汤在炉子上炖着。	阴性名词。	yasno-original	verified
+чайник	2	水壶	noun	m			A1	daily	Чайник уже кипит.	水壶已经开了。	阳性名词。	yasno-original	verified
+тарелка	4	盘子	noun	f			A1	daily	Поставь тарелки на стол.	把盘子摆到桌上。	阴性名词。	yasno-original	verified
+чашка	2	杯子	noun	f			A1	daily	Я выпил чашку чая.	我喝了一杯茶。	阴性名词，多指带耳的茶杯。	yasno-original	verified
+стакан	5	玻璃杯	noun	m			A1	daily	Налей стакан воды, пожалуйста.	请倒一杯水。	阳性名词，多指无柄玻璃杯。	yasno-original	verified
+вилка	2	叉子	noun	f			A1	daily	Возьми вилку и нож.	拿上叉子和刀。	阴性名词。	yasno-original	verified
+ложка	2	勺子	noun	f			A1	daily	Эта ложка не чистая.	这把勺子不干净。	阴性名词。	yasno-original	verified
+нож	2	刀	noun	m			A1	daily	Нож очень острый, будь осторожен.	刀很锋利，小心点。	阳性名词；变格时 о 脱落：ножа́。	yasno-original	verified
+кастрюля	6	汤锅	noun	f			A2	daily	В кастрюле кипит вода.	锅里水开了。	阴性名词，重音在 тю́。	yasno-original	verified
+сковорода	9	平底锅	noun	f			B1	daily	Обжарь лук на сковороде.	把洋葱在平底锅里炒一下。	阴性名词，重音在末尾。	yasno-original	verified
+полотенце	6	毛巾	noun	n			A1	daily	Возьми чистое полотенце.	拿一条干净毛巾。	中性名词。	yasno-original	verified
+мыло	2	肥皂	noun	n			A2	daily	Здесь нет мыла? — Нет, есть жидкое мыло.	这儿没有肥皂吗？——不，有洗手液。	中性名词；复数 мы́ла 指不同种类。	yasno-original	verified
+щётка	2	刷子	noun	f			A2	daily	Мне нужна новая зубная щётка.	我需要一把新牙刷。	阴性名词，重音在 ё。	yasno-original	verified
+подушка	4	枕头	noun	f			A2	daily	Эта подушка очень мягкая.	这个枕头很软。	阴性名词。	yasno-original	verified
+одеяло	4	被子	noun	n			A2	daily	На кровати лежит тёплое одеяло.	床上放着一条暖和的被子。	中性名词。	yasno-original	verified
+мебель	2	家具	noun	f			A2	daily	В новой квартире пока нет мебели.	新公寓里还没有家具。	阴性名词，集合名词，通常只用单数。	yasno-original	verified
+город	2	城市	noun	m			A1	daily	Москва — очень большой город.	莫斯科是一座很大的城市。	阳性名词；复数 города́。	yasno-original	verified
+деревня	4	乡村	noun	f			A2	daily	Летом дети живут в деревне.	夏天孩子们住在乡下。	阴性名词。	yasno-original	verified
+улица	1	街道	noun	f			A1	daily	Наша улица очень тихая.	我们这条街很安静。	阴性名词。	yasno-original	verified
+площадь	3	广场	noun	f			A2	daily	На площади собралось много людей.	广场上聚集了很多人。	阴性名词，第三变格法。	yasno-original	verified
+дорога	4	道路；旅途	noun	f			A1	travel	Дорога до вокзала заняла час.	去火车站的路花了一小时。	阴性名词。	yasno-original	verified
+мост	2	桥	noun	m			A2	travel	Через реку построили новый мост.	河上建了一座新桥。	阳性名词；变格时 о 脱落：моста́。	yasno-original	verified
+парк	2	公园	noun	m			A1	daily	По выходным мы гуляем в парке.	周末我们在公园散步。	阳性名词。	yasno-original	verified
+сад	2	花园	noun	m			A2	daily	В саду цветут яблони.	花园里苹果树开花了。	阳性名词；前置格 в саду́。	yasno-original	verified
+лес	2	森林	noun	m			A1	daily	Мы пошли в лес за грибами.	我们进森林采蘑菇去了。	阳性名词；前置格 в лесу́。	yasno-original	verified
+поле	2	田野	noun	n			A2	daily	Поле покрыто снегом.	田野被雪覆盖着。	中性名词；复数 поля́。	yasno-original	verified
+река	4	河流	noun	f			A1	daily	Волга — самая длинная река в Европе.	伏尔加河是欧洲最长的河流。	阴性名词；变格重音移后：ре́ку。	yasno-original	verified
+озеро	1	湖	noun	n			A2	daily	Байкал — самое глубокое озеро в мире.	贝加尔湖是世界上最深的湖。	中性名词；复数 озёра。	yasno-original	verified
+море	2	海	noun	n			A1	travel	Летом мы отдыхали на море.	夏天我们在海边度假。	中性名词；复数 моря́。	yasno-original	verified
+остров	1	岛屿	noun	m			A2	travel	Этот остров окружён морем.	这座岛四面环海。	阳性名词；复数 острова́。	yasno-original	verified
+берег	2	岸	noun	m			A2	travel	Мы сидели на береге и смотрели на волны.	我们坐在岸边看波浪。	阳性名词；前置格 на берегу́。	yasno-original	verified
+гора	2	山	noun	f			A1	travel	Мы поднялись на высокую гору.	我们爬上了一座高山。	阴性名词；复数 го́ры。	yasno-original	verified
+небо	2	天空	noun	n			A1	daily	Сегодня небо ясное и безоблачное.	今天天空晴朗无云。	中性名词。	yasno-original	verified
+солнце	2	太阳	noun	n			A1	daily	Солнце светит ярко.	太阳照得很亮。	中性名词；变格时 е 脱落：со́лнца。	yasno-original	verified
+луна	4	月亮	noun	f			A2	daily	Ночью на небе сияет луна.	夜里月亮在天空闪耀。	阴性名词；变格重音移后：лу́ну。	yasno-original	verified
+звезда	6	星星	noun	f			A2	daily	На небе зажглись первые звёзды.	天空亮起了第一批星星。	阴性名词；复数 звёзды。	yasno-original	verified
+облако	1	云	noun	n			A2	daily	Над городом висят серые облака.	城市上空挂着灰色的云。	中性名词；复数 облака́。	yasno-original	verified
+дождь	2	雨	noun	m			A1	daily	С утра идёт сильный дождь.	从早上就下着大雨。	阳性名词；第二格 дождя́。	yasno-original	verified
+снег	3	雪	noun	m			A1	daily	Ночью выпал первый снег.	夜里下了第一场雪。	阳性名词；前置格 в снегу́。	yasno-original	verified
+ветер	2	风	noun	m			A2	daily	Сегодня дует холодный ветер.	今天刮着冷风。	阳性名词；变格时 е 脱落：ве́тра。	yasno-original	verified
+погода	4	天气	noun	f			A1	daily	Какая сегодня погода?	今天天气怎么样？	阴性名词。	yasno-original	verified
+гроза	5	雷雨	noun	f			B1	daily	Началась гроза, спрячьтесь в доме.	雷雨来了，躲进屋里吧。	阴性名词；复数 гро́зы。	yasno-original	verified
+туман	4	雾	noun	m			B1	daily	Из-за тумана ничего не видно.	因为大雾什么也看不见。	阳性名词。	yasno-original	verified
+радуга	2	彩虹	noun	f			B1	daily	После дождя на небе появилась радуга.	雨后天空出现了彩虹。	阴性名词。	yasno-original	verified
+зима	4	冬天	noun	f			A1	daily	Зима в России холодная и снежная.	俄罗斯的冬天寒冷多雪。	阴性名词；变格重音移后：зи́му。	yasno-original	verified
+весна	5	春天	noun	f			A1	daily	Весна — моё любимое время года.	春天是我最喜欢的季节。	阴性名词；变格重音移后：ве́сну。	yasno-original	verified
+лето	2	夏天	noun	n			A1	daily	Лето быстро пролетело.	夏天很快就过去了。	中性名词。	yasno-original	verified
+осень	1	秋天	noun	f			A1	daily	Осенью часто идёт дождь.	秋天常常下雨。	阴性名词，第三变格法；工具格 о́сенью 可作副词。	yasno-original	verified
+год	2	年	noun	m			A1	daily	Мы живём здесь уже три года.	我们在这里已经住了三年。	阳性名词；第二格 го́да，前置格 в году́。	yasno-original	verified
+месяц	2	月；月亮	noun	m			A1	daily	Скоро наступит последний месяц года.	很快就是一年中的最后一个月了。	阳性名词。	yasno-original	verified
+неделя	4	星期	noun	f			A1	daily	На этой неделе у меня экзамен.	这周我有考试。	阴性名词，重音在 де́。	yasno-original	verified
+день	2	白天；日	noun	m			A1	daily	Летом дни длинные, а ночи короткие.	夏天白天长，夜晚短。	阳性名词；第二格 дня。	yasno-original	verified
+ночь	2	夜晚	noun	f			A1	daily	Мы гуляли по городу всю ночь.	我们在城里逛了一整夜。	阴性名词，第三变格法；第二格 но́чи。	yasno-original	verified
+утро	1	早晨	noun	n			A1	daily	Каждое утро я делаю зарядку.	我每天早晨做操。	中性名词；第二格 у́тра。	yasno-original	verified
+вечер	2	傍晚	noun	m			A1	daily	Вечером мы смотрели фильм.	晚上我们看了电影。	阳性名词；工具格 ве́чером 常作副词「在晚上」。	yasno-original	verified
+час	2	小时；点钟	noun	m			A1	daily	Я жду тебя уже целый час.	我已经等了你整整一小时了。	阳性名词；复数 часы́ 也指钟表。	yasno-original	verified
+минута	4	分钟	noun	f			A1	daily	Подожди одну минуту, пожалуйста.	请等一分钟。	阴性名词，重音在 ну́。	yasno-original	verified
+время	3	时间	noun	n			A1	daily	У нас сегодня мало времени.	我们今天时间不多。	中性名词，异干变格：第二格 вре́мени。	yasno-original	verified
+место	2	地方	noun	n			A1	daily	Это очень красивое место.	这是个非常美的地方。	中性名词；复数 места́。	yasno-original	verified
+температура	9	温度；体温	noun	f			A2	health	Сегодня температура повысилась до тридцати градусов.	今天气温升到了三十度。	阴性名词。	yasno-original	verified
+человек	6	人	noun	m			A1	daily	В комнате было два человека.	房间里有两个人。	阳性名词；复数 лю́ди。	yasno-original	verified
+мужчина	5	男人	noun	m			A1	daily	Этот мужчина работает врачом.	这个男人是医生。	阳性名词，按阳性变格但词尾为 -а。	yasno-original	verified
+женщина	2	女人	noun	f			A1	daily	Эта женщина — наша новая учительница.	这位女士是我们的新老师。	阴性名词。	yasno-original	verified
+ребёнок	4	孩子	noun	m			A1	daily	Ребёнок уже умеет читать.	这孩子已经会读书了。	阳性名词；复数 де́ти。	yasno-original	verified
+девочка	2	女孩	noun	f			A1	daily	Девочка рисует кошку.	小女孩在画猫。	阴性名词。	yasno-original	verified
+мальчик	2	男孩	noun	m			A1	daily	Мальчик играет в футбол.	男孩在踢足球。	阳性名词。	yasno-original	verified
+девушка	2	年轻女子；女朋友	noun	f			A1	daily	Девушка, скажите, пожалуйста, который час?	姑娘，请问现在几点了？	阴性名词。	yasno-original	verified
+юноша	1	青年	noun	m			B1	daily	Этот юноша мечтает стать лётчиком.	这个青年梦想成为飞行员。	阳性名词，按阴性变格（-а 结尾）。	yasno-original	verified
+мама	2	妈妈	noun	f			A1	daily	Мама готовит ужин на кухне.	妈妈在厨房做晚饭。	阴性名词。	yasno-original	verified
+папа	2	爸爸	noun	m			A1	daily	Папа читает газету на диване.	爸爸在沙发上看报纸。	阳性名词，按阴性变格（-а 结尾）。	yasno-original	verified
+родители	4	父母	noun	pl			A1	daily	Мои родители живут в деревне.	我父母住在乡下。	常用复数；单数 роди́тель 指父亲或母亲。	yasno-original	verified
+отец	3	父亲	noun	m			A2	daily	Его отец работает на заводе.	他父亲在工厂工作。	阳性名词；第二格 отца́。	yasno-original	verified
+мать	2	母亲	noun	f			A2	daily	Мать всегда волнуется за детей.	母亲总是为孩子们担心。	阴性名词，第三变格法；第二格 ма́тери。	yasno-original	verified
+сын	2	儿子	noun	m			A1	daily	Их сын учится в университете.	他们的儿子在大学读书。	阳性名词；第二格 сы́на。	yasno-original	verified
+дочь	2	女儿	noun	f			A1	daily	Её дочь очень хорошо поёт.	她的女儿唱得很好。	阴性名词，第三变格法；第二格 до́чери。	yasno-original	verified
+брат	3	兄弟	noun	m			A1	daily	Мой брат на два года старше меня.	我哥哥比我大两岁。	阳性名词；复数 бра́тья。	yasno-original	verified
+сестра	6	姐妹	noun	f			A1	daily	Моя сестра работает в больнице.	我姐姐在医院工作。	阴性名词；复数 сёстры。	yasno-original	verified
+дедушка	2	爷爷；外公	noun	m			A1	daily	Дедушка читает внуку сказку.	爷爷给孙子读童话。	阳性名词，按阴性变格（-а 结尾）。	yasno-original	verified
+бабушка	2	奶奶；外婆	noun	f			A1	daily	Бабушка испекла пироги.	奶奶烤了馅饼。	按阴性变格（-а 结尾），语法上为阴性。	yasno-original	verified
+семья	5	家庭	noun	f			A1	daily	У них большая и дружная семья.	他们有一个和睦的大家庭。	阴性名词；复数 се́мьи。	yasno-original	verified
+друг	3	朋友	noun	m			A1	daily	Мой друг живёт в Москве.	我的朋友住在莫斯科。	阳性名词；复数 друзья́。	yasno-original	verified
+подруга	5	女性朋友	noun	f			A1	daily	Моя подруга работает в банке.	我的女性朋友在银行工作。	阴性名词。	yasno-original	verified
+сосед	4	邻居	noun	m			A2	daily	Наш сосед всегда здоровается с нами.	我们的邻居总是跟我们打招呼。	阳性名词；复数 сосе́ди。	yasno-original	verified
+голова	2	头	noun	f			A1	health	У меня болит голова.	我头疼。	阴性名词；变格重音移后：го́лову。	yasno-original	verified
+лицо	4	脸	noun	n			A1	daily	У неё очень приятное лицо.	她的脸很讨人喜欢。	中性名词；复数 ли́ца。	yasno-original	verified
+глаз	3	眼睛	noun	m			A1	health	У неё голубые глаза.	她有一双蓝眼睛。	阳性名词；复数 глаза́。	yasno-original	verified
+нос	2	鼻子	noun	m			A1	health	У меня замёрз нос.	我鼻子冻僵了。	阳性名词；第二格 но́са。	yasno-original	verified
+рот	2	嘴	noun	m			A1	health	Открой рот и скажи «а».	张开嘴说「啊」。	阳性名词；第二格 рта。	yasno-original	verified
+ухо	1	耳朵	noun	n			A1	health	У меня болит ухо.	我耳朵疼。	中性名词；复数 у́ши。	yasno-original	verified
+рука	4	手	noun	f			A1	daily	Он взял её за руку.	他拉起她的手。	阴性名词；变格重音移后：ру́ку，复数 ру́ки。	yasno-original	verified
+нога	2	腿；脚	noun	f			A1	daily	У меня устали ноги.	我的腿累了。	阴性名词；复数 но́ги。	yasno-original	verified
+палец	2	手指	noun	m			A2	daily	Он порезал палец.	他划破了手指。	阳性名词；变格时 е 脱落：па́льца。	yasno-original	verified
+сердце	2	心脏	noun	n			A2	health	Врач послушал сердце.	医生听了心脏。	中性名词；变格时 е 脱落：се́рдца。	yasno-original	verified
+волосы	2	头发	noun	pl			A1	daily	У неё длинные тёмные волосы.	她有一头深色的长发。	常用复数；单数 во́лос 指一根头发。	yasno-original	verified
+спина	3	背	noun	f			A2	health	У него болит спина.	他背疼。	阴性名词；第二格 спины́。	yasno-original	verified
+работа	4	工作	noun	f			A1	business	Я иду на работу к девяти часам.	我九点前去上班。	阴性名词。	yasno-original	verified
+офис	1	办公室	noun	m			A2	business	Офис компании открывается в девять часов.	公司办公室九点开门。	阳性名词。	yasno-original	verified
+школа	3	学校	noun	f			A1	education	Дети идут в школу.	孩子们去上学。	阴性名词。	yasno-original	verified
+университет	10	大学	noun	m			A2	education	Он поступил в университет в прошлом году.	他去年考上了大学。	阳性名词。	yasno-original	verified
+больница	6	医院	noun	f			A1	health	Его отвезли в больницу.	他被送进了医院。	阴性名词。	yasno-original	verified
+магазин	6	商店	noun	m			A1	daily	Магазин открывается в восемь часов.	商店八点开门。	阳性名词。	yasno-original	verified
+рынок	2	市场	noun	m			A2	daily	На рынке можно купить свежие овощи.	市场上可以买到新鲜蔬菜。	阳性名词。	yasno-original	verified
+аптека	4	药店	noun	f			A2	health	Аптека работает круглые сутки.	药店二十四小时营业。	阴性名词。	yasno-original	verified
+вокзал	5	火车站	noun	m			A2	travel	Поезд отходит от вокзала в пять.	火车五点从车站发车。	阳性名词。	yasno-original	verified
+аэропорт	6	机场	noun	m			A2	travel	Мы приехали в аэропорт заранее.	我们提前到了机场。	阳性名词。	yasno-original	verified
+гостиница	5	旅馆	noun	f			A2	travel	Гостиница находится рядом с морем.	旅馆紧挨着海边。	阴性名词。	yasno-original	verified
+ресторан	7	餐馆	noun	m			A1	daily	В этом ресторане вкусно готовят.	这家餐馆做的菜很好吃。	阳性名词。	yasno-original	verified
+кафе	4	咖啡馆	noun	n			A1	daily	Давай встретимся в кафе.	我们在咖啡馆见吧。	中性名词，不变格。	yasno-original	verified
+театр	3	剧院	noun	m			A2	literature	Вчера мы ходили в театр на балет.	昨天我们去剧院看芭蕾舞了。	阳性名词。	yasno-original	verified
+музей	4	博物馆	noun	m			A2	literature	Музей закрывается по понедельникам.	博物馆周一闭馆。	阳性名词。	yasno-original	verified
+библиотека	8	图书馆	noun	f			A2	education	В библиотеке всегда тихо.	图书馆里总是很安静。	阴性名词。	yasno-original	verified
+банк	2	银行	noun	m			A1	business	Банк открывается в девять утра.	银行早上九点开门。	阳性名词。	yasno-original	verified
+почта	2	邮局	noun	f			A2	daily	Почта находится на другой стороне улицы.	邮局在街道对面。	阴性名词。	yasno-original	verified
+метро	5	地铁	noun	n			A1	travel	До центра удобнее ехать на метро.	去市中心坐地铁更方便。	中性名词，不变格。	yasno-original	verified
+автобус	4	公共汽车	noun	m			A1	travel	Автобус номер пять идёт до вокзала.	五路公共汽车开往火车站。	阳性名词。	yasno-original	verified
+поезд	2	火车	noun	m			A1	travel	Поезд прибывает на второй путь.	火车进第二站台。	阳性名词；复数 поезда́。	yasno-original	verified
+самолёт	6	飞机	noun	m			A1	travel	Самолёт вылетает через час.	飞机一小时后起飞。	阳性名词；变格时 ё → е：самолёта。	yasno-original	verified
+машина	4	汽车；机器	noun	f			A1	daily	У них новая машина.	他们有一辆新车。	阴性名词。	yasno-original	verified
+такси	5	出租车	noun	n			A1	travel	Я вызвал такси на восемь часов.	我叫了八点的出租车。	中性名词，不变格。	yasno-original	verified
+велосипед	8	自行车	noun	m			A2	travel	Летом я езжу на велосипеде.	夏天我骑自行车。	阳性名词。	yasno-original	verified
+билет	4	票	noun	m			A1	travel	Я купил два билета на поезд.	我买了两张火车票。	阳性名词。	yasno-original	verified
+багаж	4	行李	noun	m			A2	travel	Наш багаж остался в аэропорту.	我们的行李落在了机场。	阳性名词，通常只用单数。	yasno-original	verified
+чемодан	6	行李箱	noun	m			A2	travel	Чемодан оказался слишком тяжёлым.	行李箱原来太重了。	阳性名词。	yasno-original	verified
+книга	3	书	noun	f			A1	education	Эта книга очень интересная.	这本书很有意思。	阴性名词。	yasno-original	verified
+тетрадь	5	练习本	noun	f			A1	education	Откройте тетради и запишите задание.	打开练习本把作业记下来。	阴性名词，第三变格法。	yasno-original	verified
+ручка	2	笔；把手	noun	f			A1	education	У тебя есть запасная ручка?	你有备用笔吗？	阴性名词。	yasno-original	verified
+карандаш	7	铅笔	noun	m			A1	education	Нарисуй это простым карандашом.	用铅笔画这个。	阳性名词；工具格 карандашо́м。	yasno-original	verified
+бумага	2	纸	noun	f			A1	daily	Мне нужен лист бумаги.	我需要一张纸。	阴性名词；材料义通常不用复数。	yasno-original	verified
+письмо	6	信	noun	n			A2	daily	Я написал письмо бабушке.	我给奶奶写了封信。	中性名词；复数 пи́сьма。	yasno-original	verified
+газета	4	报纸	noun	f			A2	news	Он каждое утро читает газеты.	他每天早上读报。	阴性名词。	yasno-original	verified
+журнал	5	杂志；登记簿	noun	m			A2	news	В журнале напечатали её интервью.	杂志上刊登了她的访谈。	阳性名词。	yasno-original	verified
+словарь	5	词典	noun	m			A2	language	Посмотри это слово в словаре.	去词典里查这个词。	阳性名词；第二格 словаря́。	yasno-original	verified
+урок	3	课	noun	m			A1	education	Урок начинается в восемь тридцать.	课八点半开始。	阳性名词。	yasno-original	verified
+задание	4	作业；任务	noun	n			A1	education	Сегодня домашнее задание нетрудное.	今天的家庭作业不难。	中性名词。	yasno-original	verified
+экзамен	4	考试	noun	m			A2	education	Завтра у меня экзамен по русскому языку.	明天我有俄语考试。	阳性名词。	yasno-original	verified
+оценка	3	分数；评价	noun	f			A2	education	Он получил хорошую оценку.	他得了个好分数。	阴性名词。	yasno-original	verified
+язык	3	语言；舌头	noun	m			A1	language	Русский язык — один из самых богатых языков мира.	俄语是世界上最丰富的语言之一。	阳性名词；第二格 языка́。	yasno-original	verified
+слово	3	词	noun	n			A1	language	Я не знаю этого слова.	我不认识这个词。	中性名词；复数 слова́。	yasno-original	verified
+вопрос	5	问题	noun	m			A1	daily	Можно задать вам вопрос?	可以问您一个问题吗？	阳性名词。	yasno-original	verified
+ответ	4	回答	noun	m			A1	daily	На этот вопрос нет правильного ответа.	这个问题没有正确答案。	阳性名词。	yasno-original	verified
+рассказ	6	故事；短篇小说	noun	m			A2	literature	Он рассказал нам интересный рассказ.	他给我们讲了一个有趣的故事。	阳性名词。	yasno-original	verified
+история	4	历史；故事	noun	f			A2	literature	Это длинная и грустная история.	这是一个又长又悲伤的故事。	阴性名词。	yasno-original	verified
+музыка	2	音乐	noun	f			A1	daily	Я люблю классическую музыку.	我喜欢古典音乐。	阴性名词。	yasno-original	verified
+песня	2	歌	noun	f			A1	daily	Эта песня мне очень нравится.	我很喜欢这首歌。	阴性名词；复数 пе́сни。	yasno-original	verified
+фильм	2	电影	noun	m			A1	daily	Вчера мы смотрели новый фильм.	昨天我们看了一部新电影。	阳性名词。	yasno-original	verified
+картина	5	画；画作	noun	f			A2	literature	Эта картина висит в музее.	这幅画挂在博物馆里。	阴性名词；也指电影、情景。	yasno-original	verified
+подарок	4	礼物	noun	m			A1	daily	Какой прекрасный подарок!	多么漂亮的礼物啊！	阳性名词；第二格 пода́рка。	yasno-original	verified
+деньги	2	钱	noun	pl			A1	business	У меня нет денег.	我没有钱。	只有复数；第二格 де́нег。	yasno-original	verified
+цена	4	价格	noun	f			A2	business	Цена билета — пятьсот рублей.	票价是五百卢布。	阴性名词；变格重音移后：це́ну，复数 це́ны。	yasno-original	verified
+рубль	2	卢布	noun	m			A1	business	Эта книга стоит триста рублей.	这本书值三百卢布。	阳性名词；复数 рубли́。	yasno-original	verified
+ошибка	3	错误	noun	f			A1	education	В диктанте он сделал две ошибки.	听写中他犯了两个错误。	阴性名词。	yasno-original	verified
+общество	1	社会	noun	n			B1	news	Современное общество быстро меняется.	现代社会变化很快。	中性名词。	yasno-original	verified
+государство	6	国家	noun	n			B1	news	Это государство находится в Восточной Европе.	这个国家位于东欧。	中性名词。	yasno-original	verified
+правительство	5	政府	noun	n			B1	news	Правительство приняло новый закон.	政府通过了新法律。	中性名词。	yasno-original	verified
+президент	7	总统	noun	m			B1	news	Президент выступил с речью в парламенте.	总统在议会发表了讲话。	阳性名词。	yasno-original	verified
+министр	4	部长	noun	m			B1	news	Министр ответил на вопросы журналистов.	部长回答了记者的问题。	阳性名词。	yasno-original	verified
+закон	4	法律；定律	noun	m			B1	news	Закон вступил в силу с первого января.	法律自一月一日起生效。	阳性名词。	yasno-original	verified
+право	3	权利；法律	noun	n			B1	news	Каждый человек имеет право на образование.	每个人都有受教育的权利。	中性名词；复数 права́。	yasno-original	verified
+суд	2	法院；审判	noun	m			B1	news	Суд вынес справедливое решение.	法院作出了公正的判决。	阳性名词。	yasno-original	verified
+полиция	4	警察（机构）	noun	f			B1	news	Полиция прибыла на место происшествия через пять минут.	警察五分钟后到达了事发现场。	阴性名词。	yasno-original	verified
+гражданин	3	公民	noun	m			B1	news	Каждый гражданин страны обязан платить налоги.	每个公民都必须纳税。	阳性名词；复数 гра́ждане。	yasno-original	verified
+народ	4	人民；民族	noun	m			B1	literature	Русский народ славится своим гостеприимством.	俄罗斯人民以好客著称。	阳性名词，通常用单数。	yasno-original	verified
+население	6	人口；居民	noun	n			B1	news	Население города составляет один миллион человек.	该市人口为一百万。	中性名词。	yasno-original	verified
+культура	6	文化	noun	f			B1	literature	Русская культура оказала большое влияние на мир.	俄罗斯文化对世界产生了很大影响。	阴性名词。	yasno-original	verified
+искусство	4	艺术	noun	n			B1	literature	Он изучает искусство в университете.	他在大学学习艺术。	中性名词。	yasno-original	verified
+наука	3	科学	noun	f			B1	science	Современная наука развивается очень быстро.	现代科学发展得非常快。	阴性名词。	yasno-original	verified
+образование	8	教育	noun	n			B1	education	Без хорошего образования трудно найти работу.	没有良好的教育很难找到工作。	中性名词。	yasno-original	verified
+медицина	6	医学；医疗	noun	f			B1	health	Медицина в этой стране бесплатная.	这个国家的医疗是免费的。	阴性名词。	yasno-original	verified
+здоровье	5	健康	noun	n			A2	health	Курение вредит здоровью.	吸烟有害健康。	中性名词。	yasno-original	verified
+спорт	3	体育	noun	m			A1	health	Занятия спортом укрепляют здоровье.	体育运动增强体质。	阳性名词。	yasno-original	verified
+природа	5	自然	noun	f			A2	science	Мы любим отдыхать на природе.	我们喜欢在大自然中休息。	阴性名词。	yasno-original	verified
+экология	5	生态学；生态	noun	f			B1	science	Экология города вызывает беспокойство учёных.	城市生态令科学家担忧。	阴性名词。	yasno-original	verified
+климат	3	气候	noun	m			B1	science	Климат здесь мягкий и тёплый.	这里气候温和温暖。	阳性名词。	yasno-original	verified
+энергия	3	能量；能源	noun	f			B1	science	Солнечная энергия становится всё популярнее.	太阳能越来越受欢迎。	阴性名词。	yasno-original	verified
+ресурс	4	资源	noun	m			B2	business	Природные ресурсы страны богаты.	这个国家的自然资源丰富。	阳性名词，重音在 су́。	yasno-original	verified
+отрасль	1	部门；行业	noun	f			B2	business	Эта отрасль экономики развивается быстрыми темпами.	这个经济部门发展迅速。	阴性名词，第三变格法。	yasno-original	verified
+экономика	5	经济	noun	f			B1	business	Экономика страны растёт из года в год.	国家经济逐年增长。	阴性名词。	yasno-original	verified
+финансы	4	财政；金融	noun	pl			B1	business	Он хорошо разбирается в финансах.	他很懂金融。	常用复数；单数 фина́нс 罕用。	yasno-original	verified
+налог	4	税	noun	m			B1	business	Компания платит налоги четыре раза в год.	公司一年交四次税。	阳性名词。	yasno-original	verified
+доход	4	收入	noun	m			B1	business	Его доход вырос на десять процентов.	他的收入增长了百分之十。	阳性名词；常与 расхо́д 相对。	yasno-original	verified
+расход	5	支出	noun	m			B1	business	Расходы на жильё значительно выросли.	住房支出大幅上涨。	阳性名词；常用复数 расхо́ды。	yasno-original	verified
+бюджет	5	预算	noun	m			B2	business	Бюджет проекта был утверждён в марте.	项目预算于三月获批。	阳性名词。	yasno-original	verified
+валюта	4	货币；外汇	noun	f			B1	business	В обменниках можно купить иностранную валюту.	兑换点可以买到外币。	阴性名词。	yasno-original	verified
+кредит	5	贷款；信用	noun	m			B1	business	Он взял кредит на покупку машины.	他贷款买了车。	阳性名词。	yasno-original	verified
+инвестиция	7	投资	noun	f			B2	business	Иностранные инвестиции помогли развитию региона.	外资帮助了该地区的发展。	阴性名词。	yasno-original	verified
+компания	5	公司	noun	f			B1	business	Эта компания работает на рынке двадцать лет.	这家公司已在市场上经营二十年。	阴性名词；也指「同伴」。	yasno-original	verified
+фирма	2	商行；公司	noun	f			B1	business	Наша фирма поставляет оборудование в десять стран.	我们公司向十个国家供应设备。	阴性名词。	yasno-original	verified
+предприятие	8	企业	noun	n			B1	business	На этом предприятии работает более тысячи человек.	这家企业有一千多名员工。	中性名词。	yasno-original	verified
+корпорация	7	公司；集团	noun	f			B2	business	Крупная корпорация открыла новый офис в Азии.	一家大型集团在亚洲开设了新办事处。	阴性名词。	yasno-original	verified
+руководитель	8	领导者；负责人	noun	m			B1	business	Руководитель провёл совещание до обеда.	负责人在午饭前开了会。	阳性名词，通用于男女。	yasno-original	verified
+сотрудник	5	员工；工作人员	noun	m			B1	business	Каждый сотрудник имеет своё рабочее место.	每位员工都有自己的工位。	阳性名词；女性也可用 сотру́дница。	yasno-original	verified
+коллектив	8	集体；团队	noun	m			B1	business	Наш коллектив очень дружный.	我们的团队非常团结。	阳性名词。	yasno-original	verified
+команда	2	团队；队	noun	f			B1	business	Эта команда выиграла чемпионат мира.	这支队伍赢得了世界冠军。	阴性名词。	yasno-original	verified
+встреча	5	会面；会议	noun	f			B1	business	Встреча начнётся в три часа.	会议三点开始。	阴性名词。	yasno-original	verified
+переговоры	8	谈判	noun	pl			B2	business	Переговоры длились почти весь день.	谈判持续了几乎一整天。	常用复数；单数 перегово́р 罕用。	yasno-original	verified
+контракт	6	合同	noun	m			B1	business	Обе стороны подписали контракт.	双方签署了合同。	阳性名词。	yasno-original	verified
+договор	6	协议；合同	noun	m			B1	business	Мы заключили договор на три года.	我们签订了三年的合同。	阳性名词；复数 догово́ры。	yasno-original	verified
+соглашение	7	协议；一致	noun	n			B2	business	Стороны достигли соглашения по всем вопросам.	双方在所有问题上达成了一致。	中性名词。	yasno-original	verified
+решение	4	决定；解决	noun	n			B1	business	Это решение оказалось правильным.	这个决定证明是对的。	中性名词。	yasno-original	verified
+план	3	计划	noun	m			A2	business	Мы составили план работы на следующий месяц.	我们制定了下个月的工作计划。	阳性名词。	yasno-original	verified
+задача	4	任务；题目	noun	f			B1	education	Эта задача оказалась труднее, чем мы думали.	这道题比我们想的要难。	阴性名词。	yasno-original	verified
+проблема	6	问题；难题	noun	f			B1	daily	Нам нужно решить эту проблему как можно скорее.	我们需要尽快解决这个问题。	阴性名词。	yasno-original	verified
+результат	8	结果	noun	m			B1	business	Результат эксперимента превзошёл ожидания.	实验结果超出了预期。	阳性名词。	yasno-original	verified
+успех	4	成功	noun	m			A2	daily	Его последняя книга имела огромный успех.	他最近的书获得了巨大成功。	阳性名词。	yasno-original	verified
+опыт	1	经验；实验	noun	m			B1	business	У него большой опыт работы в этой сфере.	他在这个领域有丰富的工作经验。	阳性名词；复数 о́пыты 多指实验。	yasno-original	verified
+возможность	5	可能性；机会	noun	f			B1	daily	У нас есть возможность поехать за границу.	我们有机会出国。	阴性名词。	yasno-original	verified
+причина	5	原因	noun	f			B1	daily	Какова причина его отъезда?	他离开的原因是什么？	阴性名词。	yasno-original	verified
+следствие	3	结果；后果	noun	n			B2	news	В следствие этого пострадали десять семей.	因此有十户人家受害。	中性名词；注意也有前置词 «в сле́дствие»（由于）。	yasno-original	verified
+условие	4	条件	noun	n			B1	business	Он согласился на эти условия.	他同意了这些条件。	中性名词。	yasno-original	verified
+требование	3	要求	noun	n			B2	business	Все требования клиента были учтены.	客户的所有要求都得到了考虑。	中性名词。	yasno-original	verified
+предложение	8	建议；供应	noun	n			B1	business	Ваше предложение очень интересное.	您的建议很有意思。	中性名词；也指语法上的「句子」。	yasno-original	verified
+спрос	4	需求	noun	m			B2	business	Спрос на эту продукцию растёт.	这种产品的需求在增长。	阳性名词；通常只用单数。	yasno-original	verified
+конкуренция	7	竞争	noun	f			B2	business	Конкуренция на рынке очень высокая.	市场竞争非常激烈。	阴性名词。	yasno-original	verified
+прибыль	3	利润	noun	f			B2	business	Прибыль компании выросла в два раза.	公司利润增长了一倍。	阴性名词。	yasno-original	verified
+убыток	3	亏损	noun	m			B2	business	В этом году компания понесла убытки.	今年公司出现了亏损。	阳性名词；常用复数 убы́тки。	yasno-original	verified
+качество	2	质量	noun	n			B1	business	Мы гарантируем высокое качество.	我们保证高质量。	中性名词。	yasno-original	verified
+количество	4	数量	noun	n			B1	daily	Количество товаров ограничено.	商品数量有限。	中性名词。	yasno-original	verified
+объём	4	体积；规模	noun	m			B2	business	Объём продаж увеличился на двадцать процентов.	销售额增长了百分之二十。	阳性名词。	yasno-original	verified
+уровень	1	水平；层面	noun	m			B1	daily	Уровень воды в реке поднялся.	河水水位上涨了。	阳性名词；第二格 у́ровня。	yasno-original	verified
+показатель	6	指标	noun	m			B2	business	Это важный показатель работы предприятия.	这是企业工作的重要指标。	阳性名词。	yasno-original	verified
+критерий	5	标准；准则	noun	m			B2	business	Главный критерий — это качество.	主要标准是质量。	阳性名词。	yasno-original	verified
+стандарт	6	标准	noun	m			B2	business	Это оборудование соответствует мировым стандартам.	这种设备符合国际标准。	阳性名词。	yasno-original	verified
+метод	2	方法	noun	m			B1	science	Этот метод используется по всему миру.	这种方法在全世界被使用。	阳性名词。	yasno-original	verified
+подход	5	方法；态度	noun	m			B2	business	Нужен новый подход к решению проблемы.	解决问题需要新方法。	阳性名词。	yasno-original	verified
+принцип	3	原则	noun	m			B2	business	Он человек высоких принципов.	他是个原则性很强的人。	阳性名词。	yasno-original	verified
+процесс	5	过程	noun	m			B1	science	Процесс обучения требует терпения.	学习过程需要耐心。	阳性名词。	yasno-original	verified
+система	5	系统；制度	noun	f			B1	tech	Эта система работает надёжно.	这个系统运行可靠。	阴性名词。	yasno-original	verified
+структура	7	结构	noun	f			B2	science	Структура почвы здесь особенная.	这里的土壤结构很特别。	阴性名词。	yasno-original	verified
+элемент	5	元素；成分	noun	m			B1	science	Золото — это химический элемент.	黄金是一种化学元素。	阳性名词。	yasno-original	verified
+фактор	2	因素	noun	m			B2	science	Время — важный фактор успеха.	时间是成功的重要因素。	阳性名词。	yasno-original	verified
+аспект	4	方面	noun	m			B2	business	Мы обсудили этот аспект подробно.	我们详细讨论了这个方面。	阳性名词。	yasno-original	verified
+форма	2	形式；形状	noun	f			B1	daily	Эта форма работы очень удобна.	这种工作形式很方便。	阴性名词。	yasno-original	verified
+роль	2	作用；角色	noun	f			B1	literature	Он сыграл главную роль в фильме.	他在电影中扮演了主要角色。	阴性名词，第三变格法。	yasno-original	verified
+функция	2	功能	noun	f			B2	tech	У этого прибора много полезных функций.	这个仪器有很多有用的功能。	阴性名词。	yasno-original	verified
+значение	5	意义；含义	noun	n			B1	language	Каждый человек придаёт этому слову своё значение.	每个人赋予这个词自己的含义。	中性名词。	yasno-original	verified
+содержание	7	内容	noun	n			B2	literature	Содержание книги очень глубокое.	这本书的内容很深刻。	中性名词。	yasno-original	verified
+контекст	5	语境；上下文	noun	m			B2	language	Перевод слова зависит от контекста.	词的翻译取决于上下文。	阳性名词。	yasno-original	verified
+информация	7	信息	noun	f			B1	tech	Современный человек получает много информации.	现代人接收大量信息。	阴性名词。	yasno-original	verified
+данные	2	数据；资料	noun	pl			B1	tech	Эти данные подтверждают нашу гипотезу.	这些数据证实了我们的假设。	常用复数；单数 да́нное 指「一个数据/已知条件」。	yasno-original	verified
+знание	3	知识	noun	n			B1	education	Знания — это сила.	知识就是力量。	中性名词；常用复数 зна́ния。	yasno-original	verified
+идея	3	想法；主意	noun	f			B1	daily	У меня есть интересная идея.	我有个有趣的想法。	阴性名词。	yasno-original	verified
+мысль	2	思想；念头	noun	f			B1	literature	Эта мысль не давала ему покоя.	这个念头使他不得安宁。	阴性名词，第三变格法。	yasno-original	verified
+мнение	3	意见；看法	noun	n			B1	daily	По моему мнению, он прав.	依我看，他是对的。	中性名词。	yasno-original	verified
+взгляд	5	目光；观点	noun	m			B2	daily	У него свой взгляд на эту проблему.	他对这个问题有自己的看法。	阳性名词。	yasno-original	verified
+позиция	4	立场；位置	noun	f			B2	news	Страна занимает твёрдую позицию по этому вопросу.	该国在这个问题上持坚定立场。	阴性名词。	yasno-original	verified
+аргумент	4	论据；理由	noun	m			B2	language	Этот аргумент кажется мне убедительным.	这个论据在我看来很有说服力。	阳性名词。	yasno-original	verified
+пример	5	例子	noun	m			A2	education	Приведите, пожалуйста, пример.	请举个例子。	阳性名词。	yasno-original	verified
+образ	1	形象；方式	noun	m			B2	literature	В романе создан яркий образ героя.	小说塑造了鲜明的主人公形象。	阳性名词；复数 о́бразы。	yasno-original	verified
+символ	2	象征；符号	noun	m			B2	literature	Голубь — символ мира.	鸽子是和平的象征。	阳性名词。	yasno-original	verified
+традиция	5	传统	noun	f			B1	literature	Эта традиция сохранилась до наших дней.	这个传统保留至今。	阴性名词。	yasno-original	verified
+обычай	3	风俗	noun	m			B2	literature	Местные обычаи отличаются от наших.	当地风俗与我们的不同。	阳性名词。	yasno-original	verified
+праздник	3	节日	noun	m			A2	daily	С праздником! — Спасибо!	节日快乐！——谢谢！	阳性名词；重音在 пра́з。	yasno-original	verified
+религия	4	宗教	noun	f			B2	literature	В этой стране свобода религии.	这个国家有宗教信仰自由。	阴性名词。	yasno-original	verified
+философия	6	哲学	noun	f			B2	literature	Его философия проста: живи и радуйся.	他的哲学很简单：好好生活，享受快乐。	阴性名词。	yasno-original	verified
+мораль	4	道德	noun	f			B2	literature	Это не нарушает норм морали.	这不违反道德规范。	阴性名词。	yasno-original	verified
+ценность	2	价值	noun	f			B2	literature	Семья — главная ценность для него.	家庭对他来说是最大的价值。	阴性名词。	yasno-original	verified
+идеал	4	理想	noun	m			B2	literature	Он всю жизнь стремился к своему идеалу.	他一生都在追求自己的理想。	阳性名词。	yasno-original	verified
+власть	3	权力；政权	noun	f			B2	news	Власть должна служить народу.	政权应当为人民服务。	阴性名词，第三变格法。	yasno-original	verified
+выборы	2	选举	noun	pl			B1	news	Выборы президента прошли в декабре.	总统选举在十二月举行。	常用复数；单数 вы́бор 指「选择」。	yasno-original	verified
+политика	4	政治；政策	noun	f			B1	news	Внешняя политика страны осталась прежней.	该国的对外政策保持不变。	阴性名词。	yasno-original	verified
+политик	4	政治家	noun	m			B2	news	Он известный политик и дипломат.	他是著名的政治家和外交家。	阳性名词。	yasno-original	verified
+журналист	7	记者	noun	m			B1	news	Журналист задал министру трудный вопрос.	记者向部长提了个尖锐的问题。	阳性名词。	yasno-original	verified
+репортаж	7	报道	noun	m			B2	news	Репортаж с места событий вёл наш корреспондент.	我们的记者在现场做了报道。	阳性名词。	yasno-original	verified
+интервью	8	采访；访谈	noun	n			B1	news	Он дал интервью популярному журналу.	他接受了一家知名杂志的采访。	中性名词，不变格。	yasno-original	verified
+статья	6	文章；条文	noun	f			B1	news	Статья появилась в последнем номере журнала.	文章刊登在最新一期杂志上。	阴性名词；复数 ста́тьи。	yasno-original	verified
+заголовок	6	标题	noun	m			B1	news	Заголовок статьи привлёк моё внимание.	文章的标题吸引了我的注意。	阳性名词；第二格 заголо́вка。	yasno-original	verified
+событие	4	事件	noun	n			B1	news	Это событие получило широкий отклик в прессе.	这一事件在媒体上引起了广泛反响。	中性名词。	yasno-original	verified
+ситуация	5	局势；情况	noun	f			B1	news	Ситуация постепенно улучшается.	局势正在逐步好转。	阴性名词。	yasno-original	verified
+кризис	3	危机	noun	m			B2	news	Экономический кризис затронул многие отрасли.	经济危机波及许多行业。	阳性名词。	yasno-original	verified
+реформа	4	改革	noun	f			B2	news	Реформа образования вызвала споры.	教育改革引发了争论。	阴性名词。	yasno-original	verified
+оппозиция	6	反对派；反对	noun	f			B2	news	Оппозиция потребовала пересмотра закона.	反对派要求重新审议该法律。	阴性名词。	yasno-original	verified
+компьютер	6	电脑	noun	m			A2	tech	Мой компьютер работает медленно.	我的电脑运行很慢。	阳性名词。	yasno-original	verified
+интернет	7	互联网	noun	m			A2	tech	В интернете можно найти почти всё.	互联网上几乎什么都能找到。	阳性名词。	yasno-original	verified
+сайт	2	网站	noun	m			B1	tech	Официальный сайт компании обновили.	公司官网更新了。	阳性名词。	yasno-original	verified
+программа	6	程序；节目	noun	f			B1	tech	Эта программа помогает учить слова.	这个程序有助于背单词。	阴性名词。	yasno-original	verified
+файл	2	文件	noun	m			A2	tech	Сохрани файл под другим именем.	把文件另存为别的名字。	阳性名词。	yasno-original	verified
+папка	2	文件夹	noun	f			A2	tech	Все документы лежат в одной папке.	所有文件都在一个文件夹里。	阴性名词。	yasno-original	verified
+экран	4	屏幕	noun	m			A2	tech	Солнце отражается на экране телефона.	阳光反射在手机屏幕上。	阳性名词。	yasno-original	verified
+клавиатура	8	键盘	noun	f			A2	tech	У ноутбука сломалась клавиатура.	笔记本电脑的键盘坏了。	阴性名词。	yasno-original	verified
+мышь	2	鼠标；老鼠	noun	f			A2	tech	Беспроводная мышь работает от батарейки.	无线鼠标用电池供电。	阴性名词，第三变格法。	yasno-original	verified
+телефон	6	电话；手机	noun	m			A1	tech	У меня разрядился телефон.	我的手机没电了。	阳性名词。	yasno-original	verified
+смартфон	7	智能手机	noun	m			A2	tech	Он постоянно смотрит в свой смартфон.	他总是盯着自己的智能手机。	阳性名词。	yasno-original	verified
+приложение	7	应用程序；附件	noun	n			B1	tech	Я скачал приложение для изучения языков.	我下载了一个学语言的应用程序。	中性名词。	yasno-original	verified
+сообщение	6	消息；通知	noun	n			A2	tech	Я получил ваше сообщение.	我收到了您的消息。	中性名词。	yasno-original	verified
+сеть	2	网络	noun	f			B1	tech	В этом районе плохая сеть.	这个地区网络信号不好。	阴性名词，第三变格法。	yasno-original	verified
+алгоритм	6	算法	noun	m			B2	tech	Этот алгоритм сортирует данные за миллисекунды.	这个算法几毫秒就能排序数据。	阳性名词。	yasno-original	verified
+пароль	4	密码	noun	m			A2	tech	Никому не сообщай свой пароль.	不要把密码告诉任何人。	阳性名词。	yasno-original	verified
+пользователь	2	用户	noun	m			B1	tech	Каждый пользователь может настроить интерфейс под себя.	每个用户都可以按自己的习惯设置界面。	阳性名词。	yasno-original	verified
+технология	7	技术	noun	f			B1	tech	Новые технологии меняют нашу жизнь.	新技术改变着我们的生活。	阴性名词。	yasno-original	verified
+устройство	5	设备；装置	noun	n			B1	tech	Это устройство работает без проводов.	这个设备不用电线就能工作。	中性名词。	yasno-original	verified
+новость	2	新闻；消息	noun	f			A2	news	Эта новость всех удивила.	这条消息让大家都很吃惊。	阴性名词；常用复数 но́вости。	yasno-original	verified
+исследование	5	研究	noun	n			B2	science	Исследование показало интересные результаты.	研究显示了有趣的结果。	中性名词。	yasno-original	verified
+эксперимент	9	实验	noun	m			B1	science	Этот эксперимент провели в лаборатории.	这个实验是在实验室进行的。	阳性名词。	yasno-original	verified
+гипотеза	4	假说	noun	f			B2	science	Учёные проверили эту гипотезу.	科学家验证了这个假说。	阴性名词。	yasno-original	verified
+теория	3	理论	noun	f			B1	science	На практике теория работает не всегда.	理论在实践中并非总是行得通。	阴性名词。	yasno-original	verified
+открытие	5	发现；开启	noun	n			B1	science	Это открытие изменило науку.	这一发现改变了科学。	中性名词。	yasno-original	verified
+изобретение	8	发明	noun	n			B1	science	Колесо — одно из величайших изобретений.	轮子是最伟大的发明之一。	中性名词。	yasno-original	verified
+учёный	3	科学家	noun	m			B1	science	Известный учёный прочёл лекцию о климате.	一位著名科学家做了关于气候的讲座。	阳性名词，也作形容词「学术的」；变格时 ё → е：учёного。	yasno-original	verified
+лаборатория	8	实验室	noun	f			B1	science	В лаборатории идёт работа над новым препаратом.	实验室正在研制新药。	阴性名词。	yasno-original	verified
+анализ	3	分析；化验	noun	m			B1	science	Врач направил его на анализ крови.	医生让他去做血液化验。	阳性名词。	yasno-original	verified
+вывод	2	结论；推论	noun	m			B1	science	Из этого можно сделать важный вывод.	由此可以得出重要结论。	阳性名词。	yasno-original	verified
+доказательство	6	证据；证明	noun	n			B2	science	Это серьёзное доказательство его вины.	这是他罪行的有力证据。	中性名词。	yasno-original	verified
+вещество	8	物质	noun	n			B1	science	Это вещество хорошо растворяется в воде.	这种物质易溶于水。	中性名词；复数 вещества́。	yasno-original	verified
+масса	2	质量；大量	noun	f			B1	science	Масса тела измеряется в килограммах.	物体质量以千克计量。	阴性名词。	yasno-original	verified
+скорость	3	速度	noun	f			B1	science	Скорость света почти триста тысяч километров в секунду.	光速接近每秒三十万公里。	阴性名词；复数 ско́рости。	yasno-original	verified
+расстояние	7	距离	noun	n			B1	science	Расстояние между городами — сто километров.	两座城市之间的距离是一百公里。	中性名词。	yasno-original	verified
+давление	5	压力	noun	n			B2	science	Атмосферное давление сегодня ниже нормы.	今天气压低于正常值。	中性名词。	yasno-original	verified
+атмосфера	7	大气；气氛	noun	f			B2	science	Атмосфера Земли защищает нас от радиации.	地球大气保护我们免受辐射。	阴性名词。	yasno-original	verified
+кислород	7	氧气	noun	m			B1	science	Без кислорода жизнь невозможна.	没有氧气生命就不可能存在。	阳性名词，通常只用单数。	yasno-original	verified
+белок	4	蛋白质	noun	m			B2	health	Мясо и яйца богаты белком.	肉和蛋富含蛋白质。	阳性名词；变格时 о 脱落：белка́。	yasno-original	verified
+клетка	3	细胞	noun	f			B2	science	Организм человека состояит из миллионов клеток.	人体由数百万个细胞组成。	阴性名词。	yasno-original	verified
+тело	2	身体；物体	noun	n			B1	health	Вода занимает большую часть тела человека.	水占人体的很大一部分。	中性名词；复数 тела́。	yasno-original	verified
+эволюция	5	进化	noun	f			B2	science	Эволюция действует на протяжении миллионов лет.	进化在数百万年间发生作用。	阴性名词。	yasno-original	verified
+планета	5	行星	noun	f			B1	science	Земля — третья планета от Солнца.	地球是离太阳第三近的行星。	阴性名词。	yasno-original	verified
+Вселенная	5	宇宙	noun	f			B2	science	Вселенная расширяется с каждой секундой.	宇宙每秒钟都在膨胀。	阴性名词，按形容词变格；也可作形容词「宇宙的」。	yasno-original	verified
+галактика	4	星系	noun	f			B2	science	Наша галактика называется Млечный Путь.	我们的星系叫银河系。	阴性名词。	yasno-original	verified
+болезнь	4	疾病	noun	f			A2	health	Эта болезнь легко лечится.	这种病很容易治。	阴性名词，第三变格法。	yasno-original	verified
+симптом	6	症状	noun	m			B2	health	Жар и кашель — частые симптомы простуды.	发烧和咳嗽是感冒的常见症状。	阳性名词。	yasno-original	verified
+лечение	4	治疗	noun	n			B1	health	Лечение заняло три недели.	治疗花了三周时间。	中性名词。	yasno-original	verified
+лекарство	4	药	noun	n			A2	health	Принимайте лекарство три раза в день.	请每天服药三次。	中性名词。	yasno-original	verified
+таблетка	5	药片	noun	f			A2	health	Выпей одну таблетку после еды.	饭后吃一片药。	阴性名词。	yasno-original	verified
+диагноз	3	诊断	noun	m			B2	health	Врач поставил ему точный диагноз.	医生给他做出了准确的诊断。	阳性名词。	yasno-original	verified
+операция	5	手术；操作	noun	f			B1	health	Операция прошла успешно.	手术进行得很成功。	阴性名词。	yasno-original	verified
+вакцина	5	疫苗	noun	f			B2	health	Вакцина защищает от опасной болезни.	疫苗能预防危险的疾病。	阴性名词。	yasno-original	verified
+иммунитет	8	免疫力	noun	m			B2	health	Спорт укрепляет иммунитет.	运动增强免疫力。	阳性名词，通常只用单数。	yasno-original	verified
+питание	4	饮食；营养	noun	n			B1	health	Правильное питание — залог здоровья.	合理的饮食是健康的保证。	中性名词。	yasno-original	verified
+диета	3	饮食疗法；节食	noun	f			B1	health	Он сидит на строгой диете.	他在严格节食。	阴性名词。	yasno-original	verified
+упражнение	7	练习；锻炼	noun	n			A2	health	Это упражнение полезно для спины.	这个练习对背部有好处。	中性名词。	yasno-original	verified
+сон	2	睡眠；梦	noun	m			A2	health	Мне нужен здоровый сон.	我需要健康的睡眠。	阳性名词；第二格 сна。	yasno-original	verified
+усталость	4	疲劳	noun	f			B1	health	После работы он чувствовал сильную усталость.	下班后他感到非常疲劳。	阴性名词。	yasno-original	verified
+боль	2	疼痛	noun	f			A2	health	Боль в спине не проходила.	背痛一直没消。	阴性名词，第三变格法。	yasno-original	verified
+травма	3	损伤；创伤	noun	f			B2	health	Спортсмен получил серьёзную травму.	运动员受了重伤。	阴性名词。	yasno-original	verified
+сущность	2	本质	noun	f			C1	literature	В этом и заключается сущность проблемы.	问题的本质就在于此。	阴性名词，第三变格法。	yasno-original	verified
+предпосылка	8	前提；先决条件	noun	f			C1	science	Это необходимая предпосылка успеха.	这是成功的必要前提。	阴性名词。	yasno-original	verified
+парадокс	6	悖论；怪事	noun	m			C1	science	Это настоящий парадокс времени.	这是真正的时间悖论。	阳性名词。	yasno-original	verified
+противоречие	9	矛盾	noun	n			C1	literature	Между ними возникло серьёзное противоречие.	他们之间产生了严重矛盾。	中性名词。	yasno-original	verified
+последствие	5	后果	noun	n			B2	news	Это имело серьёзные последствия.	这造成了严重后果。	中性名词；常用复数。	yasno-original	verified
+обстоятельство	6	情况；情节	noun	n			B2	news	При этих обстоятельствах он не мог отказаться.	在这种情况下他无法拒绝。	中性名词。	yasno-original	verified
+преимущество	6	优势	noun	n			B2	business	Главное преимущество этой модели — надёжность.	这款车型的主要优势是可靠。	中性名词。	yasno-original	verified
+недостаток	7	缺点；不足	noun	m			B2	business	У каждого человека есть недостатки.	每个人都有缺点。	阳性名词。	yasno-original	verified
+особенность	3	特点	noun	f			B2	science	Эта особенность отличает русский язык от других.	这一特点使俄语有别于其他语言。	阴性名词。	yasno-original	verified
+отличие	4	区别	noun	n			B2	language	Между ними нет никакого отличия.	他们之间没有任何区别。	中性名词。	yasno-original	verified
+сходство	3	相似之处	noun	n			B2	language	Между этими словами есть сходство.	这些词之间有相似之处。	中性名词；注意词中 ск 后写 о：схо́дство。	yasno-original	verified
+взаимосвязь	9	相互联系	noun	f			C1	science	Учёные обнаружили тесную взаимосвязь между климатом и урожаем.	科学家发现了气候与收成之间的密切联系。	阴性名词，第三变格法。	yasno-original	verified
+закономерность	4	规律性	noun	f			C1	science	Это устойчивая закономерность развития общества.	这是社会发展的稳定规律。	阴性名词。	yasno-original	verified
+тенденция	5	趋势	noun	f			C1	news	Наблюдается тенденция к росту населения.	人口有增长的趋势。	阴性名词。	yasno-original	verified
+перспектива	9	前景	noun	f			B2	business	У этой отрасли хорошие перспективы.	这个行业前景很好。	阴性名词。	yasno-original	verified
+стратегия	6	战略	noun	f			B2	business	Компания выбрала новую стратегию развития.	公司选择了新的发展战略。	阴性名词。	yasno-original	verified
+приоритет	8	优先事项	noun	m			B2	business	Это наш главный приоритет.	这是我们的首要任务。	阳性名词。	yasno-original	verified
+ответственность	4	责任	noun	f			B1	business	Он несёт ответственность за весь проект.	他对整个项目负责。	阴性名词，第三变格法。	yasno-original	verified
+свобода	5	自由	noun	f			B1	literature	Свобода начинается с уважения к другим.	自由始于对他人的尊重。	阴性名词。	yasno-original	verified
+справедливость	9	公正	noun	f			B2	literature	Он верил в справедливость и добро.	他相信公正与善良。	阴性名词，第三变格法。	yasno-original	verified
+мировоззрение	10	世界观	noun	n			C1	literature	Чтение формирует мировоззрение человека.	阅读塑造人的世界观。	中性名词。	yasno-original	verified
+восприятие	7	感知；接受	noun	n			C1	science	Восприятие мира у детей особенное.	儿童对世界的感知很特别。	中性名词。	yasno-original	verified
+мышление	5	思维	noun	n			C1	science	Логическое мышление необходимо в науке.	逻辑思维在科学中是必需的。	中性名词。	yasno-original	verified
+сознание	5	意识	noun	n			C1	literature	Он потерял сознание на несколько секунд.	他昏迷了几秒钟。	中性名词。	yasno-original	verified
+память	2	记忆；纪念	noun	f			B1	daily	У него прекрасная память.	他的记忆力很好。	阴性名词，第三变格法。	yasno-original	verified
+воображение	8	想象力	noun	n			B2	literature	У детей богатое воображение.	孩子们想象力丰富。	中性名词。	yasno-original	verified
+интуиция	4	直觉	noun	f			B2	literature	Я доверяю своей интуиции.	我信任自己的直觉。	阴性名词。	yasno-original	verified
+мудрость	2	智慧	noun	f			C1	literature	С годами приходит мудрость.	智慧随年龄而来。	阴性名词，第三变格法。	yasno-original	verified
+судьба	6	命运	noun	f			B1	literature	Он сам строит свою судьбу.	他自己创造自己的命运。	阴性名词；复数 су́дьбы。	yasno-original	verified
+надежда	4	希望	noun	f			A2	literature	Надежда никогда не умирает.	希望永不消逝。	阴性名词；第二格 наде́жды。	yasno-original	verified
+мечта	5	梦想	noun	f			A2	daily	Уехать в Москву — его давняя мечта.	去莫斯科是他多年的梦想。	阴性名词；复数 мечты́。	yasno-original	verified
+счастье	3	幸福	noun	n			A2	daily	Счастье — это когда тебя понимают.	幸福就是有人懂你。	中性名词。	yasno-original	verified
+любовь	4	爱	noun	f			A2	literature	Любовь к книге начинается в детстве.	对书的热爱始于童年。	阴性名词，第三变格法；第二格 любви́。	yasno-original	verified
+дружба	3	友谊	noun	f			B1	literature	Наша дружба длится уже двадцать лет.	我们的友谊已经持续了二十年。	阴性名词。	yasno-original	verified
+доверие	4	信任	noun	n			B2	business	Доверие клиентов очень важно для нас.	客户的信任对我们非常重要。	中性名词。	yasno-original	verified
+уважение	5	尊重	noun	n			B2	daily	Он относится к старшим с уважением.	他尊重长辈。	中性名词。	yasno-original	verified
+внимание	5	注意；关注	noun	n			B1	daily	Спасибо за внимание!	感谢您的关注！	中性名词。	yasno-original	verified
+терпение	5	耐心	noun	n			B1	daily	У него огромное терпение.	他极有耐心。	中性名词。	yasno-original	verified
+желание	4	愿望	noun	n			B1	daily	У меня нет желания спорить.	我不想争论。	中性名词。	yasno-original	verified
+чувство	2	感觉；感情	noun	n			B1	literature	Он испытывает чувство глубокой благодарности.	他怀着深深的感激之情。	中性名词。	yasno-original	verified
+настроение	7	情绪；心情	noun	n			A2	daily	Сегодня у меня отличное настроение.	今天我心情很好。	中性名词。	yasno-original	verified
+характер	4	性格；性质	noun	m			B1	literature	У неё сильный и независимый характер.	她性格坚强独立。	阳性名词。	yasno-original	verified
+привычка	5	习惯	noun	f			B1	daily	Чтение перед сном — моя полезная привычка.	睡前阅读是我的好习惯。	阴性名词。	yasno-original	verified
+поведение	6	行为	noun	n			B2	daily	Его поведение удивило всех.	他的行为让所有人吃惊。	中性名词。	yasno-original	verified
+обязанность	3	职责；义务	noun	f			B2	business	Защита детей — наша обязанность.	保护儿童是我们的职责。	阴性名词，第三变格法。	yasno-original	verified
+выбор	2	选择	noun	m			B1	daily	Перед нами стоял трудный выбор.	我们面临着艰难的选择。	阳性名词。	yasno-original	verified
+риск	2	风险	noun	m			B1	business	Это связано с большим риском.	这与较大的风险相关。	阳性名词。	yasno-original	verified
+опасность	3	危险	noun	f			B1	daily	Об этой опасности нас предупреждали.	有人提醒过我们这种危险。	阴性名词，第三变格法。	yasno-original	verified
+удача	3	运气；成功	noun	f			B1	daily	Желаю вам удачи на экзамене!	祝您考试顺利！	阴性名词。	yasno-original	verified
+неизбежность	6	不可避免性	noun	f			C2	literature	Он понимал неизбежность перемен.	他明白变革不可避免。	阴性名词，第三变格法；来自 неизбе́жный。	yasno-original	verified
+многообразие	9	多样性	noun	n			C2	science	Языковое многообразие — богатство человечества.	语言多样性是人类的财富。	中性名词，通常只用单数。	yasno-original	verified
+целесообразность	10	合理性；合目的性	noun	f			C2	science	Специалисты обсудили целесообразность этих мер.	专家们讨论了这些措施的合理性。	阴性名词，第三变格法。	yasno-original	verified
+делать	2	做	verb		ipf	сделать	A1	daily	Я делаю уроки каждый вечер.	我每天晚上做作业。	未完成体，强调过程或经常性动作；变位 де́лаю, де́лаешь。	yasno-original	verified
+сделать	3	做完；做成	verb		pf	делать	A1	daily	Он сделал это за десять минут.	他十分钟就做完了这件事。	完成体，强调结果。	yasno-original	verified
+читать	4	读；阅读	verb		ipf	прочитать	A1	daily	Дедушка любит читать газеты.	爷爷喜欢读报。	未完成体；变位 чита́ю, чита́ешь。	yasno-original	verified
+прочитать	7	读完	verb		pf	читать	A1	daily	Я прочитал эту книгу за два дня.	我两天读完了这本书。	完成体，强调「读完」。	yasno-original	verified
+писать	4	写	verb		ipf	написать	A1	daily	Она пишет письмо другу.	她在给朋友写信。	未完成体；变位 пишу́, пи́шешь。	yasno-original	verified
+написать	6	写完；写	verb		pf	писать	A1	daily	Он написал мне длинное письмо.	他给我写了一封长信。	完成体。	yasno-original	verified
+говорить	6	说；讲（某种语言）	verb		ipf	сказать	A1	language	Он хорошо говорит по-русски.	他俄语说得好。	未完成体；变位 говорю́, говори́шь。	yasno-original	verified
+сказать	5	说（一次）；告诉	verb		pf	говорить	A1	daily	Скажи, пожалуйста, где здесь метро?	请告诉我，这儿地铁在哪儿？	完成体；变位 скажу́, ска́жешь。	yasno-original	verified
+спрашивать	4	问；询问	verb		ipf	спросить	A1	daily	Он часто спрашивает меня о работе.	他常问我工作的事。	未完成体。	yasno-original	verified
+спросить	6	问（一次）	verb		pf	спрашивать	A1	daily	Я спросил у него дорогу.	我向他问了路。	完成体；变位 спрошу́, спро́сишь。	yasno-original	verified
+отвечать	6	回答	verb		ipf	ответить	A1	daily	Студент отвечает на вопрос преподавателя.	学生在回答老师的问题。	未完成体；常接 на что。	yasno-original	verified
+ответить	4	回答（一次）	verb		pf	отвечать	A1	daily	Она не успела ответить.	她没来得及回答。	完成体。	yasno-original	verified
+понимать	6	明白；理解	verb		ipf	понять	A1	daily	Я понимаю, что ты хочешь сказать.	我明白你想说什么。	未完成体。	yasno-original	verified
+понять	4	明白；懂得	verb		pf	понимать	A1	daily	Наконец я понял эту задачу.	我终于弄懂了这道题。	完成体；变位 пойму́, поймёшь。	yasno-original	verified
+видеть	2	看见	verb		ipf	увидеть	A1	daily	Я вижу тебя в окне.	我在窗口看见你了。	未完成体；变位 ви́жу, ви́дишь。	yasno-original	verified
+увидеть	3	看见（一次）；看到	verb		pf	видеть	A1	daily	Мы увидели море и закричали от радости.	我们看见了大海，高兴得叫了起来。	完成体。	yasno-original	verified
+слышать	3	听见	verb		ipf	услышать	A1	daily	Ты слышишь этот шум?	你听见这声音了吗？	未完成体；变位 слы́шу, слы́шишь。	yasno-original	verified
+услышать	4	听见（一次）	verb		pf	слышать	A1	daily	Я услышал шаги за дверью.	我听见门后有脚步声。	完成体。	yasno-original	verified
+смотреть	6	看；观看	verb		ipf	посмотреть	A1	daily	Мы смотрим фильм вместе.	我们一起看电影。	未完成体；变位 смотрю́, смо́тришь。	yasno-original	verified
+посмотреть	8	看一下；看（一次）	verb		pf	смотреть	A1	daily	Посмотри на это фото!	看看这张照片！	完成体。	yasno-original	verified
+слушать	3	听	verb		ipf	послушать	A1	daily	Я слушаю музыку по дороге на работу.	我在上班路上听音乐。	未完成体。	yasno-original	verified
+послушать	5	听一下	verb		pf	слушать	A1	daily	Послушай, это очень красивая песня.	你听听，这首歌很美。	完成体。	yasno-original	verified
+решать	4	解决；解答	verb		ipf	решить	A2	education	Он решает задачи быстро.	他解题很快。	未完成体。	yasno-original	verified
+решить	4	决定；解决	verb		pf	решать	A2	education	Мы решили поехать на море.	我们决定去海边。	完成体；变位 решу́, реши́шь。	yasno-original	verified
+покупать	6	买	verb		ipf	купить	A1	daily	Каждую неделю она покупает цветы.	她每周都买花。	未完成体。	yasno-original	verified
+купить	4	买到	verb		pf	покупать	A1	daily	Где ты купил этот словарь?	你在哪儿买的这本词典？	完成体；变位 куплю́, ку́пишь。	yasno-original	verified
+продавать	7	卖	verb		ipf	продать	A2	daily	Они продают овощи на рынке.	他们在市场上卖蔬菜。	未完成体；变位 продаю́, продаёшь。	yasno-original	verified
+продать	5	卖掉	verb		pf	продавать	A2	daily	Он продал старую машину.	他把旧车卖了。	完成体；变位 прода́м, прода́шь。	yasno-original	verified
+давать	4	给	verb		ipf	дать	A1	daily	Учитель даёт нам много домашнего задания.	老师给我们留很多家庭作业。	未完成体；变位 даю́, даёшь。	yasno-original	verified
+дать	2	给（一次）；借出	verb		pf	давать	A1	daily	Дай мне, пожалуйста, ручку.	请把笔给我。	完成体；变位 дам, дашь, даст, дади́м, дади́те, даду́т。	yasno-original	verified
+брать	3	拿；取；借	verb		ipf	взять	A1	daily	Он всегда берёт с собой зонтик.	他总是随身带伞。	未完成体；变位 беру́, берёшь。	yasno-original	verified
+взять	3	拿（一次）；借	verb		pf	брать	A1	daily	Возьми зонтик, может пойти дождь.	带上伞吧，可能会下雨。	完成体；变位 возьму́, возьмёшь。	yasno-original	verified
+класть	3	放；搁	verb		ipf	положить	A2	daily	Мама кладёт книгу на стол.	妈妈把书放在桌上。	未完成体；变位 кладу́, кладёшь；只用于未完成体。	yasno-original	verified
+положить	6	放下；放到	verb		pf	класть	A2	daily	Положи книгу на стол.	把书放到桌上。	完成体；变位 положу́, поло́жишь。	yasno-original	verified
+находить	6	找到；发现	verb		ipf	найти	A2	daily	Он быстро находит общий язык с людьми.	他很快就能与人找到共同语言。	未完成体；变位 нахожу́, нахо́дишь。	yasno-original	verified
+найти	5	找到	verb		pf	находить	A2	daily	Где ты нашёл этот ключ?	你在哪儿找到这把钥匙的？	完成体；变位 найду́, найдёшь；过去时 нашёл, нашла́。	yasno-original	verified
+терять	4	丢失；失去	verb		ipf	потерять	A2	daily	Я часто теряю ключи.	我经常丢钥匙。	未完成体。	yasno-original	verified
+потерять	6	丢失；失去	verb		pf	терять	A2	daily	Она потеряла паспорт в аэропорту.	她在机场丢了护照。	完成体。	yasno-original	verified
+начинать	6	开始（做某事）	verb		ipf	начать	A2	daily	Он начинает работать в восемь.	他八点开始工作。	未完成体；变位 начина́ю, начина́ешь。	yasno-original	verified
+начать	4	开始	verb		pf	начинать	A2	daily	Мы начали обсуждение проекта.	我们开始了项目讨论。	完成体；变位 начну́, начнёшь。	yasno-original	verified
+заканчивать	4	结束；完成	verb		ipf	закончить	A2	daily	Она заканчивает работу в шесть часов.	她六点结束工作。	未完成体。	yasno-original	verified
+закончить	4	结束；毕业	verb		pf	заканчивать	A2	daily	Когда ты закончишь университет?	你什么时候大学毕业？	完成体；变位 зако́нчу, зако́нчишь。	yasno-original	verified
+открывать	7	打开；开办	verb		ipf	открыть	A1	daily	Магазин открывает двери в восемь.	商店八点开门。	未完成体。	yasno-original	verified
+открыть	5	打开；开	verb		pf	открывать	A1	daily	Он открыл окно и вдохнул свежий воздух.	他打开窗户，吸了一口新鲜空气。	完成体；变位 откро́ю, откро́ешь。	yasno-original	verified
+закрывать	7	关上；关闭	verb		ipf	закрыть	A1	daily	Не забывай закрывать кран.	别忘了关水龙头。	未完成体。	yasno-original	verified
+закрыть	5	关上；关	verb		pf	закрывать	A1	daily	Закрой, пожалуйста, окно.	请把窗户关上。	完成体；变位 закро́ю, закро́ешь。	yasno-original	verified
+строить	4	建造	verb		ipf	построить	A2	daily	Они строят дом за городом.	他们在城外盖房子。	未完成体；变位 стро́ю, стро́ишь。	yasno-original	verified
+построить	6	建成	verb		pf	строить	A2	daily	Этот мост построили сто лет назад.	这座桥是一百年前建的。	完成体。	yasno-original	verified
+готовить	4	准备；做饭	verb		ipf	приготовить	A1	daily	Мама готовит обед.	妈妈在做午饭。	未完成体；变位 гото́влю, гото́вишь。	yasno-original	verified
+приготовить	7	做好（饭菜）；准备	verb		pf	готовить	A1	daily	Я приготовил ужин для всей семьи.	我为全家人做了晚饭。	完成体。	yasno-original	verified
+учить	3	学；背；教	verb		ipf	выучить	A1	education	Он учит русские слова.	他在背俄语单词。	未完成体；变位 учу́, у́чишь；учить что 背、学，учить кого 教某人。	yasno-original	verified
+выучить	2	学会；背熟	verb		pf	учить	A1	education	Я выучил стихотворение наизусть.	我把这首诗背熟了。	完成体。	yasno-original	verified
+изучать	5	学习；研究（学科）	verb		ipf	изучить	A2	education	Мы изучаем экономику.	我们学习经济学。	未完成体；指系统地学习某一学科。	yasno-original	verified
+изучить	5	研究透；学会	verb		pf	изучать	A2	education	Учёный изучил все документы.	科学家研究了所有文件。	完成体。	yasno-original	verified
+отдыхать	6	休息	verb		ipf	отдохнуть	A1	daily	По выходным мы отдыхаем на даче.	周末我们在别墅休息。	未完成体。	yasno-original	verified
+отдохнуть	7	休息一下	verb		pf	отдыхать	A1	daily	Давай отдохнём немного.	咱们休息一会儿吧。	完成体；变位 отдохну́, отдохнёшь。	yasno-original	verified
+помогать	6	帮助	verb		ipf	помочь	A2	daily	Он часто помогает маме по дому.	他常帮妈妈做家务。	未完成体；помогать кому 接第三格。	yasno-original	verified
+помочь	4	帮上一次忙	verb		pf	помогать	A2	daily	Ты можешь мне помочь?	你能帮我一下吗？	完成体；变位 помогу́, помо́жешь。	yasno-original	verified
+мешать	4	妨碍；打扰	verb		ipf	помешать	B1	daily	Шум мешает мне работать.	噪音妨碍我工作。	未完成体；мешать кому 接第三格。	yasno-original	verified
+помешать	6	妨碍了；打扰了	verb		pf	мешать	B1	daily	Он помешал мне закончить работу.	他妨碍了我完成工作。	完成体。	yasno-original	verified
+работать	4	工作；运转	verb		ipf		A1	daily	Она работает врачом в больнице.	她在医院当医生。	未完成体；不用单一完成体对应，表示「工作一阵」可用 порабо́тать。	yasno-original	verified
+молчать	5	沉默；不说话	verb		ipf		A2	daily	Он молчал весь вечер.	他一整晚都没说话。	未完成体；变位 молчу́, молчи́шь。	yasno-original	verified
+путешествовать	6	旅行	verb		ipf		A2	travel	Мы любим путешествовать по стране.	我们喜欢在国内旅行。	未完成体；变位 путеше́ствую, путеше́ствуешь。	yasno-original	verified
+использовать	4	使用；利用	verb				B1	business	В работе он использует новые методы.	他在工作中使用新方法。	兼体动词：未完成体与完成体同形。	yasno-original	verified
+исследовать	5	研究；调查	verb				B2	science	Учёные исследуют Мировой океан.	科学家们研究世界大洋。	兼体动词：未完成体与完成体同形；变位 иссле́дую, иссле́дуешь。	yasno-original	verified
+рассказывать	6	讲述	verb		ipf	рассказать	A2	daily	Он любит рассказывать о своих путешествиях.	他喜欢讲自己的旅行经历。	未完成体。	yasno-original	verified
+рассказать	8	讲（一次）	verb		pf	рассказывать	A2	daily	Расскажи мне, что случилось.	告诉我发生了什么事。	完成体；变位 расскажу́, расска́жешь。	yasno-original	verified
+показывать	4	给…看；展示	verb		ipf	показать	A2	daily	Он показывает гостю свои марки.	他向客人展示自己的邮票。	未完成体。	yasno-original	verified
+показать	6	出示；指给…看	verb		pf	показывать	A2	daily	Покажи мне, пожалуйста, дорогу на карте.	请在地图上给我指一下路。	完成体；变位 покажу́, пока́жешь。	yasno-original	verified
+объяснять	7	解释；讲解	verb		ipf	объяснить	A2	education	Учитель объясняет новую тему.	老师在讲解新课题。	未完成体。	yasno-original	verified
+объяснить	7	解释清楚	verb		pf	объяснять	A2	education	Он объяснил мне, как работает прибор.	他给我解释了这台仪器怎么工作。	完成体；变位 объясню́, объясни́шь。	yasno-original	verified
+повторять	7	重复；复习	verb		ipf	повторить	A2	education	Повторяйте слова за диктором.	跟着播音员重复单词。	未完成体。	yasno-original	verified
+повторить	7	重复一遍；复习	verb		pf	повторять	A2	education	Я прошу повторить ваш вопрос.	请您重复一下您的问题。	完成体；变位 повторю́, повтори́шь。	yasno-original	verified
+запоминать	8	记住；记	verb		ipf	запомнить	A2	education	Дети быстро запоминают новые слова.	孩子们记新单词很快。	未完成体。	yasno-original	verified
+запомнить	4	记住；记牢	verb		pf	запоминать	A2	education	Я хорошо запомнил его лицо.	我牢牢记住了他的脸。	完成体；变位 запо́мню, запо́мнишь。	yasno-original	verified
+забывать	6	忘记	verb		ipf	забыть	A2	daily	Не забывай звонить маме.	别忘了给妈妈打电话。	未完成体。	yasno-original	verified
+забыть	4	忘记；忘了	verb		pf	забывать	A2	daily	Я забыл взять ключи.	我忘了拿钥匙。	完成体；变位 забу́ду, забу́дешь。	yasno-original	verified
+встречать	7	迎接；遇见	verb		ipf	встретить	A2	travel	Мы встречаем друзей на вокзале.	我们在火车站接朋友。	未完成体。	yasno-original	verified
+встретить	5	遇见；接到	verb		pf	встречать	A2	travel	Вчера я встретил на улице старого друга.	昨天我在街上遇见了老朋友。	完成体；变位 встре́чу, встре́тишь。	yasno-original	verified
+знакомиться	5	结识；认识	verb		ipf	познакомиться	A2	daily	Он любит знакомиться с новыми людьми.	他喜欢结识新朋友。	未完成体；знакомиться с кем 接第五格。	yasno-original	verified
+познакомиться	7	结识（一次）	verb		pf	знакомиться	A2	daily	Давай познакомимся! Меня зовут Анна.	咱们认识一下吧！我叫安娜。	完成体。	yasno-original	verified
+узнавать	6	认出；得知	verb		ipf	узнать	B1	daily	Я едва узнаю этот город.	我几乎认不出这座城市了。	未完成体；变位 узнаю́, узнаёшь。	yasno-original	verified
+узнать	4	认出；打听到	verb		pf	узнавать	B1	daily	Как ты узнал его номер? — Он сам мне сказал.	你怎么知道他的号码的？——他自己告诉我的。	完成体；变位 узна́ю, узна́ешь。	yasno-original	verified
+приглашать	8	邀请	verb		ipf	пригласить	A2	daily	Они приглашают нас на свадьбу.	他们邀请我们参加婚礼。	未完成体。	yasno-original	verified
+пригласить	8	邀请（一次）	verb		pf	приглашать	A2	daily	Я хочу пригласить тебя на ужин.	我想请你吃晚饭。	完成体；变位 приглашу́, пригласи́шь。	yasno-original	verified
+поздравлять	9	祝贺	verb		ipf	поздравить	A2	daily	Все поздравляют его с праздником.	大家都向他祝贺节日。	未完成体；поздравлять кого с чем。	yasno-original	verified
+поздравить	6	祝贺（一次）	verb		pf	поздравлять	A2	daily	Мы поздравили бабушку с восьмидесятилетием.	我们祝贺奶奶八十大寿。	完成体；变位 поздра́влю, поздра́вишь。	yasno-original	verified
+дарить	4	赠送	verb		ipf	подарить	A2	daily	Он дарит ей цветы.	他送她花。	未完成体；变位 дарю́, да́ришь。	yasno-original	verified
+подарить	6	送（礼物）	verb		pf	дарить	A2	daily	Он подарил мне книгу на день рождения.	他送了我一本书作为生日礼物。	完成体；变位 подарю́, пода́ришь。	yasno-original	verified
+советовать	4	建议；劝告	verb		ipf	посоветовать	B1	daily	Врач советует ему больше отдыхать.	医生建议他多休息。	未完成体；советовать кому что/接不定式。	yasno-original	verified
+посоветовать	6	建议（一次）	verb		pf	советовать	B1	daily	Посоветуй мне, что почитать.	给我推荐一下读点什么吧。	完成体。	yasno-original	verified
+просить	5	请求；要求	verb		ipf	попросить	A2	daily	Он просит её о помощи.	他请她帮忙。	未完成体；变位 прошу́, про́сишь。	yasno-original	verified
+попросить	7	请求（一次）	verb		pf	просить	A2	daily	Попроси его закрыть окно.	请让他把窗户关上。	完成体；变位 попрошу́, попро́сишь。	yasno-original	verified
+пробовать	3	尝试；品尝	verb		ipf	попробовать	A2	daily	Я пробую готовить новое блюдо.	我在试着做一道新菜。	未完成体；变位 про́бую, про́буешь。	yasno-original	verified
+попробовать	5	尝一尝；试一试	verb		pf	пробовать	A2	daily	Попробуй этот торт, он вкусный!	尝尝这个蛋糕，很好吃！	完成体。	yasno-original	verified
+соглашаться	7	同意	verb		ipf	согласиться	B1	daily	Он не соглашается с нашим решением.	他不同意我们的决定。	未完成体；соглашаться с кем-чем 接第五格。	yasno-original	verified
+согласиться	7	同意（一次）	verb		pf	соглашаться	B1	daily	После долгих споров она согласилась.	经过长时间的争论，她同意了。	完成体；变位 соглашу́сь, согласи́шься。	yasno-original	verified
+отказываться	4	拒绝；放弃	verb		ipf	отказаться	B1	daily	Он никогда не отказывается от помощи.	他从不拒绝帮助。	未完成体；отказываться от чего 接第二格。	yasno-original	verified
+отказаться	6	拒绝（一次）；放弃	verb		pf	отказываться	B1	daily	Она отказалась от приглашения.	她拒绝了邀请。	完成体；变位 откажу́сь, отка́жешься。	yasno-original	verified
+выбирать	6	挑选；选择	verb		ipf	выбрать	A2	daily	Мы выбираем подарок для мамы.	我们在给妈妈挑礼物。	未完成体。	yasno-original	verified
+выбрать	2	挑出；选定	verb		pf	выбирать	A2	daily	Из двух книг он выбрал первую.	两本书里他选了第一本。	完成体；变位 вы́беру, вы́берешь。	yasno-original	verified
+проверять	7	检查；批改	verb		ipf	проверить	A2	education	Учитель проверяет тетради.	老师在批改作业本。	未完成体。	yasno-original	verified
+проверить	5	检查一下	verb		pf	проверять	A2	education	Проверь, пожалуйста, правильность перевода.	请检查一下翻译是否正确。	完成体；变位 прове́рю, прове́ришь。	yasno-original	verified
+исправлять	8	改正；修改	verb		ipf	исправить	B1	education	Он исправляет ошибки в тексте.	他在改正文本中的错误。	未完成体。	yasno-original	verified
+исправить	5	改正；修好	verb		pf	исправлять	B1	education	Можно исправить эту ошибку?	这个错误能改吗？	完成体；变位 испра́влю, испра́вишь。	yasno-original	verified
+обсуждать	7	讨论	verb		ipf	обсудить	B1	business	На встрече мы обсуждаем новый план.	会上我们在讨论新计划。	未完成体。	yasno-original	verified
+обсудить	6	讨论（一次）	verb		pf	обсуждать	B1	business	Мы обсудили все подробности.	我们讨论了所有细节。	完成体；变位 обсужу́, обсу́дишь。	yasno-original	verified
+сообщать	6	通知；告知	verb		ipf	сообщить	B1	business	Он сообщает нам последние новости.	他向我们通报最新消息。	未完成体。	yasno-original	verified
+сообщить	6	通知（一次）	verb		pf	сообщать	B1	business	Сообщите мне, пожалуйста, результат.	请把结果告诉我。	完成体；变位 сообщу́, сообщи́шь。	yasno-original	verified
+объявлять	7	宣布；公布	verb		ipf	объявить	B1	news	Директор объявляет о начале собрания.	经理宣布会议开始。	未完成体。	yasno-original	verified
+объявить	6	宣布（一次）	verb		pf	объявлять	B1	news	Они объявили о новом конкурсе.	他们宣布了一项新比赛。	完成体；变位 объявлю́, объя́вишь。	yasno-original	verified
+замечать	6	注意到；发觉	verb		ipf	заметить	B1	daily	Я замечаю, что он изменился.	我注意到他变了。	未完成体。	yasno-original	verified
+заметить	4	注意到（一次）	verb		pf	замечать	B1	daily	Он не заметил, как прошло время.	他没注意到时间是怎么过去的。	完成体；变位 заме́чу, заме́тишь。	yasno-original	verified
+представлять	10	代表；介绍；想象	verb		ipf	представить	B1	business	Он представляет нашу компанию на выставке.	他代表我们公司参加展览会。	未完成体。	yasno-original	verified
+представить	7	介绍；提交；想象	verb		pf	представлять	B1	business	Разрешите представить вам моего коллегу.	请允许我向您介绍我的同事。	完成体；变位 предста́влю, предста́вишь。	yasno-original	verified
+отправлять	8	寄；派遣	verb		ipf	отправить	B1	daily	Он каждый день отправляет мне письма.	他每天给我发邮件。	未完成体。	yasno-original	verified
+отправить	5	寄出；派出	verb		pf	отправлять	B1	daily	Я отправил посылку вчера.	我昨天寄了包裹。	完成体；变位 отпра́влю, отпра́вишь。	yasno-original	verified
+получать	6	收到；得到	verb		ipf	получить	A2	daily	Она получает хорошие оценки.	她成绩很好。	未完成体。	yasno-original	verified
+получить	6	收到；拿到	verb		pf	получать	A2	daily	Я получил ваше письмо.	我收到了您的信。	完成体；变位 получу́, полу́чишь。	yasno-original	verified
+доставлять	5	运送；送达	verb		ipf	доставить	B1	business	Курьер доставляет заказы на дом.	快递员送货上门。	未完成体。	yasno-original	verified
+доставить	5	送到；送达	verb		pf	доставлять	B1	business	Мы доставим заказ завтра утром.	我们明天早上把订单送到。	完成体；变位 доста́влю, доста́вишь。	yasno-original	verified
+заказывать	4	订购；点（菜）	verb		ipf	заказать	A2	daily	Мы часто заказываем еду домой.	我们常订外卖。	未完成体。	yasno-original	verified
+заказать	6	订（一次）	verb		pf	заказывать	A2	daily	Я заказал столик на двоих.	我订了一张两人桌。	完成体；变位 закажу́, зака́жешь。	yasno-original	verified
+бронировать	5	预订	verb		ipf	забронировать	B1	travel	Мы бронируем номер в гостинице заранее.	我们提前预订旅馆房间。	未完成体；变位 брони́рую, брони́руешь。	yasno-original	verified
+забронировать	7	预订好	verb		pf	бронировать	B1	travel	Он забронировал билеты на самолёт.	他订好了机票。	完成体。	yasno-original	verified
+упаковывать	5	包装；打包	verb		ipf	упаковать	B1	daily	Она аккуратно упаковывает подарки.	她仔细地包装礼物。	未完成体。	yasno-original	verified
+упаковать	7	包装好	verb		pf	упаковывать	B1	daily	Помочь вам упаковать вещи?	需要帮您把东西打包吗？	完成体；变位 упаку́ю, упаку́ешь。	yasno-original	verified
+ремонтировать	7	修理；装修	verb		ipf	отремонтировать	B1	daily	Он сам ремонтирует машину.	他自己修车。	未完成体；变位 ремонти́рую, ремонти́руешь。	yasno-original	verified
+отремонтировать	9	修好；装修好	verb		pf	ремонтировать	B1	daily	Надо отремонтировать старый дом.	得把老房子修一修。	完成体。	yasno-original	verified
+переводить	8	翻译；转移	verb		ipf	перевести	B1	language	Она переводит тексты с русского на китайский.	她把俄语文本翻译成汉语。	未完成体；变位 перевожу́, перево́дишь。	yasno-original	verified
+перевести	9	翻译；转	verb		pf	переводить	B1	language	Переведи, пожалуйста, это предложение.	请翻译这个句子。	完成体；变位 переведу́, переведёшь；过去时 перевёл, перевела́。	yasno-original	verified
+произносить	9	发音；说出	verb		ipf	произнести	B1	language	Он правильно произносит русские звуки.	他俄语发音很准。	未完成体；变位 произношу́, произно́сишь。	yasno-original	verified
+произнести	10	念出；说出	verb		pf	произносить	B1	language	Произнесите это слово по буквам.	请把这个词一个字母一个字母地念出来。	完成体；变位 произнесу́, произнесёшь；过去时 произнёс, произнесла́。	yasno-original	verified
+подписывать	5	签署；签名	verb		ipf	подписать	B1	business	Директор подписывает документы.	经理在签署文件。	未完成体。	yasno-original	verified
+подписать	7	签署（一次）	verb		pf	подписывать	B1	business	Мы подписали контракт с новым партнёром.	我们与新伙伴签了合同。	完成体；变位 подпишу́, подпи́шешь。	yasno-original	verified
+печатать	4	打字；打印	verb		ipf	напечатать	A2	tech	Она быстро печатает на клавиатуре.	她在键盘上打字很快。	未完成体。	yasno-original	verified
+напечатать	6	打印出；打出来	verb		pf	печатать	A2	tech	Напечатай, пожалуйста, этот текст.	请把这段文字打印出来。	完成体。	yasno-original	verified
+скачивать	3	下载	verb		ipf	скачать	A2	tech	Я скачиваю новые файлы каждый день.	我每天下载新文件。	未完成体。	yasno-original	verified
+скачать	5	下载好	verb		pf	скачивать	A2	tech	Он скачал программу с официального сайта.	他从官网下载了程序。	完成体。	yasno-original	verified
+загружать	7	上传；装载	verb		ipf	загрузить	B1	tech	Она загружает фото в облако.	她把照片上传到云端。	未完成体。	yasno-original	verified
+загрузить	7	上传好；装载	verb		pf	загружать	B1	tech	Загрузи, пожалуйста, эти данные.	请上传这些数据。	完成体。	yasno-original	verified
+сохранять	7	保存；保持	verb		ipf	сохранить	B1	tech	Я всегда сохраняю файлы в отдельную папку.	我总是把文件存到单独的文件夹。	未完成体。	yasno-original	verified
+сохранить	7	保存好；保住	verb		pf	сохранять	B1	tech	Сохрани документ и закрой программу.	保存文件然后关闭程序。	完成体。	yasno-original	verified
+удалять	5	删除；去除	verb		ipf	удалить	B1	tech	Он удаляет старые письма.	他在删除旧邮件。	未完成体。	yasno-original	verified
+удалить	5	删掉	verb		pf	удалять	B1	tech	Я случайно удалил нужную папку.	我不小心删掉了重要的文件夹。	完成体。	yasno-original	verified
+обновлять	7	更新	verb		ipf	обновить	B1	tech	Мы обновляем систему каждый месяц.	我们每月更新系统。	未完成体。	yasno-original	verified
+обновить	6	更新好	verb		pf	обновлять	B1	tech	Я не успел обновить приложение.	我没来得及更新应用程序。	完成体。	yasno-original	verified
+устанавливать	6	安装；设立	verb		ipf	установить	B1	tech	Техник устанавливает новое оборудование.	技术员在安装新设备。	未完成体。	yasno-original	verified
+установить	8	安装好；确定	verb		pf	устанавливать	B1	tech	Установите, пожалуйста, это приложение.	请安装这个应用程序。	完成体。	yasno-original	verified
+подключать	8	连接；接通	verb		ipf	подключить	B1	tech	Он подключает принтер к ноутбуку.	他把打印机接到笔记本电脑上。	未完成体。	yasno-original	verified
+подключить	8	接上；接入	verb		pf	подключать	B1	tech	Мы подключили новый сервер к сети.	我们把新服务器接入了网络。	完成体。	yasno-original	verified
+нажимать	6	按；压	verb		ipf	нажать	A2	tech	Нажимайте на красную кнопку.	请按红色按钮。	未完成体。	yasno-original	verified
+нажать	4	按一下	verb		pf	нажимать	A2	tech	Чтобы продолжить, нажмите «Далее».	要继续，请点击「下一步」。	完成体；变位 нажму́, нажмёшь。	yasno-original	verified
+включать	6	打开（电器）；包括	verb		ipf	включить	A2	tech	Он включает свет, когда входит в комнату.	他进屋时开灯。	未完成体。	yasno-original	verified
+включить	6	打开；列入	verb		pf	включать	A2	tech	Включи, пожалуйста, свет.	请把灯打开。	完成体。	yasno-original	verified
+выключать	7	关（电器）	verb		ipf	выключить	A2	tech	Не забывай выключать компьютер.	别忘了关电脑。	未完成体。	yasno-original	verified
+выключить	7	关掉	verb		pf	выключать	A2	tech	Я выключил телефон на собрании.	开会时我关了手机。	完成体；过去时 вы́ключил, вы́ключила。	yasno-original	verified
+запускать	7	启动；发射	verb		ipf	запустить	B1	tech	Он запускает программу и начинает работу.	他启动程序开始工作。	未完成体。	yasno-original	verified
+запустить	7	启动；发射	verb		pf	запускать	B1	tech	Запусти, пожалуйста, приложение.	请启动这个应用程序。	完成体。	yasno-original	verified
+настраивать	6	调整；设置	verb		ipf	настроить	B1	tech	Я настраиваю камеру перед съёмкой.	拍摄前我在调相机。	未完成体。	yasno-original	verified
+настроить	6	调好；设置好	verb		pf	настраивать	B1	tech	Помоги мне настроить новый телефон.	帮我设置一下新手机。	完成体。	yasno-original	verified
+измерять	6	测量	verb		ipf	измерить	B1	science	Учёные измеряют температуру воды.	科学家在测量水温。	未完成体。	yasno-original	verified
+измерить	4	量一下	verb		pf	измерять	B1	science	Измерь, пожалуйста, давление.	请量一下血压。	完成体；变位 изме́рю, изме́ришь。	yasno-original	verified
+доказывать	4	证明；论证	verb		ipf	доказать	B2	science	Он доказывает свою правоту.	他在证明自己是对的。	未完成体。	yasno-original	verified
+доказать	6	证明	verb		pf	доказывать	B2	science	Это трудно доказать.	这很难证明。	完成体。	yasno-original	verified
+предполагать	10	假定；推测	verb		ipf	предположить	B2	science	Мы предполагаем, что он вернётся.	我们估计他会回来。	未完成体。	yasno-original	verified
+предположить	10	设想；猜想	verb		pf	предполагать	B2	science	Я предположил, что это ошибка.	我猜想这是个错误。	完成体。	yasno-original	verified
+сравнивать	6	比较	verb		ipf	сравнить	B1	science	Мы сравниваем цены в разных магазинах.	我们比较不同商店的价格。	未完成体。	yasno-original	verified
+сравнить	6	比较一下	verb		pf	сравнивать	B1	science	Сравни эти два варианта.	比较一下这两个方案。	完成体。	yasno-original	verified
+различать	7	区分；分辨	verb		ipf	различить	B2	science	Я различаю эти два звука.	我能分辨这两个音。	未完成体。	yasno-original	verified
+различить	7	分辨出	verb		pf	различать	B2	science	В тумане было трудно различить дорогу.	雾里很难看清道路。	完成体。	yasno-original	verified
+применять	7	应用；采用	verb		ipf	применить	B2	business	Этот метод применяют в медицине.	这种方法被应用于医学。	未完成体；变位 применя́ю, применя́ешь。	yasno-original	verified
+применить	7	运用；使用	verb		pf	применять	B2	business	Он применил новые знания на практике.	他把新知识用到了实践中。	完成体；变位 применю́, приме́нишь。	yasno-original	verified
+создавать	7	创建；创造	verb		ipf	создать	B1	business	Программисты создавают новое приложение.	程序员们在开发新应用。	未完成体；变位 создаю́, создаёшь。	yasno-original	verified
+создать	5	创建；建立	verb		pf	создавать	B1	business	Они создали хорошую команду.	他们建立了一支好团队。	完成体；变位 созда́м, созда́шь；过去时 созда́л, создала́。	yasno-original	verified
+развивать	7	发展；培养	verb		ipf	развить	B1	business	Он развивает своё дело.	他在发展自己的事业。	未完成体。	yasno-original	verified
+развить	5	发展；发挥	verb		pf	развивать	B1	business	Чтение помогает развить память.	阅读有助于发展记忆力。	完成体。	yasno-original	verified
+изменять	6	改变；更改	verb		ipf	изменить	B1	daily	Он не хочет изменять свои привычки.	他不想改变自己的习惯。	未完成体；也指「背叛」。	yasno-original	verified
+изменить	6	改变；修改	verb		pf	изменять	B1	daily	Мы решили изменить план.	我们决定修改计划。	完成体。	yasno-original	verified
+улучшать	6	改善；提高	verb		ipf	улучшить	B1	business	Он старается улучшать условия труда.	他努力改善劳动条件。	未完成体。	yasno-original	verified
+улучшить	3	改善好；提高	verb		pf	улучшать	B1	business	Отдых улучшил его настроение.	休息改善了他的心情。	完成体。	yasno-original	verified
+требовать	3	要求；需要	verb		ipf	потребовать	B1	business	Эта работа требует терпения.	这项工作需要耐心。	未完成体；требовать от кого чего。	yasno-original	verified
+потребовать	5	要求（一次）	verb		pf	требовать	B1	business	Клиент потребовал вернуть деньги.	客户要求退款。	完成体。	yasno-original	verified
+происходить	9	发生；来自	verb		ipf	произойти	B1	news	Что здесь происходит?	这里发生了什么？	未完成体；变位 происхожу́, происхо́дишь。	yasno-original	verified
+произойти	9	发生	verb		pf	происходить	B1	news	Это произошло вчера вечером.	这事发生在昨天晚上。	完成体；变位 произойду́, произойдёт；过去时 произошёл, произошла́。	yasno-original	verified
+становиться	7	成为；变得	verb		ipf	стать	B1	daily	Он становится известным писателем.	他正在成为知名作家。	未完成体；变位 становлю́сь, стано́вишься。	yasno-original	verified
+стать	3	成为；开始（做）	verb		pf	становиться	B1	daily	Она хочет стать врачом.	她想当医生。	完成体；变位 ста́ну, ста́нешь。	yasno-original	verified
+меняться	4	变化；交换	verb		ipf	измениться	B1	daily	Погода быстро меняется.	天气变化很快。	未完成体。	yasno-original	verified
+измениться	6	发生变化	verb		pf	меняться	B1	daily	Он сильно изменился за эти годы.	这些年他变化很大。	完成体。	yasno-original	verified
+появляться	6	出现	verb		ipf	появиться	B1	daily	В небе появляются звёзды.	天空中出现了星星。	未完成体。	yasno-original	verified
+появиться	5	出现（一次）	verb		pf	появляться	B1	daily	У неё появился новый сосед.	她有了新邻居。	完成体。	yasno-original	verified
+исчезать	6	消失	verb		ipf	исчезнуть	B1	daily	Тучи постепенно исчезают.	乌云渐渐消失。	未完成体。	yasno-original	verified
+исчезнуть	4	消失不见	verb		pf	исчезать	B1	daily	Куда ты исчез?	你消失到哪儿去了？	完成体；变位 исче́зну, исче́знешь。	yasno-original	verified
+случаться	5	发生；碰巧	verb		ipf	случиться	B1	daily	Такое иногда случается.	这种事有时会发生。	未完成体。	yasno-original	verified
+случиться	5	发生	verb		pf	случаться	B1	daily	Что случилось?	发生了什么事？	完成体。	yasno-original	verified
+улыбаться	5	微笑	verb		ipf	улыбнуться	A2	daily	Она мило улыбается.	她笑得很甜美。	未完成体；变位 улыба́юсь, улыба́ешься。	yasno-original	verified
+улыбнуться	6	笑一下	verb		pf	улыбаться	A2	daily	Он улыбнулся и кивнул.	他笑了笑，点了点头。	完成体；变位 улыбну́сь, улыбнёшься。	yasno-original	verified
+кричать	5	喊；叫	verb		ipf	крикнуть	A2	daily	Не кричи, я всё слышу.	别喊，我都听见了。	未完成体；变位 кричу́, кричи́шь。	yasno-original	verified
+крикнуть	3	喊一声	verb		pf	кричать	A2	daily	Он крикнул ей: «Стой!»	他冲她喊了一声：「站住！」	完成体；变位 кри́кну, кри́кнешь。	yasno-original	verified
+звонить	5	打电话；响铃	verb		ipf	позвонить	A1	daily	Он звонит мне каждый вечер.	他每晚给我打电话。	未完成体；变位 звоню́, звони́шь。	yasno-original	verified
+позвонить	7	打一个电话	verb		pf	звонить	A1	daily	Позвони мне, когда приедешь.	到了给我打电话。	完成体；变位 позвоню́, позвони́шь。	yasno-original	verified
+опаздывать	3	迟到	verb		ipf	опоздать	A2	daily	Я часто опаздываю на работу.	我上班经常迟到。	未完成体。	yasno-original	verified
+опоздать	6	迟到（一次）	verb		pf	опаздывать	A2	daily	Мы опоздали на поезд на пять минут.	我们误了火车五分钟。	完成体。	yasno-original	verified
+успевать	6	来得及；赶上	verb		ipf	успеть	A2	daily	Я не успеваю всё сделать.	我来不及把所有事做完。	未完成体。	yasno-original	verified
+успеть	4	赶上；来得及	verb		pf	успевать	A2	daily	Мы успели на последний автобус.	我们赶上了末班车。	完成体。	yasno-original	verified
+умирать	5	死；枯死	verb		ipf	умереть	B1	literature	Цветы умирают без воды.	花没有水会枯死。	未完成体。	yasno-original	verified
+умереть	5	死去	verb		pf	умирать	B1	literature	Он умер в глубокой старости.	他高寿而终。	完成体；变位 умру́, умрёшь；过去时 у́мер, умерла́。	yasno-original	verified
+рождаться	5	出生；诞生	verb		ipf	родиться	B1	literature	Здесь рождаются новые идеи.	新想法在这里诞生。	未完成体。	yasno-original	verified
+родиться	4	出生	verb		pf	рождаться	B1	literature	Где ты родился?	你在哪儿出生的？	完成体；变位 рожу́сь, роди́шься；过去时 роди́лся, родила́сь。	yasno-original	verified
+расти	5	生长；增长	verb		ipf	вырасти	A2	daily	Дети быстро растут.	孩子们长得很快。	未完成体；变位 расту́, растёшь。	yasno-original	verified
+вырасти	2	长大；长成	verb		pf	расти	A2	daily	Он вырос в деревне.	他在乡下长大。	完成体；变位 вы́расту, вы́растешь。	yasno-original	verified
+снижаться	5	下降；降低	verb		ipf	снизиться	B1	news	Температура постепенно снижается.	温度在逐渐下降。	未完成体。	yasno-original	verified
+снизиться	3	下降（一次）	verb		pf	снижаться	B1	news	Цены на овощи снизились.	蔬菜价格下降了。	完成体。	yasno-original	verified
+повышаться	6	提高；上升	verb		ipf	повыситься	B1	news	Требования к работникам повышаются.	对员工的要求在提高。	未完成体。	yasno-original	verified
+повыситься	4	上升（一次）	verb		pf	повышаться	B1	news	Урожай повысился на десять процентов.	收成提高了百分之十。	完成体。	yasno-original	verified
+увеличиваться	5	增加；增大	verb		ipf	увеличиться	B1	science	Число жителей увеличивается.	居民人数在增加。	未完成体。	yasno-original	verified
+увеличиться	5	增加（一次）	verb		pf	увеличиваться	B1	science	Расходы увеличились в два раза.	支出增加了一倍。	完成体。	yasno-original	verified
+уменьшаться	7	减少；缩小	verb		ipf	уменьшиться	B1	science	Запасы нефти постепенно уменьшаются.	石油储量在逐渐减少。	未完成体。	yasno-original	verified
+уменьшиться	3	减少（一次）	verb		pf	уменьшаться	B1	science	Риск уменьшился.	风险减小了。	完成体。	yasno-original	verified
+влиять	4	影响	verb		ipf		B2	science	Климат влияет на урожай.	气候影响收成。	未完成体；влиять на кого-что 接第四格。	yasno-original	verified
+зависеть	4	取决于；依赖	verb		ipf		B1	daily	Всё зависит от погоды.	一切都取决于天气。	未完成体；зависеть от кого-чего。	yasno-original	verified
+значить	3	意思是；意味着	verb		ipf		A2	language	Я не знаю, что значит это выражение.	我不知道这个表达是什么意思。	未完成体。	yasno-original	verified
+существовать	10	存在	verb		ipf		B1	science	Такая традиция существует до сих пор.	这样的传统至今仍存在。	未完成体；变位 существу́ю, существу́ешь。	yasno-original	verified
+принадлежать	10	属于	verb		ipf		B2	business	Эта земля принадлежит государству.	这块土地属于国家。	未完成体；принадлежать кому 接第三格。	yasno-original	verified
+состоять	6	由…组成；在于	verb		ipf		B1	science	Наша группа состоит из пяти студентов.	我们小组由五名学生组成。	未完成体；состоять из чего。	yasno-original	verified
+атаковать	7	攻击；进攻	verb				B2	news	Войска атаковали позиции противника.	部队攻击了敌方阵地。	兼体动词；变位 атаку́ю, атаку́ешь。	yasno-original	verified
+организовать	10	组织	verb				B1	business	Комитет организовал международную конференцию.	委员会组织了一次国际会议。	兼体动词；变位 организу́ю, организу́ешь。	yasno-original	verified
+хороший	4	好的	adj				A1	daily	Это очень хорошая книга.	这是本很好的书。	比较级 лу́чше；短尾 хоро́ш, хороша́, хорошо́。	yasno-original	verified
+плохой	5	坏的；不好的	adj				A1	daily	Сегодня плохая погода.	今天天气不好。	比较级 ху́же；短尾 плох, плоха́, пло́хо。	yasno-original	verified
+большой	6	大的	adj				A1	daily	У них большой дом.	他们有一座大房子。	比较级 бо́льше。	yasno-original	verified
+маленький	2	小的	adj				A1	daily	У меня маленькая квартира.	我有一间小公寓。	比较级 ме́ньше。	yasno-original	verified
+новый	2	新的	adj				A1	daily	Это мой новый телефон.	这是我的新手机。		yasno-original	verified
+старый	3	旧的；老的	adj				A1	daily	Старый дом стоял на углу.	老房子矗立在街角。		yasno-original	verified
+молодой	6	年轻的	adj				A1	daily	Молодой человек уступил место бабушке.	年轻人给奶奶让了座。	比较级 моло́же。	yasno-original	verified
+красивый	5	美丽的	adj				A1	daily	Какой красивый город!	多美的城市啊！	短尾 краси́в, краси́ва, краси́во。	yasno-original	verified
+умный	1	聪明的	adj				A2	daily	Он умный и трудолюбивый человек.	他是个聪明又勤奋的人。	短尾 у́мен, умна́。	yasno-original	verified
+добрый	2	善良的	adj				A2	daily	Наша соседка очень добрая.	我们的女邻居很善良。	短尾 до́бр, добра́；也用于问候 до́брое у́тро。	yasno-original	verified
+сильный	2	强壮的；强烈的	adj				A2	daily	Сегодня сильный ветер.	今天风很大。	短尾 си́лен, сильна́。	yasno-original	verified
+слабый	3	弱的	adj				B1	daily	У меня слабое здоровье.	我身体虚弱。	短尾 слаб, слаба́。	yasno-original	verified
+быстрый	2	快的	adj				A2	daily	Поезд — быстрый вид транспорта.	火车是快捷的交通工具。	短尾 быстр, быстра́。	yasno-original	verified
+медленный	2	慢的	adj				B1	daily	У нас медленный интернет.	我们的网速很慢。		yasno-original	verified
+тёплый	2	温暖的	adj				A1	daily	Сегодня тёплый вечер.	今晚很暖和。	短尾 тёпел, тепла́。	yasno-original	verified
+холодный	4	寒冷的	adj				A1	daily	Вода в реке холодная.	河水很凉。	短尾 хо́лоден, холодна́。	yasno-original	verified
+горячий	4	热的；烫的	adj				A2	daily	Осторожно, чай горячий!	小心，茶很烫！	短尾 горя́ч, горяча́。	yasno-original	verified
+высокий	4	高的	adj				A1	daily	Он очень высокий, почти два метра.	他很高，将近两米。	短尾 высо́к, высока́。	yasno-original	verified
+низкий	2	低的；矮的	adj				A2	daily	Стол слишком низкий для него.	这张桌子对他来说太矮了。	短尾 ни́зок, низка́。	yasno-original	verified
+длинный	3	长的	adj				A1	daily	У неё длинные волосы.	她留着长发。	短尾 дли́нен, длинна́。	yasno-original	verified
+короткий	4	短的	adj				A2	daily	Зимой дни короткие.	冬天白昼短。	短尾 ко́роток, коротка́。	yasno-original	verified
+широкий	4	宽阔的	adj				B1	daily	Перед нами широкая река.	我们面前是一条宽阔的河。	短尾 широ́к, широка́。	yasno-original	verified
+узкий	1	窄的	adj				A2	daily	Эта улица очень узкая.	这条街很窄。	短尾 у́зок, узка́。	yasno-original	verified
+глубокий	5	深的	adj				B1	daily	Здесь глубокое озеро.	这里有一个很深的湖。	短尾 глубо́к, глубока́。	yasno-original	verified
+чистый	2	干净的	adj				A1	daily	В комнате чистый пол.	房间里地板很干净。	短尾 чист, чиста́。	yasno-original	verified
+грязный	3	脏的	adj				A2	daily	После дождя улицы грязные.	雨后街道很脏。	短尾 гря́зен, грязна́。	yasno-original	verified
+светлый	3	明亮的	adj				A2	daily	В новой школе светлые классы.	新学校的教室很明亮。		yasno-original	verified
+тёмный	2	黑暗的；深色的	adj				A2	daily	Ночью лес тёмный и тихий.	夜里森林又黑又静。		yasno-original	verified
+тяжёлый	4	重的；艰难的	adj				A2	daily	Этот чемодан очень тяжёлый.	这个行李箱很重。	短尾 тяжёл, тяжела́；变格时 ё → е。	yasno-original	verified
+лёгкий	2	轻的；容易的	adj				A2	daily	Это лёгкое упражнение.	这是道容易的练习。	短尾 лёгок, легка́；也指「轻的」。	yasno-original	verified
+трудный	3	困难的	adj				A1	daily	Русский язык не такой трудный, как кажется.	俄语并不像看上去那么难。	短尾 тру́ден, трудна́。	yasno-original	verified
+простой	6	简单的	adj				A2	daily	Это простое решение.	这是个简单的解决办法。	短尾 прост, проста́。	yasno-original	verified
+сложный	3	复杂的	adj				A2	daily	Эта задача слишком сложная.	这道题太难了。	短尾 сло́жен, сложна́。	yasno-original	verified
+дорогой	6	昂贵的；亲爱的	adj				A2	daily	Эта машина очень дорогая.	这辆车很贵。	短尾 до́рог, дорога́, до́рого。	yasno-original	verified
+дешёвый	4	便宜的	adj				A2	daily	На рынке овощи дешёвые.	市场上的蔬菜很便宜。	短尾 дёшев, дешева́。	yasno-original	verified
+вкусный	3	好吃的	adj				A1	daily	Бабушка готовит вкусный борщ.	奶奶做的红菜汤很好吃。	短尾 вку́сен, вкусна́。	yasno-original	verified
+полезный	4	有益的	adj				A2	health	Прогулки на воздухе полезны для здоровья.	户外散步有益健康。	短尾 поле́зен, поле́зна。	yasno-original	verified
+вредный	3	有害的	adj				B1	health	Курение вредно для здоровья.	吸烟有害健康。	短尾 вре́ден, вредна́。	yasno-original	verified
+важный	2	重要的	adj				A2	business	Это очень важный вопрос.	这是个非常重要的问题。	短尾 ва́жен, важна́。	yasno-original	verified
+интересный	6	有趣的	adj				A1	daily	У него интересная работа.	他的工作很有意思。	短尾 интере́сен, интере́сна。	yasno-original	verified
+скучный	3	无聊的	adj				A2	daily	Этот фильм оказался скучным.	这部电影原来很无聊。	短尾 ску́чен, скучна́。	yasno-original	verified
+известный	4	著名的	adj				B1	literature	Это известный всему миру писатель.	这是位举世闻名的作家。	短尾 изве́стен, известна́。	yasno-original	verified
+свободный	5	自由的；空闲的	adj				B1	daily	Это место свободно?	这个座位空着吗？	短尾 свобо́ден, свободна́。	yasno-original	verified
+занятой	6	忙碌的	adj				B1	daily	Он очень занятой человек.	他是个大忙人。	短尾 за́нят, занята́, за́нято。	yasno-original	verified
+готовый	4	准备好的；乐意的	adj				A2	daily	Я готов вам помочь.	我准备好帮您了。	短尾 гото́в, гото́ва, гото́вы。	yasno-original	verified
+счастливый	7	幸福的	adj				A2	literature	Они счастливая семья.	他们是幸福的一家。	短尾 сча́стлив, счастли́ва。	yasno-original	verified
+грустный	3	悲伤的	adj				B1	literature	У него грустные глаза.	他眼神忧郁。	短尾 гру́стен, грустна́。	yasno-original	verified
+спокойный	5	平静的；安心的	adj				B1	daily	Будьте спокойны, всё будет хорошо.	请放心，一切都会好的。	短尾 споко́ен, споко́йна。	yasno-original	verified
+уверенный	3	自信的；确信的	adj				B2	daily	Он уверенный в себе человек.	他是个自信的人。	短尾 уве́рен, уве́рена。	yasno-original	verified
+осторожный	6	小心的	adj				B1	daily	Будь осторожен на дороге!	路上小心！	短尾 осторо́жен, осторо́жна。	yasno-original	verified
+вежливый	2	有礼貌的	adj				B1	daily	Он всегда вежлив с клиентами.	他对客户总是彬彬有礼。	短尾 ве́жлив, ве́жлива。	yasno-original	verified
+честный	2	诚实的	adj				B1	literature	Он честный человек, никогда не обманет.	他是个诚实的人，从不骗人。	短尾 че́стен, честна́。	yasno-original	verified
+надёжный	4	可靠的	adj				B1	daily	Это надёжный друг.	这是个可靠的朋友。	短尾 надёжен, надёжна。	yasno-original	verified
+безопасный	6	安全的	adj				B1	daily	Этот район очень безопасный.	这个区很安全。	短尾 безопа́сен, безопа́сна。	yasno-original	verified
+опасный	3	危险的	adj				B1	daily	Это опасная дорога.	这是条危险的路。	短尾 опа́сен, опа́сна。	yasno-original	verified
+последний	5	最后的	adj				A2	daily	Это последний автобус.	这是末班车。		yasno-original	verified
+главный	3	主要的	adj				B1	daily	Главная мысль статьи ясна.	文章的中心思想很清楚。		yasno-original	verified
+русский	2	俄罗斯的；俄语的	adj				A1	language	Мы изучаем русскую литературу.	我们学习俄罗斯文学。		yasno-original	verified
+китайский	4	中国的；汉语的	adj				A1	language	Китайская кухня известна во всём мире.	中国菜闻名世界。		yasno-original	verified
+иностранный	7	外国的	adj				B1	language	Он хорошо говорит на двух иностранных языках.	他会说两门外语。		yasno-original	verified
+современный	7	现代的	adj				B1	daily	Это современный музей.	这是一座现代化的博物馆。		yasno-original	verified
+международный	9	国际的	adj				B1	news	В Москве прошла международная конференция.	莫斯科举行了国际会议。		yasno-original	verified
+экономический	7	经济的	adj				B2	business	Экономическая ситуация улучшается.	经济形势正在好转。		yasno-original	verified
+научный	3	科学的；学术的	adj				B1	science	Он работает над научной статьёй.	他在写一篇学术论文。		yasno-original	verified
+технический	5	技术的	adj				B1	tech	Это техническая ошибка.	这是技术性错误。		yasno-original	verified
+хорошо	6	好；很好地	adv				A1	daily	Она хорошо поёт.	她唱得好。	也作谓语「好」；比较级 лу́чше。	yasno-original	verified
+плохо	3	坏；不好地	adv				A1	daily	Я плохо помню его.	我记不太清他了。	比较级 ху́же。	yasno-original	verified
+быстро	2	快；迅速地	adv				A1	daily	Время идёт быстро.	时间过得很快。	比较级 быстре́е。	yasno-original	verified
+медленно	2	慢；缓慢地	adv				A2	daily	Говорите, пожалуйста, медленнее.	请说慢一点。	比较级 ме́дленнее。	yasno-original	verified
+громко	3	大声地	adv				A2	daily	Не говори так громко.	别这么大声说话。	比较级 гро́мче。	yasno-original	verified
+тихо	2	安静地；小声地	adv				A2	daily	В библиотеке тихо.	图书馆里很安静。	比较级 ти́ше。	yasno-original	verified
+много	3	多；很多	adv				A1	daily	Он много читает.	他读书很多。	与名词连用时接第二格。	yasno-original	verified
+мало	2	少；很少	adv				A2	daily	Мы мало знаем об этом.	我们对这件事了解很少。		yasno-original	verified
+очень	1	很；非常	adv				A1	daily	Это очень интересная книга.	这是本非常有趣的书。		yasno-original	verified
+слишком	3	太；过于	adv				A2	daily	Это слишком дорого для меня.	这对我来说太贵了。		yasno-original	verified
+сейчас	5	现在	adv				A1	daily	Сейчас я занята.	我现在很忙。		yasno-original	verified
+сегодня	4	今天	adv				A1	daily	Сегодня пятница.	今天是星期五。		yasno-original	verified
+вчера	5	昨天	adv				A1	daily	Вчера шёл дождь.	昨天下雨了。		yasno-original	verified
+завтра	2	明天	adv				A1	daily	Завтра мы едем в Москву.	明天我们去莫斯科。		yasno-original	verified
+потом	4	然后；以后	adv				A1	daily	Сначала обед, потом работа.	先吃午饭，然后工作。		yasno-original	verified
+всегда	6	总是；永远	adv				A1	daily	Он всегда приходит вовремя.	他总是准时到。		yasno-original	verified
+никогда	7	从不；永远不	adv				A2	daily	Я никогда не бывал в России.	我从没去过俄罗斯。	与 не 连用构成双重否定。	yasno-original	verified
+часто	2	经常	adv				A1	daily	Мы часто встречаемся в кафе.	我们常在咖啡馆见面。		yasno-original	verified
+иногда	6	有时	adv				A2	daily	Иногда я хожу в театр.	有时我去剧院。		yasno-original	verified
+рано	2	早；早地	adv				A2	daily	Я встаю рано утром.	我早上起得早。	比较级 ра́ньше。	yasno-original	verified
+поздно	2	晚；迟	adv				A2	daily	Уже поздно, пора спать.	已经很晚了，该睡觉了。	比较级 по́зже。	yasno-original	verified
+далеко	6	远	adv				A2	travel	Вокзал далеко отсюда?	火车站离这儿远吗？	比较级 да́льше。	yasno-original	verified
+близко	3	近	adv				A2	travel	Школа совсем близко.	学校很近。	比较级 бли́же。	yasno-original	verified
+здесь	3	这里	adv				A1	daily	Здесь можно платить картой?	这里可以刷卡吗？		yasno-original	verified
+там	2	那里	adv				A1	daily	Там находится наш офис.	我们的办公室在那儿。		yasno-original	verified
+туда	4	去那里；到那里	adv				A2	travel	Мы едем туда на автобусе.	我们坐公交车去那里。	表示方向。	yasno-original	verified
+сюда	4	来这里；到这里	adv				A2	travel	Иди сюда, пожалуйста!	请到这儿来！	表示方向。	yasno-original	verified
+рядом	2	在旁边；附近	adv				A2	daily	Аптека рядом с домом.	药店就在家旁边。	常与 с чем 连用。	yasno-original	verified
+вместе	3	一起	adv				A2	daily	Давай сделаем это вместе.	咱们一起做吧。		yasno-original	verified
+сначала	5	首先；起初	adv				B1	daily	Сначала прочитай текст, потом отвечай.	先读课文，然后回答。		yasno-original	verified
+наконец	6	终于	adv				B1	daily	Наконец мы дома!	我们终于到家了！		yasno-original	verified
+конечно	4	当然	adv				A2	daily	Конечно, я согласен.	当然，我同意。	用于答话或插入语。	yasno-original	verified
+наверное	4	大概；也许	adv				B1	daily	Он, наверное, уже дома.	他大概已经到家了。	插入语，也表示「想必」。	yasno-original	verified
+действительно	7	确实；的确	adv				B1	daily	Это действительно так.	确实是这样。		yasno-original	verified
+особенно	3	尤其；特别是	adv				B1	daily	Я люблю зиму, особенно январь.	我喜欢冬天，尤其是一月。		yasno-original	verified
+правильно	3	正确地；对	adv				A2	education	Ты решил задачу правильно.	你这道题做对了。	也用于回答「对」。	yasno-original	verified
+внимательно	5	仔细地；注意地	adv				B1	daily	Слушай внимательно!	仔细听！		yasno-original	verified
+осторожно	6	小心地	adv				B1	daily	Переходи улицу осторожно.	过马路要小心。		yasno-original	verified
+спокойно	5	平静地；安心地	adv				B1	daily	Говори спокойно, я тебя не тороплю.	慢慢说，我不催你。		yasno-original	verified
+ясно	1	清楚地；明白	adv				A2	daily	Теперь мне всё ясно.	现在我全明白了。	也用作回答「明白了」。	yasno-original	verified
+вежливо	2	有礼貌地	adv				B1	daily	Он вежливо поздоровался.	他有礼貌地打了招呼。		yasno-original	verified
+чисто	2	干净地；整洁	adv				A2	daily	В комнате чисто и уютно.	房间里干净又舒适。		yasno-original	verified
+отдельно	4	单独地；分开地	adv				B1	daily	Они живут отдельно.	他们分开住。		yasno-original	verified
+везде	5	到处	adv				B1	daily	Везде было много людей.	到处都有很多人。		yasno-original	verified
+почти	5	几乎	adv				B1	daily	Я почти закончил работу.	我几乎完成了工作。		yasno-original	verified
+вообще	3	一般说来；根本	adv				B1	daily	Он вообще не любит спорить.	他根本不喜欢争论。	口语中常作插入语「总的来说」。	yasno-original	verified
+я	1	我	pron				A1	daily	Я изучаю русский язык.	我在学俄语。	人称代词；变格 меня́, мне, меня́, мной。	yasno-original	verified
+ты	2	你	pron				A1	daily	Ты говоришь по-английски?	你会说英语吗？	非正式称呼；变格 тебя́, тебе́, тобой。	yasno-original	verified
+он	1	他；它（阳性）	pron				A1	daily	Он работает в банке.	他在银行工作。	变格 его́, ему́, его́, им；也指阳性事物的「它」。	yasno-original	verified
+она	3	她；它（阴性）	pron				A1	daily	Она хорошо говорит по-французски.	她法语说得好。	变格 её, ей, её, ею。	yasno-original	verified
+мы	2	我们	pron				A1	daily	Мы учимся в университете.	我们在大学读书。	变格 нас, нам, нами。	yasno-original	verified
+вы	2	您；你们	pron				A1	daily	Вы говорите по-русски?	您会说俄语吗？	既指复数「你们」，也作礼貌称呼「您」；变格 вас, вам, вами。	yasno-original	verified
+они	3	他们；它们	pron				A1	daily	Они уже приехали.	他们已经到了。	变格 их, им, и́ми。	yasno-original	verified
+себя	4	自己	pron				A2	daily	Он купил себе новую книгу.	他给自己买了本新书。	反身代词，无第一格形式；变格 себя́, себе́, собо́й。	yasno-original	verified
+мой	2	我的	pron				A1	daily	Это мой друг.	这是我的朋友。	物主代词，按性数变化：моя́, моё, мои́。	yasno-original	verified
+наш	2	我们的	pron				A1	daily	Это наша школа.	这是我们的学校。	按性数变化：на́ша, на́ше, на́ши。	yasno-original	verified
+ваш	2	您的；你们的	pron				A1	daily	Где ваш паспорт?	您的护照在哪儿？	按性数变化：ва́ша, ва́ше, ва́ши。	yasno-original	verified
+свой	3	自己的	pron				A2	daily	Я люблю свою семью.	我爱自己的家人。	反身物主代词，指主语自己的；按性数变化：своя́, своё, свои́。	yasno-original	verified
+этот	1	这个	pron				A1	daily	Этот словарь новый.	这本词典是新的。	指示代词，按性数变化：э́та, э́то, э́ти。	yasno-original	verified
+тот	2	那个	pron				A2	daily	Тот дом старше нашего.	那栋房子比我们的老。	按性数变化：та, то, те。	yasno-original	verified
+кто	3	谁	pron				A1	daily	Кто звонил?	谁打过电话？	疑问代词；变格 кого́, кому́, кем。	yasno-original	verified
+что	3	什么	pron				A1	daily	Что ты делаешь сейчас?	你现在在做什么？	疑问代词；变格 чего́, чему́, чем。	yasno-original	verified
+какой	4	什么样的；哪一个	pron				A1	daily	Какой сегодня день недели?	今天星期几？	按性数变化：кака́я, како́е, каки́е。	yasno-original	verified
+весь	2	全部；整个	pron				A2	daily	Я работал весь день.	我工作了一整天。	按性数变化：вся, всё, все。	yasno-original	verified
+один	3	一；一个	num				A1	daily	У меня один брат.	我有一个兄弟。	按性数变化：одна́, одно́；后接名词第一格单数。	yasno-original	verified
+два	3	二；两个	num				A1	daily	У нас два окна в комнате.	我们房间有两扇窗。	阴性用 две；后接名词第二格单数。	yasno-original	verified
+три	3	三	num				A1	daily	В семье три ребёнка.	家里有三个孩子。	后接名词第二格单数。	yasno-original	verified
+четыре	4	四	num				A1	daily	В году четыре времени года.	一年有四个季节。	后接名词第二格单数。	yasno-original	verified
+пять	2	五	num				A1	daily	Я приду через пять минут.	我五分钟后到。	后接名词第二格复数。	yasno-original	verified
+десять	2	十	num				A1	daily	В комнате десять человек.	房间里有十个人。	后接名词第二格复数。	yasno-original	verified
+двадцать	3	二十	num				A1	daily	Ему двадцать лет.	他二十岁。	后接名词第二格复数。	yasno-original	verified
+сто	3	一百	num				A1	daily	Книга стоит сто рублей.	这本书一百卢布。		yasno-original	verified
+тысяча	2	一千	num				A1	daily	На заводе работает тысяча человек.	工厂有一千名工人。	按阴性名词变格；后接名词第二格复数。	yasno-original	verified
+первый	2	第一	num				A1	daily	Первый поезд уходит в шесть утра.	第一班火车早上六点发车。	顺序数词，按形容词变格。	yasno-original	verified
+второй	5	第二	num				A1	daily	Он живёт на втором этаже.	他住在二楼。	顺序数词，按形容词变格。	yasno-original	verified
+третий	3	第三	num				A2	daily	Сегодня третье сентября.	今天是九月三日。	顺序数词，特殊变格：тре́тья, тре́тье, тре́тьи。	yasno-original	verified
+в	0	在…里；到…里	prep				A1	daily	Книга лежит в сумке.	书在包里。	接第六格（地点）或第四格（方向）；元音或某些辅音丛前用 во。	yasno-original	verified
+на	2	在…上；到…上	prep				A1	daily	Книга лежит на столе.	书放在桌上。	接第六格或第四格；也用于 на рабо́ту, на уро́к 等搭配。	yasno-original	verified
+с	0	和…一起；从…	prep				A1	daily	Я иду в кино с другом.	我和朋友一起去看电影。	接第五格表「和…一起」，接第二格表「从…」；元音前用 со。	yasno-original	verified
+к	0	向；朝；到…那里	prep				A1	daily	Я иду к врачу.	我去看医生。	接第三格，常与表示人的词连用。	yasno-original	verified
+у	1	在…旁边；在某人那里	prep				A1	daily	У окна стоит девушка.	窗边站着一个姑娘。	接第二格；у меня́ есть 表示「我有」。	yasno-original	verified
+о	1	关于	prep				A2	daily	Мы говорили о работе.	我们谈了工作。	接第六格；元音前用 об。	yasno-original	verified
+от	1	从…（离开）；来自	prep				A2	travel	Поезд идёт от Москвы до Петербурга.	火车从莫斯科开往彼得堡。	接第二格。	yasno-original	verified
+до	2	到；直到	prep				A2	travel	Мы доехали до вокзала за полчаса.	我们半小时到了火车站。	接第二格。	yasno-original	verified
+по	2	沿着；按照；每逢	prep				A2	daily	Мы гуляем по городу.	我们在城里散步。	接第三格；по понеде́льникам 每逢周一。	yasno-original	verified
+за	2	在…后面；为了；在…期间	prep				A2	daily	Мы сидели за столом.	我们坐在桌旁。	接第五格表位置，接第四格表方向；за два часа́「两小时内」。	yasno-original	verified
+под	2	在…下面；到…下面	prep				A2	daily	Кот спит под столом.	猫在桌子下面睡觉。	接第五格（位置）或第四格（方向）。	yasno-original	verified
+над	2	在…上方	prep				A2	daily	Над городом летит самолёт.	一架飞机在城市上空飞过。	接第五格。	yasno-original	verified
+через	2	穿过；过（多久）；通过	prep				A2	daily	Мы вернёмся через час.	我们一小时后回来。	接第四格。	yasno-original	verified
+между	2	在…之间	prep				B1	daily	Стол стоит между окном и дверью.	桌子放在窗户和门之间。	接第五格。	yasno-original	verified
+перед	2	在…前面；在…之前	prep				A2	daily	Перед домом растёт дерево.	房子前面长着一棵树。	接第五格；пе́ред сном「睡前」。	yasno-original	verified
+без	2	没有；无	prep				A2	daily	Я пью чай без сахара.	我喝茶不加糖。	接第二格。	yasno-original	verified
+для	3	为了；给	prep				A2	daily	Это подарок для сестры.	这是给妹妹的礼物。	接第二格。	yasno-original	verified
+после	2	在…之后	prep				A2	daily	После обеда мы пошли гулять.	午饭后我们去散步了。	接第二格；与 до 相对。	yasno-original	verified
+благодаря	9	多亏；由于	prep				B2	news	Благодаря врачам он выздоровел.	多亏医生们，他康复了。	接第三格。	yasno-original	verified
+во время	6	在…期间	prep				B1	daily	Во время обеда пришёл гость.	午饭时来了一位客人。	接第二格；意义上与 в тече́ние 相近。	yasno-original	verified
+и	1	和；并且	conj				A1	daily	Папа и мама работают.	爸爸和妈妈在工作。	并列连词；也作语气词「也」。	yasno-original	verified
+а	1	而；可是	conj				A1	daily	Я читаю, а брат пишет.	我在读书，而弟弟在写字。	表对比、转折。	yasno-original	verified
+но	2	但是	conj				A1	daily	Я хотел пойти, но пошёл дождь.	我本想去，但下雨了。	转折连词。	yasno-original	verified
+или	1	或者	conj				A1	daily	Хочешь чай или кофе?	你想喝茶还是咖啡？	选择连词。	yasno-original	verified
+чтобы	3	为了；以便	conj				A2	daily	Я пришёл, чтобы поговорить с тобой.	我来是为了和你谈谈。	后接不定式，或 чтобы + 过去时。	yasno-original	verified
+потому что	6	因为	conj				A2	daily	Я не пошёл гулять, потому что было холодно.	我没去散步，因为天冷。	原因连词；主句中常配 поэ́тому。	yasno-original	verified
+если	1	如果	conj				A2	daily	Если будет дождь, мы останемся дома.	如果下雨，我们就待在家里。	条件连词。	yasno-original	verified
+когда	5	当…的时候	conj				A2	daily	Когда я пришёл домой, все уже спали.	我回到家时，大家都睡了。	也作疑问副词「什么时候」。	yasno-original	verified
+хотя	4	虽然；尽管	conj				B1	daily	Хотя было холодно, мы пошли гулять.	虽然天冷，我们还是去散步了。	让步连词。	yasno-original	verified
+поэтому	3	所以；因此	conj				B1	daily	Он опоздал, поэтому мы его не ждали.	他迟到了，所以我们没等他。	常与 потому́ что 呼应；也作副词「因此」。	yasno-original	verified
+также	2	也；同样	conj				B1	daily	Он также изучает китайский язык.	他也学汉语。	连接并列成分；与 то́же 近义。	yasno-original	verified
+как будто	6	好像；仿佛	conj				B2	literature	Он говорит так, как будто всё знает.	他说起来好像什么都知道。	比较连词，常与 так 连用。	yasno-original	verified
+не	2	不；没有	particle				A1	daily	Я не знаю.	我不知道。	否定语气词，与动词分写。	yasno-original	verified
+ни	2	任何…也不；一…也没	particle				A2	daily	Он не сказал ни слова.	他一个字也没说。	加强否定，与 не 呼应。	yasno-original	verified
+ли	2	是否；吗	particle				A2	daily	Ты знаешь, придёт ли он?	你知道他会不会来吗？	疑问语气词，放在被疑问的词后。	yasno-original	verified
+же	2	究竟；却；吧	particle				B1	daily	Что же ты молчишь?	你怎么不说话呢？	加强语气；也写作 ж。	yasno-original	verified
+ведь	2	要知道；不是吗	particle				B1	daily	Пойдём домой, ведь уже поздно.	回家吧，要知道已经很晚了。	提醒对方注意已知事实。	yasno-original	verified
+вот	2	这就是；就在这儿	particle				A2	daily	Вот наш дом.	这就是我们的家。	指示语气词。	yasno-original	verified
+даже	2	甚至；连…也	particle				B1	daily	Он даже не попрощался.	他甚至没道别。	强调语气词。	yasno-original	verified
+только	2	只有；只是	particle				A2	daily	У меня только пять минут.	我只有五分钟。	也作副词「仅仅」。	yasno-original	verified
+именно	1	正是；恰是	particle				B2	daily	Именно это мне нужно.	这正是我需要的。	强调语气词。	yasno-original	verified
+разве	2	难道；莫非	particle				B1	daily	Разве ты не знал?	难道你不知道吗？	疑问语气词，常暗示惊讶或怀疑。	yasno-original	verified
+неужели	5	难道真的…吗	particle				B2	daily	Неужели он уже уехал?	难道他已经走了吗？	表示惊讶、怀疑。	yasno-original	verified
+здравствуйте	4	您好；你们好	interj				A1	daily	Здравствуйте, как ваши дела?	您好，您近来怎么样？	正式问候语，对多人或尊称时用。	yasno-original	verified
+привет	5	嗨；你好	interj				A1	daily	Привет, как дела?	嗨，最近怎么样？	非正式问候语。	yasno-original	verified
+спасибо	5	谢谢	interj				A1	daily	Спасибо, я уже поужинал.	谢谢，我已经吃过晚饭了。	回应可用 пожа́луйста 或 не за что。	yasno-original	verified
+извините	6	对不起；请问	interj				A1	daily	Извините, где здесь аптека?	请问，药店在哪儿？	礼貌用语；非正式用 извини́。	yasno-original	verified
+пока	4	再见	interj				A1	daily	Пока, до завтра!	再见，明天见！	非正式告别语。	yasno-original	verified
+ах	1	啊；哎呀	interj				A2	daily	Ах, как здесь красиво!	啊，这里多美啊！	表示感叹。	yasno-original	verified
+ой	1	哎呀；哦	interj				A2	daily	Ой, я забыл ключи!	哎呀，我忘带钥匙了！	表示惊讶、疼痛等。	yasno-original	verified
+ура	3	万岁；好哎	interj				A1	daily	Ура, мы победили!	万岁，我们赢了！	欢呼用语。	yasno-original	verified
+можно	2	可以；能	pred				A1	daily	Здесь можно курить?	这里可以吸烟吗？	无人称谓语，常接不定式；反义为 нельзя́。	yasno-original	verified
+нельзя	6	不可以；不能	pred				A1	daily	Здесь нельзя фотографировать.	这里禁止拍照。	表示禁止或不可能。	yasno-original	verified
+надо	2	应该；需要	pred				A1	daily	Мне надо идти.	我得走了。	无人称谓语；надо кому + 不定式。	yasno-original	verified
+нужно	2	需要；应该	pred				A1	daily	Мне нужно купить билет.	我需要买张票。	与 на́до 近义；也作副词「需要地」。	yasno-original	verified
+жарко	2	热	pred				A1	daily	Сегодня на улице жарко.	今天外面很热。	无人称谓语，表示天气、环境。	yasno-original	verified
+холодно	2	冷	pred				A1	daily	В комнате холодно.	房间里很冷。	无人称谓语。	yasno-original	verified
+темно	5	黑；天黑	pred				A2	daily	В комнате темно, включи свет.	房间里很黑，开灯吧。	无人称谓语。	yasno-original	verified
+светло	3	明亮	pred				A2	daily	На улице ещё светло.	外面天还亮着。	无人称谓语。	yasno-original	verified
+жаль	2	可惜；遗憾	pred				B1	daily	Жаль, что ты не пришёл.	可惜你没来。	无人称谓语，常接 что 从句。	yasno-original	verified
+пора	4	是时候了；该…了	pred				A2	daily	Пора спать.	该睡觉了。	无人称谓语；пора кому + 不定式。	yasno-original	verified
+до свидания	8	再见	phrase				A1	daily	До свидания, увидимся в понедельник!	再见，周一见！	正式告别语。	yasno-original	verified
+доброе утро	5	早上好	phrase				A1	daily	Доброе утро! Как вы спали?	早上好！您睡得好吗？		yasno-original	verified
+добрый день	2	日安；下午好	phrase				A1	daily	Добрый день! Чем могу помочь?	您好！有什么可以帮您的？		yasno-original	verified
+добрый вечер	2	晚上好	phrase				A1	daily	Добрый вечер, проходите!	晚上好，请进！		yasno-original	verified
+как дела	8	你好吗；怎么样	phrase				A1	daily	Привет! Как дела?	嗨！最近怎么样？	非正式；正式用 как пожива́ете。	yasno-original	verified
+спасибо большое	5	非常感谢	phrase				A1	daily	Спасибо большое за помощь!	非常感谢您的帮助！		yasno-original	verified
+пожалуйста	4	请；不客气	phrase				A1	daily	Передай соль, пожалуйста.	请把盐递过来。	也用于回应 спаси́бо「不客气」。	yasno-original	verified
+не за что	2	不客气；没什么	phrase				A2	daily	Спасибо! — Не за что.	谢谢！——不客气。	回应感谢的口语说法。	yasno-original	verified
+как вас зовут?	12	您叫什么名字？	phrase				A1	daily	Здравствуйте! Как вас зовут?	您好！您叫什么名字？	非正式对熟人用 как тебя́ зову́т?	yasno-original	verified
+меня зовут	4	我叫…	phrase				A1	daily	Меня зовут Анна, я из Китая.	我叫安娜，来自中国。		yasno-original	verified
+очень приятно	1	很高兴认识您	phrase				A1	daily	Меня зовут Ли Мин. — Очень приятно!	我叫李明。——很高兴认识您！		yasno-original	verified
+извините за беспокойство	6	抱歉打扰了	phrase				B1	daily	Извините за беспокойство, можно спросить?	抱歉打扰一下，可以问个问题吗？		yasno-original	verified
+как пройти	10	去…怎么走	phrase				A2	travel	Скажите, как пройти к Красной площади?	请问，去红场怎么走？	后接 к + 第三格。	yasno-original	verified
+где находится	8	…在哪里	phrase				A2	travel	Извините, где находится метро?	请问，地铁在哪儿？		yasno-original	verified
+сколько стоит	3	…多少钱	phrase				A2	travel	Сколько стоит чашка кофе?	一杯咖啡多少钱？	单数名词用 сто́ит，复数用 сто́ят。	yasno-original	verified
+у меня есть	6	我有…	phrase				A1	daily	У меня есть старший брат.	我有一个哥哥。	у + 第二格 + есть。	yasno-original	verified
+мне нужно	6	我需要…	phrase				A1	daily	Мне нужно купить билет на поезд.	我需要买张火车票。	无人称句型，后接不定式。	yasno-original	verified
+я хочу	6	我想要…	phrase				A1	daily	Я хочу чашку чая, пожалуйста.	请给我一杯茶。		yasno-original	verified
+можно мне	2	我可以…吗	phrase				A1	daily	Можно мне задать вам вопрос?	我可以问您一个问题吗？	无人称句型，мо́жно мне + 不定式。	yasno-original	verified
+не могли бы вы	8	您能不能…	phrase				B1	daily	Не могли бы вы говорить медленнее?	您能说慢一点吗？	礼貌请求句式，后接不定式。	yasno-original	verified
+что значит	7	…是什么意思	phrase				A2	language	Что значит эта пословица?	这句谚语是什么意思？		yasno-original	verified
+как по-русски называется	9	…用俄语怎么说	phrase				A2	language	Как по-русски называется это блюдо?	这道菜俄语叫什么？	也可说 как по-ру́сски бу́дет…	yasno-original	verified
+я не понимаю	11	我不明白	phrase				A2	daily	Извините, я не понимаю.	对不起，我不明白。		yasno-original	verified
+повторите, пожалуйста	7	请再说一遍	phrase				A2	daily	Повторите, пожалуйста, ещё раз.	请再说一遍。		yasno-original	verified
+говорите медленнее, пожалуйста	6	请说慢一点	phrase				A2	daily	Говорите медленнее, пожалуйста, я учу русский.	请说慢一点，我在学俄语。		yasno-original	verified
+с удовольствием	7	很乐意	phrase				B1	daily	Пойдём в кино? — С удовольствием!	去看电影吗？——很乐意！		yasno-original	verified
+конечно нет	4	当然不	phrase				B1	daily	Ты хочешь работать в субботу? — Конечно нет!	你周六想上班吗？——当然不想！	肯定回答是 коне́чно да。	yasno-original	verified
+не волнуйтесь	8	别担心	phrase				B1	daily	Не волнуйтесь, всё будет хорошо.	别担心，一切都会好的。	非正式对熟人用 не волну́йся。	yasno-original	verified
+не стоит	6	不值得；不用	phrase				B1	daily	Спасибо, не стоит.	谢谢，不用了。		yasno-original	verified
+ничего страшного	6	没关系	phrase				B1	daily	Извините, я опоздал. — Ничего страшного.	对不起，我迟到了。——没关系。		yasno-original	verified
+всё хорошо	10	一切都好	phrase				A2	daily	Не беспокойтесь, всё хорошо.	别担心，一切都好。		yasno-original	verified
+удачи	5	祝顺利	phrase				A2	daily	Удачи тебе на экзамене!	祝你考试顺利！		yasno-original	verified
+с днём рождения	12	生日快乐	phrase				A2	daily	С днём рождения! Это тебе подарок.	生日快乐！这是给你的礼物。		yasno-original	verified
+с Новым годом	4	新年快乐	phrase				A2	daily	С Новым годом! Желаю счастья!	新年快乐！祝你幸福！		yasno-original	verified
+как поживаете	10	您近来好吗	phrase				B1	daily	Здравствуйте, как поживаете?	您好，近来好吗？	较正式的问候语。	yasno-original	verified
+дело в том, что	2	问题在于…	phrase				B2	daily	Дело в том, что у меня нет времени.	问题在于我没有时间。		yasno-original	verified
+на самом деле	5	实际上	phrase				B2	daily	На самом деле всё оказалось проще.	实际上一切原来更简单。		yasno-original	verified
+во-первых	5	首先	phrase				B2	daily	Во-первых, это дорого; во-вторых, это долго.	首先，这很贵；其次，这很耗时。	用于列举，后接 во-вторы́х, в-тре́тьих 等。	yasno-original	verified
+кстати	4	顺便说一句	phrase				B1	daily	Кстати, ты не знаешь, где моя книга?	顺便问一下，你知道我的书在哪儿吗？	插语，也指「来得正好」。	yasno-original	verified
+как раз	6	正好；恰好	phrase				B1	daily	Я как раз хотел тебе позвонить.	我正好想给你打电话。		yasno-original	verified
+всё равно	9	无所谓；反正	phrase				B2	daily	Мне всё равно, реши сам.	我无所谓，你自己决定吧。		yasno-original	verified
+то есть	4	也就是说	phrase				B1	language	Он лингвист, то есть специалист по языку.	他是语言学家，也就是语言方面的专家。	常缩写为 т. е.	yasno-original	verified
+так дальше	6	等等（未列完）	phrase				B2	daily	На столе были книги, тетради и так дальше.	桌上有书、本子等等。	常缩写为 и т. д.。	yasno-original	verified
+через день	2	隔一天	phrase				B1	daily	Он приезжает через день.	他隔一天来一次。		yasno-original	verified

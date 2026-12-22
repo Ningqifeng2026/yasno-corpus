@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """双向查词命令行：俄语 -> 中文，中文 -> 俄语。
 
-覆盖 专名（names）、术语（terms）、外来词（loanwords），并附带包含该词的平行句。
+覆盖 专名（names）、术语（terms）、外来词（loanwords）、词库（lexicon），
+并附带包含该词的平行句。
 
 用法::
 
@@ -32,24 +33,25 @@ import re
 import sys
 from typing import Dict, List, Optional, Sequence
 
-from .loaders import Corpus, fold, get_corpus
-from .schema import NAME_TYPES
+from .loaders import Corpus, apply_stress, fold, get_corpus
+from .schema import ASPECTS, NAME_TYPES, PARTS_OF_SPEECH
 
 Cyrillic_RE = re.compile(r"[\u0400-\u04FF]")
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 
 #: kind -> 中文标签
-KIND_ZH = {"name": "专名", "term": "术语", "loanword": "外来词"}
+KIND_ZH = {"name": "专名", "term": "术语", "loanword": "外来词", "lexicon": "词库"}
 
 #: 允许的 --only 取值（含别名）-> 规范化后的 kind
 ONLY_ALIASES = {
     "name": "name", "names": "name", "专名": "name",
     "term": "term", "terms": "term", "术语": "term",
     "loanword": "loanword", "loanwords": "loanword", "外来词": "loanword",
+    "lexicon": "lexicon", "lex": "lexicon", "lexicons": "lexicon", "词库": "lexicon",
     "sentence": "sentences", "sentences": "sentences", "sent": "sentences", "例句": "sentences",
     "eval": "eval", "评测集": "eval",
 }
-ALL_KINDS = ("name", "term", "loanword")
+ALL_KINDS = ("name", "term", "loanword", "lexicon")
 ALL_ONLY = ALL_KINDS + ("sentences", "eval")
 
 DOMAIN_ZH = {
@@ -59,11 +61,15 @@ DOMAIN_ZH = {
 }
 GENDER_ZH = {"m": "阳性", "f": "阴性", "n": "中性", "mf": "通性", "pl": "只有复数", "": "—"}
 DECLENSION_ZH = {"indecl": "不变格", "decl": "可变格"}
+POS_ZH = dict(PARTS_OF_SPEECH)
+ASPECT_ZH = {"ipf": "未完成体", "pf": "完成体", "": "—"}
+_ASPECTS = set(ASPECTS)
 
 _LOOKUP_FN = {
     "name": "lookup_name",
     "term": "lookup_term",
     "loanword": "lookup_loanword",
+    "lexicon": "lookup_lexicon",
 }
 
 
@@ -101,7 +107,8 @@ def _search_rows(corpus: Corpus, kinds: Sequence[str], query: str, limit: int) -
     q = fold(query)
     if not q:
         return []
-    fn = {"name": corpus.names, "term": corpus.terms, "loanword": corpus.loanwords}
+    fn = {"name": corpus.names, "term": corpus.terms, "loanword": corpus.loanwords,
+          "lexicon": corpus.lexicon}
     out: List[Dict[str, str]] = []
     seen = set()
     for kind in kinds:
@@ -126,7 +133,8 @@ def _related_zh(corpus: Corpus, kinds: Sequence[str], query: str, limit: int) ->
     target = (query or "").strip()
     if not target:
         return []
-    fn = {"name": corpus.names, "term": corpus.terms, "loanword": corpus.loanwords}
+    fn = {"name": corpus.names, "term": corpus.terms, "loanword": corpus.loanwords,
+          "lexicon": corpus.lexicon}
     out: List[Dict[str, str]] = []
     for kind in kinds:
         if kind not in fn:
@@ -198,7 +206,8 @@ def lookup(
         target = query
         seen = set()
         for kind in table_kinds:
-            for row in {"name": c.names, "term": c.terms, "loanword": c.loanwords}[kind]():
+            for row in {"name": c.names, "term": c.terms, "loanword": c.loanwords,
+                        "lexicon": c.lexicon}[kind]():
                 if row.get("zh", "") == target:
                     item = {"kind": kind}
                     item.update(row)
@@ -272,6 +281,30 @@ def _line_for_item(item: Dict[str, str]) -> str:
         if item.get("note"):
             tail += "\n    备注：" + item["note"]
         return head + tail
+    if kind == "lexicon":
+        pos = item.get("pos", "")
+        head_word = apply_stress(item.get("ru", ""), item.get("stress", "0"))
+        head = "%s → %s  [%s · %s]" % (
+            head_word, item.get("zh", ""), POS_ZH.get(pos, pos or "—"), item.get("level", "") or "—"
+        )
+        meta: List[str] = []
+        if item.get("gender"):
+            meta.append("性：" + GENDER_ZH.get(item["gender"], item["gender"]))
+        aspect = item.get("aspect", "")
+        if aspect in _ASPECTS and aspect:
+            meta.append("体：" + ASPECT_ZH.get(aspect, aspect))
+        if item.get("pair"):
+            meta.append("对应体：" + item["pair"])
+        if item.get("domain"):
+            meta.append("领域：" + DOMAIN_ZH.get(item["domain"], item["domain"]))
+        tail = ("\n    " + "  ".join(meta)) if meta else ""
+        if item.get("example_ru"):
+            tail += "\n    例句：" + item["example_ru"]
+            if item.get("example_zh"):
+                tail += "\n          " + item["example_zh"]
+        if item.get("note"):
+            tail += "\n    备注：" + item["note"]
+        return head + tail
     return "%s → %s" % (item.get("ru", ""), item.get("zh", ""))
 
 
@@ -330,11 +363,11 @@ def _reconfigure_stdout() -> None:
 def main(argv: Optional[Sequence[str]] = None) -> int:
     ap = argparse.ArgumentParser(
         prog="python -m yasno_corpus.lookup",
-        description="俄汉双向查词：专名 / 术语 / 外来词 + 平行句例句（Yasno ru-zh corpus）",
+        description="俄汉双向查词：专名 / 术语 / 外来词 / 词库 + 平行句例句（Yasno ru-zh corpus）",
     )
     ap.add_argument("query", nargs="+", help="要查的词或短语（俄语或中文）")
     ap.add_argument("--only", default=None,
-                    help="只看某些表，逗号分隔：name,term,loanword,sentences,eval（默认前三者 + sentences）")
+                    help="只看某些表，逗号分隔：name,term,loanword,lexicon,sentences,eval（默认前四者 + sentences）")
     ap.add_argument("--limit", type=int, default=10, help="每类最多显示多少条（默认 10）")
     ap.add_argument("--examples", type=int, default=3, help="附带多少条例句（默认 3，0 为不显示）")
     ap.add_argument("--json", action="store_true", help="输出 JSON")

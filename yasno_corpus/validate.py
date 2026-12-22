@@ -85,6 +85,51 @@ def _check_enums(kind: str, row: Dict[str, str], where: str, rep: Report) -> Non
         for tag in filter(None, row["tags"].split("|")):
             if tag not in schema.EVAL_TAGS:
                 rep.errors.append("%s: tag=%r 不在词表内" % (where, tag))
+    if kind == "lexicon":
+        if row["pos"] not in schema.PARTS_OF_SPEECH:
+            rep.errors.append("%s: pos=%r 不在词表内" % (where, row["pos"]))
+        if row["gender"] not in schema.LEX_GENDERS:
+            rep.errors.append("%s: gender=%r 不在词表内" % (where, row["gender"]))
+        if row["aspect"] not in schema.ASPECTS:
+            rep.errors.append("%s: aspect=%r 应为 ipf / pf / 空" % (where, row["aspect"]))
+        if row["level"] not in schema.LEVELS:
+            rep.errors.append("%s: level=%r 不在 A1..C2 内" % (where, row["level"]))
+        if row["domain"] not in schema.DOMAINS:
+            rep.errors.append("%s: domain=%r 不在词表内" % (where, row["domain"]))
+        if row["status"] not in schema.STATUSES:
+            rep.errors.append("%s: status=%r 应为 verified / review" % (where, row["status"]))
+        if row["pos"] == "noun" and not row["gender"]:
+            rep.errors.append("%s: 名词缺少 gender" % where)
+        if row["pos"] != "verb" and (row["aspect"] or row["pair"]):
+            rep.errors.append("%s: 非动词不应填写 aspect/pair" % where)
+        if row["pos"] == "verb" and row["aspect"] == "" and row["pair"]:
+            rep.errors.append("%s: 兼体动词不应填写 pair" % where)
+
+def _check_lexicon_row(row: Dict[str, str], where: str, rep: Report) -> None:
+    ru = row.get("ru", "")
+    stress_raw = row.get("stress", "").strip()
+    vowels = [i + 1 for i, ch in enumerate(ru) if ch in schema.VOWELS]
+    if not stress_raw.isdigit():
+        rep.errors.append("%s: stress=%r 应为非负整数" % (where, stress_raw))
+    else:
+        stress = int(stress_raw)
+        if not vowels:
+            if stress != 0:
+                rep.errors.append("%s: ru 没有元音，stress 应为 0" % where)
+        elif stress == 0:
+            rep.errors.append("%s: stress=0 但 ru 里有元音 %r" % (where, ru))
+        elif stress > len(ru) or ru[stress - 1] not in schema.VOWELS:
+            rep.errors.append(
+                "%s: stress=%d 未指向 ru 中的元音: %r" % (where, stress, ru)
+            )
+    ex_ru = row.get("example_ru", "")
+    ex_zh = row.get("example_zh", "")
+    if bool(ex_ru.strip()) != bool(ex_zh.strip()):
+        rep.errors.append("%s: example_ru 与 example_zh 应同时填写" % where)
+    if ex_ru.strip() and not Cyrillic_RE.search(ex_ru):
+        rep.errors.append("%s: example_ru 里没有西里尔字母" % where)
+    if ex_zh.strip() and not CJK_RE.search(ex_zh):
+        rep.errors.append("%s: example_zh 里没有汉字" % where)
 
 
 def _check_row(kind: str, row: Dict[str, str], lineno: int, rep: Report) -> None:
@@ -109,6 +154,8 @@ def _check_row(kind: str, row: Dict[str, str], lineno: int, rep: Report) -> None
         rep.warnings.append("%s: ru 有连续空白" % where)
     if kind in ("sentences", "eval") and row.get("ru", "").strip() == row.get("zh", "").strip():
         rep.errors.append("%s: ru 与 zh 完全相同" % where)
+    if kind == "lexicon":
+        _check_lexicon_row(row, where, rep)
     _check_enums(kind, row, where, rep)
 
 
@@ -168,9 +215,50 @@ def validate(data_dir: Optional[str] = None, strict: bool = False) -> Report:
                     rep.warnings.append("评测句与种子句重复: %s" % r["id"])
         except ValueError:
             pass
+    # 词库：同形词（ё/е 折叠后相同）与动词体对应关系
+    lex_path = os.path.join(data_dir, "lexicon.tsv")
+    if os.path.exists(lex_path):
+        try:
+            lex_rows = read_tsv(lex_path, schema.LEXICON_COLUMNS)
+        except ValueError:
+            lex_rows = []
+        folded: Dict[str, str] = {}
+        for i, r in enumerate(lex_rows, start=2):
+            fk = r["ru"].strip().casefold().replace("ё", "е")
+            if fk in folded:
+                rep.errors.append(
+                    "lexicon.tsv:%d: ru=%r 与 %r 折叠后相同" % (i, r["ru"], folded[fk])
+                )
+            else:
+                folded[fk] = r["ru"]
+        by_key = {fold_key(r["ru"]): r for r in lex_rows}
+        for r in lex_rows:
+            pair = r.get("pair", "").strip()
+            if not pair:
+                continue
+            target = by_key.get(fold_key(pair))
+            if target is None:
+                rep.errors.append(
+                    "lexicon.tsv: pair=%r (%s) 在词库中不存在" % (pair, r["ru"])
+                )
+                continue
+            if r["ru"].strip().casefold() == target["ru"].strip().casefold():
+                rep.errors.append("lexicon.tsv: %r 的 pair 指向自己" % r["ru"])
+            elif r["aspect"] not in ("ipf", "pf") or target["aspect"] not in ("ipf", "pf"):
+                rep.errors.append(
+                    "lexicon.tsv: %r 与 pair %r 的 aspect 应为 ipf / pf" % (r["ru"], pair)
+                )
+            elif r["aspect"] == target["aspect"]:
+                rep.errors.append(
+                    "lexicon.tsv: %r 与 pair %r 的 aspect 相同 (%s)"
+                    % (r["ru"], pair, r["aspect"])
+                )
     if strict and rep.warnings:
         rep.errors.extend("strict: " + w for w in rep.warnings)
     return rep
+
+def fold_key(text: str) -> str:
+    return (text or "").strip().casefold().replace("ё", "е")
 
 
 def main(argv: Optional[List[str]] = None) -> int:

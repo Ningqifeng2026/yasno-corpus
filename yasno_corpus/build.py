@@ -8,7 +8,7 @@
     python -m yasno_corpus.build --with-sources  # 顺带打包 sources/*.tsv
 
 输出：
-    dist/ru-zh-corpus-v1.jsonl    所有专名/术语/外来词/种子句，一行一条，带 kind 字段
+    dist/ru-zh-corpus-v1.jsonl    所有专名/术语/外来词/种子句/词库，一行一条，带 kind 字段
     dist/benchmark-v1.jsonl       评测集
     dist/ru-zh-corpus-v1.sqlite   同样内容的 SQLite 库（方便离线查询）
     dist/manifest.json            条数、sha256、许可证、生成时间
@@ -37,7 +37,7 @@ DEFAULT_OUT = os.path.join(REPO_DIR, "dist")              # 构建产物
 SOURCES_DIR = os.path.join(REPO_DIR, "sources")           # 外部来源 TSV
 SOURCE_COLUMNS = ("id", "ru", "zh", "license", "source")
 
-KIND_ORDER = ("names", "terms", "loanwords", "sentences")
+KIND_ORDER = ("names", "terms", "loanwords", "sentences", "lexicon")
 
 
 def sha256_file(path: str) -> str:

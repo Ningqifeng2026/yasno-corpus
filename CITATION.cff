@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use the Yasno ru-zh corpus, please cite it as below."
 title: "Yasno ru-zh corpus"
-abstract: "Open Russian–Chinese parallel sentences, names/places/organizations glossary, terminology, indeclinable loanwords and a translation benchmark."
+abstract: "Open Russian–Chinese parallel sentences, names/places/organizations glossary, terminology, indeclinable loanwords, a detailed stress-marked lexicon and a translation benchmark."
 type: dataset
-version: 1.6.0
+version: 1.7.0
 date-released: 2026-12-22
 license: CC-BY-4.0
 authors:
@@ -17,4 +17,5 @@ keywords:
   - parallel corpus
   - translation benchmark
   - names glossary
+  - russian stress lexicon
   - yasno

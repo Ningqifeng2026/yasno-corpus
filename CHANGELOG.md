@@ -2,6 +2,26 @@
 
 本项目遵循「数据版本 + 代码同仓」的简单约定，`schema.VERSION` 与 `pyproject.toml` 的版本号保持一致。
 
+## v1.7.0 — 2026-12-22
+
+**新增第六张表：带重音的详细词库 `lexicon.tsv`（914 条），并打通查词 / 统计 / 体检 / 校验 / 打包 / 查词 CLI。**
+
+- **新增 `yasno_corpus/data/lexicon.tsv`**（914 条，原创，`source=yasno-original`，全部 `status=verified`）：列 `ru, stress, zh, pos, gender, aspect, pair, level, domain, example_ru, example_zh, note, source, status`。
+  - 词性分布：名词 441 · 动词 227 · 形容词 65 · 副词 46 · 固定搭配 44 · 前置词 20 · 代词 18 · 连接词 12 · 数词 12 · 语气词 11 · 述语（状态词） 10 · 感叹词 8。
+  - 难度分布：A1 276 · A2 253 · B1 272 · B2 98 · C1 12 · C2 3；领域分布：日常 513 · 商务 83 · 科学 61 · 科技 50 · 文学 45 · 新闻 44 · 教育 33 · 医疗 33 · 旅游 32 · 语言 20。
+  - 语法信息：名词带性（阳性 173 / 阴性 171 / 中性 90 / 只有复数 7）；动词 227 条中未完成体 116、完成体 107、兼体 4（использовать / исследовать / атаковать / организовать），214 条标注了体对应词（`pair`，如 делать ↔ сделать、говорить ↔ сказать、читать ↔ прочитать、класть ↔ положить、стать ↔ становиться、перевести ↔ переводить）。
+  - 914 条全部带双语例句（`example_ru` / `example_zh`），847 条带用法备注（变位、搭配、同义辨析等）；例句与平行句 / 评测集互不重复。
+  - 重音用 **1 起的字符序号**指向 `ru` 里的元音（`ё` 自带重音；无元音的 `в` / `с` / `к` 等前置词记 `0`）。
+- **schema**（`yasno_corpus/schema.py`）：`TABLES["lexicon"]`、`LEXICON_COLUMNS`、`PARTS_OF_SPEECH`（12 类）、`LEX_GENDERS`、`ASPECTS`、`VOWELS`；`VERSION = "1.7.0"`。
+- **loaders**：`apply_stress(ru, stress)`（把重音序号渲染为元音后的组合尖音符 U+0301，非法输入原样返回）；`Corpus.lexicon()`、`Corpus.lookup_lexicon(ru)`；`lookup()` 顺序加入 lexicon；`search()` 与 `lookup_zh()` 覆盖词库；`stats()` 增加 `lexicon`；`distributions()["lexicon"]` 给出 pos / levels / domains / genders / aspects / with_examples / with_notes / pairs。
+- **validate**：词库枚举校验（pos / gender / aspect / level / domain / status；名词必填性；非动词不得填 aspect / pair；兼体不得填 pair）、`stress` 必须指向元音且 `0` 只能用于无元音词条、例句须成对填写、俄语词条须含西里尔字母、中文释义须含汉字；全局校验折叠后 `ru` 不重复、`pair` 必须存在且不能是自己、必须一体未完成一体完成。
+- **stats**：新增「词库 914（例句 914 · 备注 847 · 体对应 214）」区块（词性 / 难度 / 领域 / 体 / 性别），总计行加入 `· 词库 914`。
+- **audit**：词库加入同译名分组与总计行（当前 6 组，均为近义或异名，供人工复核）；体检结论仍为「通过」。
+- **lookup**：词库进入自动查词与 `--only`（`lexicon` / `lex` / `词库`）；俄语命中显示带重音词形、中文释义、`[词性 · 难度]`、体与对应体、领域、例句与备注；`--json` 同步包含。
+- **build / dist**：`ru-zh-corpus-v1.jsonl` 加入 `kind=lexicon` 记录（总记录 2351 → **3265**），`ru-zh-corpus-v1.sqlite` 新增 `lexicon` 表；`manifest.json` 计数新增 `lexicon: 914`。
+- **测试 51 → 60**：新增词库行格式、C2 词条存在、动词体对应与重音、查词与中文反查、`apply_stress`、`lookup` CLI 词库输出、`validate` 检出坏词条（重音在辅音、`pair` 不存在、例句只填一半、折叠重复）、词库例句不与平行句重复、`stats` CLI 词库区块等测试。
+- 文档：README 增加词库数据行、分布说明、`lexicon.tsv` 字段说明、Python / CLI 示例；`CITATION.cff`、`pyproject.toml` 同步 1.7.0。
+
 ## v1.6.0 — 2026-12-22
 
 **第四轮扩充（跨过 1000 专名 / 500 术语 / 600 平行句）+ 质量体检工具 `audit`。**

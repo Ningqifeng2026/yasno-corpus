@@ -44,6 +44,7 @@ def test_tables_non_trivial(corpus):
     assert stats["loanwords"] >= 250
     assert stats["sentences"] >= 600
     assert stats["eval"] >= 180
+    assert stats["lexicon"] >= 900
 
 def test_eval_covers_all_tags(corpus):
     seen = set()
@@ -152,11 +153,16 @@ def test_build_manifest(tmp_path):
     for name in ("ru-zh-corpus-v1.jsonl", "benchmark-v1.jsonl", "ru-zh-corpus-v1.sqlite"):
         assert name in manifest["files"]
         assert os.path.getsize(tmp_path / name) > 0
-    # 主语料 JSONL 的行数 = 四张表之和
+    # 主语料 JSONL 的行数 = 五张表之和
     with open(tmp_path / "ru-zh-corpus-v1.jsonl", encoding="utf-8") as fh:
         lines = [json.loads(l) for l in fh if l.strip()]
-    assert len(lines) == counts["names"] + counts["terms"] + counts["loanwords"] + counts["sentences"]
-    assert {r["kind"] for r in lines} == {"names", "terms", "loanwords", "sentences"}
+    assert len(lines) == sum(
+        counts[k] for k in ("names", "terms", "loanwords", "sentences", "lexicon")
+    )
+    assert counts["lexicon"] >= 900
+    assert {r["kind"] for r in lines} == {"names", "terms", "loanwords", "sentences", "lexicon"}
+    lex_recs = [r for r in lines if r["kind"] == "lexicon"]
+    assert all("stress" in r and "pos" in r for r in lex_recs)
     # 清单里的 sha256 与文件一致
     import hashlib
     for name, meta in manifest["files"].items():
@@ -175,6 +181,10 @@ def test_build_sqlite_roundtrip(tmp_path):
         assert n >= 1000
         row = conn.execute("SELECT zh FROM terms WHERE ru = ?", ("сервер",)).fetchone()
         assert row and row[0] == "服务器"
+        n_lex = conn.execute("SELECT COUNT(*) FROM lexicon").fetchone()[0]
+        assert n_lex >= 900
+        row = conn.execute("SELECT zh FROM lexicon WHERE ru = ?", ("молоко",)).fetchone()
+        assert row and row[0] == "牛奶"
     finally:
         conn.close()
 
@@ -474,6 +484,21 @@ def test_distributions_matches_stats(corpus):
     assert sum(loans["genders"].values()) == st["loanwords"]
     assert set(loans["declensions"]) <= set(schema.LOAN_DECLENSIONS)
     assert set(loans["genders"]) <= set(schema.LOAN_GENDERS) | {"—"}
+    # 词库：词性 / 难度 / 领域 / 体
+    lex = d["lexicon"]
+    assert sum(lex["pos"].values()) == st["lexicon"]
+    assert set(lex["pos"]) <= set(schema.PARTS_OF_SPEECH)
+    assert sum(lex["levels"].values()) == st["lexicon"]
+    assert sum(lex["domains"].values()) == st["lexicon"]
+    assert set(lex["domains"]) <= set(schema.DOMAINS)
+    assert sum(lex["genders"].values()) == st["lexicon"]
+    assert set(lex["genders"]) <= set(schema.LEX_GENDERS) | {"—"}
+    verb_rows = [r for r in corpus.lexicon() if r["pos"] == "verb"]
+    assert sum(lex["aspects"].values()) == len(verb_rows)
+    assert set(lex["aspects"]) <= set(schema.ASPECTS) | {"—"}
+    assert lex["with_examples"] >= 900
+    assert lex["with_notes"] >= 800
+    assert lex["pairs"] >= 200
     # 可直接 json.dumps / 可还原
     assert json.loads(json.dumps(d, ensure_ascii=False)) == d
 
@@ -527,9 +552,12 @@ def test_stats_cli_data_dir(tmp_path, capsys):
     data = json.loads(out)
     assert data["totals"]["sentences"] == 0
     assert data["totals"]["names"] == 0
+    assert data["totals"]["lexicon"] == 0
     assert data["sentences"]["levels"] == {}
     assert data["sentences"]["domains"] == {}
     assert data["eval"]["tags"] == {}
+    assert data["lexicon"]["pos"] == {}
+    assert data["lexicon"]["levels"] == {}
 
 
 # ---------------------------------------------------------------- 质量体检（audit）
@@ -647,3 +675,148 @@ def test_audit_cli_detects_problems_in_temp_dataset(tmp_path, capsys):
     assert len(data["zh_duplicates"]["sentences"]) == 1
     assert data["zh_duplicates"]["sentences"][0]["ru"] == ["Он читает книгу.", "Он читает книгу!"]
     assert data["gaps"]["cells"]  # 空表：矩阵全 0
+
+# ---------------------------------------------------------------- 词库 lexicon (v1.7.0)
+
+def test_lexicon_rows_well_formed(corpus):
+    lex = corpus.lexicon()
+    assert len(lex) >= 900
+    seen = set()
+    for r in lex:
+        assert r["pos"] in schema.PARTS_OF_SPEECH, r
+        assert r["gender"] in schema.LEX_GENDERS, r
+        assert r["aspect"] in schema.ASPECTS, r
+        assert r["level"] in schema.LEVELS, r
+        assert r["domain"] in schema.DOMAINS, r
+        assert r["status"] in schema.STATUSES, r
+        stress = int(r["stress"])
+        vowels = [i + 1 for i, ch in enumerate(r["ru"]) if ch in schema.VOWELS]
+        if vowels:
+            assert stress in vowels, (r["ru"], stress)
+        else:
+            assert stress == 0, (r["ru"], stress)
+        assert bool(r["example_ru"]) == bool(r["example_zh"]), r["ru"]
+        assert r["ru"].casefold() not in seen
+        seen.add(r["ru"].casefold())
+
+def test_lexicon_levels_and_c2_present(corpus):
+    levels = {r["level"] for r in corpus.lexicon()}
+    assert levels == set(schema.LEVELS)  # A1..C2 全覆盖
+    pos = {r["pos"] for r in corpus.lexicon()}
+    assert {"noun", "verb", "adj", "adv", "pron", "num", "prep", "conj",
+            "particle", "interj", "pred", "phrase"} <= pos
+
+def test_lexicon_verb_aspect_pairs(corpus):
+    lex = {r["ru"]: r for r in corpus.lexicon()}
+    by_fold = {r["ru"].casefold().replace("ё", "е"): r for r in corpus.lexicon()}
+    n_pairs = 0
+    for r in lex.values():
+        if r["pos"] != "verb":
+            assert r["aspect"] == "" and r["pair"] == "", r["ru"]
+            continue
+        if r["aspect"] == "":
+            assert r["pair"] == "", r["ru"]
+        if r["pair"]:
+            target = by_fold[r["pair"].casefold().replace("ё", "е")]
+            assert target["pos"] == "verb"
+            assert {r["aspect"], target["aspect"]} == {"ipf", "pf"}, (r["ru"], r["pair"])
+            n_pairs += 1
+    assert n_pairs >= 200
+    # 抽查典型对应
+    assert lex["говорить"]["pair"] == "сказать" and lex["говорить"]["aspect"] == "ipf"
+    assert lex["сказать"]["pair"] == "говорить" and lex["сказать"]["aspect"] == "pf"
+    assert lex["читать"]["pair"] == "прочитать"
+    assert lex["класть"]["pair"] == "положить"
+    assert lex["стать"]["pair"] == "становиться"
+    # 兼体动词
+    assert lex["использовать"]["aspect"] == "" and lex["использовать"]["pair"] == ""
+    assert lex["исследовать"]["aspect"] == "" and lex["исследовать"]["pair"] == ""
+    # 重音位置抽查
+    assert lex["молоко"]["stress"] == "6"
+    assert lex["говорить"]["stress"] == "6"
+    assert lex["ребёнок"]["stress"] == "4"  # ё 自动作重音
+    assert lex["в"]["stress"] == "0"  # 无元音前置词
+
+def test_lexicon_lookup_and_zh(corpus):
+    kind, row = corpus.lookup("молоко")
+    assert kind == "lexicon"
+    assert row["zh"] == "牛奶" and row["pos"] == "noun" and row["gender"] == "n"
+    assert corpus.lookup_lexicon("МОЛОКО") == row
+    assert corpus.lookup_lexicon("абракадабра") is None
+    # ё/е 折叠
+    for r in corpus.lexicon():
+        if "ё" in r["ru"]:
+            assert corpus.lookup_lexicon(r["ru"].replace("ё", "е")) == r
+            break
+    else:  # pragma: no cover
+        pytest.fail("词库里应至少有一个含 ё 的词")
+    hits = corpus.lookup_zh("牛奶")
+    assert any(k == "lexicon" and r["ru"] == "молоко" for k, r in hits)
+    assert any(k == "lexicon" for k, _ in corpus.search("молоко"))
+
+def test_apply_stress():
+    from yasno_corpus.loaders import apply_stress
+
+    assert apply_stress("молоко", "6") == "молоко\u0301"
+    assert apply_stress("в", "0") == "в"
+    assert apply_stress("молоко", "99") == "молоко"
+    assert apply_stress("молоко", "1") == "молоко"  # 该位置不是元音
+    assert apply_stress("молоко", "abc") == "молоко"
+
+def test_lookup_cli_lexicon(capsys):
+    from yasno_corpus import lookup as lk
+
+    rc = lk.main(["говорить", "--only", "lexicon", "--examples", "0"])
+    out = capsys.readouterr().out
+    assert rc == 0
+    assert "词库" in out and "говори\u0301ть" in out
+    assert "未完成体" in out and "对应体：сказать" in out
+    assert "变位" in out  # 备注
+
+    rc = lk.main(["牛奶", "--only", "词库", "--json"])
+    data = json.loads(capsys.readouterr().out)
+    assert rc == 0
+    assert any(e["kind"] == "lexicon" and e["ru"] == "молоко" for e in data["exact"])
+    assert data["exact"][0]["pos"] == "noun"
+    assert data["exact"][0]["stress"] == "6"
+
+def test_validate_lexicon_detects_bad_rows(tmp_path):
+    for name in os.listdir(validate_mod.DATA_DIR):
+        if name.endswith(".tsv"):
+            src = os.path.join(validate_mod.DATA_DIR, name)
+            with open(src, "r", encoding="utf-8") as fh:
+                data = fh.read()
+            with open(tmp_path / name, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write(data)
+    with open(tmp_path / "lexicon.tsv", "a", encoding="utf-8", newline="\n") as fh:
+        # stress 指向辅音；pair 不在词库；例句只填了俄语
+        fh.write("прыгать\t1\t跳\tverb\t\tipf\tлететь\tA1\tdaily\t\t\t\tyasno-original\tverified\n")
+        fh.write("псевдослово\t5\t伪词\tnoun\tn\t\t\tA1\tdaily\tПример.\t\t\tyasno-original\tverified\n")
+        fh.write("дубль\t2\t重复\tnoun\tm\t\t\tA1\tdaily\t\t\t\tyasno-original\tverified\n")
+        fh.write("дубль\t2\t重复\tnoun\tm\t\t\tA1\tdaily\t\t\t\tyasno-original\tverified\n")
+    rep = validate_mod.validate(str(tmp_path))
+    assert not rep.ok
+    joined = "\n".join(rep.errors)
+    assert "stress" in joined
+    assert "pair='лететь'" in joined
+    assert "example_ru 与 example_zh 应同时填写" in joined
+    assert "折叠后相同" in joined
+
+def test_lexicon_examples_are_not_duplicated(corpus):
+    """词库例句应当互不相同，也不应原样照搬平行句。"""
+    from collections import Counter
+
+    ex = [r["example_ru"] for r in corpus.lexicon() if r["example_ru"]]
+    dup = [k for k, v in Counter(ex).items() if v > 1]
+    assert not dup, dup[:5]
+    sent_ru = {r["ru"] for r in corpus.sentences()}
+    assert not (set(ex) & sent_ru), sorted(set(ex) & sent_ru)[:5]
+
+def test_stats_cli_lexicon_section(capsys):
+    from yasno_corpus import stats as st_mod
+
+    rc = st_mod.main([])
+    out = capsys.readouterr().out
+    assert rc == 0
+    assert "词库" in out and "词性" in out  # 统计块
+    assert "未完成体" in out and "完成体" in out

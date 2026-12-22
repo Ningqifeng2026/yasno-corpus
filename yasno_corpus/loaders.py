@@ -28,6 +28,22 @@ def fold(text: str) -> str:
     """
     return (text or "").strip().casefold().replace("ё", "е")
 
+def apply_stress(ru: str, stress) -> str:
+    """把 lexicon 里的重音位置（1 起的字符序号）渲染成带尖音符的形式。
+
+    ``stress`` 为 0 或空（无元音的前置词 в/с/к）时原样返回。
+    位置不合法时也原样返回，方便容错显示。
+    """
+    try:
+        idx = int(stress)
+    except (TypeError, ValueError):
+        return ru
+    if idx < 1 or idx > len(ru):
+        return ru
+    if ru[idx - 1] not in schema.VOWELS:
+        return ru
+    return ru[:idx] + "\u0301" + ru[idx:]
+
 
 def read_tsv(path: str, columns: Tuple[str, ...]) -> List[Dict[str, str]]:
     """按 schema 读取一张 TSV，返回 list[dict]。列数不对直接报错。"""
@@ -91,6 +107,9 @@ class Corpus:
     def eval_set(self) -> List[Dict[str, str]]:
         return self.table("eval")
 
+    def lexicon(self) -> List[Dict[str, str]]:
+        return self.table("lexicon")
+
     def stats(self) -> Dict[str, int]:
         return {kind: len(self.table(kind)) for kind in schema.TABLES}
 
@@ -126,6 +145,7 @@ class Corpus:
                 if t:
                     tag_counter[t] = tag_counter.get(t, 0) + 1
 
+        lex = self.lexicon()
         return {
             "version": schema.VERSION,
             "totals": self.stats(),
@@ -145,6 +165,16 @@ class Corpus:
             "loanwords": {
                 "declensions": count(self.loanwords(), "declension"),
                 "genders": count(self.loanwords(), "gender"),
+            },
+            "lexicon": {
+                "pos": count(lex, "pos"),
+                "levels": dict(sorted(count(lex, "level").items())),
+                "domains": count(lex, "domain"),
+                "genders": count(lex, "gender"),
+                "aspects": count([r for r in lex if r["pos"] == "verb"], "aspect"),
+                "with_examples": sum(1 for r in lex if (r.get("example_ru") or "").strip()),
+                "with_notes": sum(1 for r in lex if (r.get("note") or "").strip()),
+                "pairs": sum(1 for r in lex if (r.get("pair") or "").strip()),
             },
         }
 
@@ -167,12 +197,17 @@ class Corpus:
     def lookup_loanword(self, ru: str) -> Optional[Dict[str, str]]:
         return self._by_ru("loanwords").get(fold(ru))
 
+    def lookup_lexicon(self, ru: str) -> Optional[Dict[str, str]]:
+        """查词库词条：原形、重音、词性、变格/体等信息。"""
+        return self._by_ru("lexicon").get(fold(ru))
+
     def lookup(self, ru: str) -> Tuple[Optional[str], Optional[Dict[str, str]]]:
-        """依次在 专名 -> 术语 -> 外来词 里查，返回 (kind, row)。"""
+        """依次在 专名 -> 术语 -> 外来词 -> 词库 里查，返回 (kind, row)。"""
         for kind, fn in (
             ("name", self.lookup_name),
             ("term", self.lookup_term),
             ("loanword", self.lookup_loanword),
+            ("lexicon", self.lookup_lexicon),
         ):
             row = fn(ru)
             if row is not None:
@@ -189,6 +224,7 @@ class Corpus:
             ("name", self.names),
             ("term", self.terms),
             ("loanword", self.loanwords),
+            ("lexicon", self.lexicon),
         ):
             for row in fn():
                 hay = " | ".join((row["ru"], row.get("zh", ""), row.get("alt", "")))
@@ -208,6 +244,7 @@ class Corpus:
             ("name", self.names),
             ("term", self.terms),
             ("loanword", self.loanwords),
+            ("lexicon", self.lexicon),
         ):
             for row in fn():
                 if row.get("zh", "") == target:

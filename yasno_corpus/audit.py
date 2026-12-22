@@ -159,6 +159,7 @@ def audit(
         "names": _zh_groups(c.names(), "ru"),
         "terms": _zh_groups(c.terms(), "ru"),
         "loanwords": _zh_groups(c.loanwords(), "ru"),
+        "lexicon": _zh_groups(c.lexicon(), "ru"),
     }
     near = near_duplicates(sents + ev, threshold)
     ct = cross_table(c)
@@ -192,8 +193,11 @@ def format_audit(rep: Dict[str, object]) -> str:
     lines: List[str] = []
     lines.append("%s v%s · 质量体检" % (schema.CORPUS_NAME, rep["version"]))
     lines.append(
-        "总计    平行句 %d · 评测集 %d · 专名 %d · 术语 %d · 外来词 %d"
-        % (t["sentences"], t["eval"], t["names"], t["terms"], t["loanwords"])
+        "总计    平行句 %d · 评测集 %d · 专名 %d · 术语 %d · 外来词 %d · 词库 %d"
+        % (
+            t["sentences"], t["eval"], t["names"], t["terms"], t["loanwords"],
+            t.get("lexicon", 0),
+        )
     )
     lines.append("")
     zh = rep["zh_duplicates"]
@@ -204,6 +208,7 @@ def format_audit(rep: Dict[str, object]) -> str:
         ("专名", "names"),
         ("术语", "terms"),
         ("外来词", "loanwords"),
+        ("词库", "lexicon"),
     ):
         g = zh[kind]
         if g:

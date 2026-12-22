@@ -9,6 +9,7 @@
     yasno_corpus/data/loanwords.tsv    变格外来词与不变格名词表
     yasno_corpus/data/sentences.tsv    俄汉平行句子（种子集）
     yasno_corpus/data/eval_benchmark_v1.tsv  翻译评测集 v1
+    yasno_corpus/data/lexicon.tsv      详细词库（重音 / 词性 / 性数体 / 例句）
 
 用法::
 
@@ -17,10 +18,11 @@
     c.lookup_name("Пушкин")      # -> {"ru": "Пушкин", "zh": "普希金", ...}
     c.lookup_term("сервер")      # -> {"ru": "сервер", "zh": "服务器", ...}
     c.lookup("Москва")           # -> ("name", {...})
+    c.lookup_lexicon("говорить") # -> {"ru": "говорить", "stress": "7", ...}
 """
 
 from . import schema
-from .loaders import DATA_DIR, Corpus, get_corpus, read_tsv
+from .loaders import DATA_DIR, Corpus, apply_stress, fold, get_corpus, read_tsv
 
-__all__ = ["Corpus", "DATA_DIR", "get_corpus", "read_tsv", "schema"]
+__all__ = ["Corpus", "DATA_DIR", "apply_stress", "fold", "get_corpus", "read_tsv", "schema"]
 __version__ = schema.VERSION
