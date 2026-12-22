@@ -293,4 +293,4 @@ https://github.com/Ningqifeng2026/yasno-corpus
 
 Yasno 主项目（[yasnosub](https://github.com/Ningqifeng2026/yasnosub) 俄语实时字幕）与 [yasno-reader](https://github.com/Ningqifeng2026/yasno-reader)（俄语精读阅读器：变格还原 / 重音 / 中文释义 / Anki）在可选的情况下会读取本语料库做专名与术语查词；各项目分开发布、独立演进。阅读器在未安装本语料库时会自动降级，不影响使用。
 
-同属 Yasno 生态的 [yasno-drill](https://github.com/Ningqifeng2026/yasno-drill)（俄语词形填空练习生成器）可以把本语料库的平行句当作句源（`--source corpus --levels A2,B1`），并用这里的术语 / 专名 / 外来词表作为中文释义提示；同样在未安装时自动降级。
+同属 Yasno 生态的 [yasno-drill](https://github.com/Ningqifeng2026/yasno-drill)（俄语词形填空练习生成器）可以把本语料库的平行句当作句源（`--source corpus --levels A2,B1`），并用这里的术语 / 专名 / 外来词表作为中文释义提示；自 yasno-drill v0.2.0 起，还可以用 `--source lexicon` 直接拿 `lexicon.tsv`（1862 条带重音词库）出**词库专项练习**——重音填空（重音在第几个元音）、体对应（未完成体 ↔ 完成体）、例句挖空（例句里的变格 / 变位词形）；同样在未安装时自动降级。
