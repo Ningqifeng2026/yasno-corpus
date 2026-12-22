@@ -345,3 +345,98 @@ def test_build_includes_sources_when_asked(tmp_path, monkeypatch):
         kinds = [json.loads(l)["kind"] for l in fh if l.strip()]
     assert kinds.count("external") == 1
     assert manifest["files"]["ru-zh-corpus-v1.jsonl"]["records"] == len(kinds)
+
+
+# ---------------------------------------------------------------- 查词 CLI（lookup）
+
+def test_lookup_cli_ru_exact(capsys):
+    from yasno_corpus import lookup as lk
+
+    rc = lk.main(["Пушкин", "--examples", "0"])
+    out = capsys.readouterr().out
+    assert rc == 0
+    assert "普希金" in out and "专名" in out
+
+
+def test_lookup_cli_case_insensitive():
+    from yasno_corpus import lookup as lk
+
+    res = lk.lookup("пушкин", examples=0)
+    assert res["exact"][0]["kind"] == "name"
+    assert res["exact"][0]["zh"] == "普希金"
+
+
+def test_lookup_cli_zh_exact(capsys):
+    from yasno_corpus import lookup as lk
+
+    rc = lk.main(["通货膨胀", "--examples", "0"])
+    out = capsys.readouterr().out
+    assert rc == 0
+    assert "инфляция" in out and "术语" in out
+
+
+def test_lookup_cli_zh_alt_related(capsys):
+    from yasno_corpus import lookup as lk
+
+    rc = lk.main(["海参崴", "--examples", "0"])
+    out = capsys.readouterr().out
+    assert rc == 0
+    assert "Владивосток" in out
+
+
+def test_lookup_cli_loanword_with_examples(capsys):
+    from yasno_corpus import lookup as lk
+
+    rc = lk.main(["какао", "--examples", "2"])
+    out = capsys.readouterr().out
+    assert rc == 0
+    assert "可可" in out and "不变格" in out and "例句（" in out
+
+
+def test_lookup_cli_multiword_phrase():
+    from yasno_corpus import lookup as lk
+
+    res = lk.lookup("судебный пристав", examples=0)
+    assert res["exact"][0]["kind"] == "term"
+    assert res["exact"][0]["zh"] == "执达员"
+
+
+def test_lookup_cli_json_output(capsys):
+    from yasno_corpus import lookup as lk
+
+    rc = lk.main(["Пушкин", "--json", "--examples", "0"])
+    out = capsys.readouterr().out
+    assert rc == 0
+    data = json.loads(out)
+    assert set(data) == {"query", "lang", "exact", "related", "sentences"}
+    assert data["lang"] == "ru"
+    assert data["exact"][0]["zh"] == "普希金"
+    assert data["sentences"] == []
+
+
+def test_lookup_cli_not_found(capsys):
+    from yasno_corpus import lookup as lk
+
+    rc = lk.main(["абракадабра"])
+    assert rc == 1
+    assert "没有找到" in capsys.readouterr().out
+
+
+def test_lookup_cli_only_and_bad_table(capsys):
+    from yasno_corpus import lookup as lk
+
+    rc = lk.main(["Москва", "--only", "names", "--examples", "0"])
+    out = capsys.readouterr().out
+    assert rc == 0 and "莫斯科" in out
+    assert "术语" not in out
+    assert lk.main(["Москва", "--only", "bogus"]) == 2
+
+
+def test_lookup_cli_sentences_only():
+    from yasno_corpus import lookup as lk
+
+    res = lk.lookup("Москва", only=["sentences"], examples=50)
+    assert res["exact"] == [] and res["related"] == []
+    assert res["sentences"], "应至少有包含 Москва 的例句"
+    assert all(s["kind"] == "sentence" for s in res["sentences"])
+    assert all("Москва" in s["ru"] for s in res["sentences"])

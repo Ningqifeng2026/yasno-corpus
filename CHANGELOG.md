@@ -2,6 +2,18 @@
 
 本项目遵循「数据版本 + 代码同仓」的简单约定，`schema.VERSION` 与 `pyproject.toml` 的版本号保持一致。
 
+## v1.4.0 — 2026-12-22
+
+**新增双向查词命令行 `lookup`（数据不变，仅代码与文档）。**
+
+- 新增 `yasno_corpus/lookup.py`：`python -m yasno_corpus.lookup <词>` / 控制台命令 `yasno-lookup`。
+  - 自动识别中俄文：中文反查（`zh` 全等 → 精确，`zh`/`alt` 子串 → 相关），俄语查词（大小写与 `ё/е` 不敏感，精确 → 子串），拉丁字符走子串。
+  - 覆盖专名 / 术语 / 外来词，并附带包含该词的平行句例句（可 `--only eval` 搜评测集）。
+  - 选项：`--only`、`--limit`、`--examples`、`--json`、`--data-dir`；退出码 0 有命中 / 1 无命中 / 2 参数错误。
+  - 程序化入口：`from yasno_corpus.lookup import lookup`。
+- `pyproject.toml` 增加 `[project.scripts] yasno-lookup`；README 增加「查词 CLI」一节。
+- 测试 29 → **39**：新增 10 个 lookup CLI 测试（俄语精确、大小写不敏感、中文精确、中文备选译名子串、外来词与例句、多词短语、JSON 结构、未命中退出码 1、`--only` 与非法表名退出码 2、只搜例句）。
+
 ## v1.3.0 — 2026-12-22
 
 **第二轮扩充：C2 难度翻倍、评测标签均衡、法律/新闻/综合术语与专名补全。**

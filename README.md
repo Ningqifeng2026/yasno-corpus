@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-brightgreen.svg)](LICENSE-CC-BY-4.0.txt)
 [![License: GPL v3](https://img.shields.io/badge/code-GPL%203.0-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/data-v1.3.0-orange.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/data-v1.4.0-orange.svg)](CHANGELOG.md)
 [![Python](https://img.shields.io/badge/python-%E2%89%A53.9-3776AB.svg)](pyproject.toml)
 
 > 一个开放、可机读、可复现的**俄汉双语共享语料资产**：平行句、专名/地名/机构名对照、术语表、不变格外来词表，以及带标签的翻译评测集。
@@ -12,7 +12,7 @@
 
 ---
 
-## 数据一览（v1.3.0）
+## 数据一览（v1.4.0）
 
 | 文件 | 内容 | 条数 | 说明 |
 |---|---|---:|---|
@@ -84,6 +84,33 @@ python -m yasno_corpus.evaluate --hyp hyp.jsonl --tag place   # 只看某一类�
 
 # 拉取外部 Tatoeba 俄汉句对 → sources/tatoeba_ru_zh.tsv
 python -m yasno_corpus.tools.fetch_tatoeba --limit 2000
+
+# 双向查词 CLI：俄语 → 中文、中文 → 俄语（专名 / 术语 / 外来词 + 例句）
+python -m yasno_corpus.lookup Пушкин
+python -m yasno_corpus.lookup 通货膨胀
+python -m yasno_corpus.lookup 海参崴                 # 中文子串 / 备选译名也能命中
+python -m yasno_corpus.lookup судебный пристав --examples 0 --limit 5
+python -m yasno_corpus.lookup какао --json            # 机器可读
+```
+
+### 查词 CLI（`lookup`）
+
+`pip install` 之后也可以直接用控制台命令 `yasno-lookup`（等价于 `python -m yasno_corpus.lookup`）。
+
+- **自动识别语言**：含汉字 → 中文反查（`zh` 全等为精确命中，`zh` / `alt` 子串为「相关」）；含西里尔字母 → 俄语查词（大小写、`ё/е` 不敏感，精确查 `names` / `terms` / `loanwords`，查不到再退回子串匹配）；其它字符（拉丁等）走子串匹配。
+- **多词短语**直接写：`python -m yasno_corpus.lookup судебный пристав`（多个位置参数会用空格拼起来）。
+- **选项**：`--only name,term,loanword,sentences,eval`（只看某些表，支持别名 `names` / `terms` / `loanwords` / `sent` / `例句` / `评测集`）；`--limit N` 每类最多显示多少条（默认 10）；`--examples N` 附带多少条例句（默认 3，`0` 为关闭；`eval` 需要配合 `--only` 才会搜评测集）；`--json` 输出 `{"query","lang","exact","related","sentences"}`；`--data-dir` 指定其它数据目录。
+- **退出码**：`0` 有命中，`1` 没有命中，`2` 参数错误（例如 `--only` 写了未知表名）。
+- **Python 调用**：`from yasno_corpus.lookup import lookup; lookup("Пушкин", examples=0)`。
+
+```text
+$ python -m yasno_corpus.lookup 海参崴 --examples 0
+查询：海参崴
+
+相关（子串 / 备选译名）：
+  [专名] Владивосток → 符拉迪沃斯托克
+      类型：地名  备选：海参崴
+      备注：海参崴为传统中文名
 ```
 
 ### 分发产物（`dist/`，随 Release 提供）
@@ -148,7 +175,7 @@ python -m yasno_corpus.tools.fetch_tatoeba --limit 2000
 见 [`CITATION.cff`](CITATION.cff)：
 
 ```
-大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.3.0) [Data set]. CC-BY-4.0.
+大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.4.0) [Data set]. CC-BY-4.0.
 https://github.com/Ningqifeng2026/yasno-corpus
 ```
 
