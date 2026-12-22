@@ -156,6 +156,26 @@ ev-0154	Специалисты обратили внимание на нехва
 ev-0155	Только благодаря упорному труду и поддержке близких ему удалось добиться таких результатов.	正是靠着不懈的努力和亲人的支持，他才取得了这样的成绩。	word_order|long	CC-BY-4.0	yasno-original
 ev-0156	Никогда он не думал, что окажется в таком трудном положении.	他从未想过自己会陷入如此困难的境地。	word_order|negation	CC-BY-4.0	yasno-original
 ev-0157	Он как воды в рот набрал.	他像嘴里含了水一样，一言不发。	idiom|short	CC-BY-4.0	yasno-original
-ev-0158	Не плюй в колодец — пригодится воды напиться.	别往井里吐口水——说不定哪天还要喝井水。	idiom|case	CC-BY-4.0	yasno-original
+ev-0158	Нет худа без добра.	塞翁失马，焉知非福。	idiom|short	CC-BY-4.0	yasno-original
 ev-0159	Он положил ключ на стол и вышел из комнаты.	他把钥匙放在桌上，然后走出了房间。	polysemy|preposition	CC-BY-4.0	yasno-original
 ev-0160	Мы говорили о мире во всём мире.	我们谈论了全世界的和平。	polysemy|case	CC-BY-4.0	yasno-original
+ev-0161	Я как раз собирался позвонить тебе, когда ты сам пришёл.	我正要给你打电话，你就自己来了。	colloquial|aspect|particle	CC-BY-4.0	yasno-original
+ev-0162	Он уже двадцать лет работает в этом музее под открытым небом.	他已经在这个露天博物馆工作了二十年。	numeral|preposition|long	CC-BY-4.0	yasno-original
+ev-0163	В Новосибирске зимой бывает минус тридцать пять градусов.	新西伯利亚冬天会达到零下三十五度。	place|numeral|short	CC-BY-4.0	yasno-original
+ev-0164	Если честно, я не ожидал, что ты так быстро решишь эту задачу.	说实话，我没想到你这么快就解决了这道题。	colloquial|negation|particle	CC-BY-4.0	yasno-original
+ev-0165	Вчера мы видели, как в Волгограде открывали новый мост.	昨天我们看到了伏尔加格勒新桥的落成典礼。	place|name|aspect	CC-BY-4.0	yasno-original
+ev-0166	Несмотря на дождь, экскурсия по Кремлю всё-таки состоялась.	尽管下雨，克里姆林宫的参观还是如期举行了。	place|preposition|name	CC-BY-4.0	yasno-original
+ev-0167	Он сказал, что придёт, но, честно говоря, я ему не верю.	他说他会来，但说实话，我不相信他。	punct|negation|colloquial	CC-BY-4.0	yasno-original
+ev-0168	Куда ты положил ключи? — На стол, кажется.	你把钥匙放哪儿了？——好像放桌上了。	punct|word_order|colloquial|particle	CC-BY-4.0	yasno-original
+ev-0169	Этот фильм я смотрел дважды, а книгу так и не прочитал.	这部电影我看了两遍，书却一直没读完。	word_order|negation|aspect|particle	CC-BY-4.0	yasno-original
+ev-0170	Врач посоветовал ему ложиться спать пораньше и не пить кофе вечером.	医生建议他早点睡，晚上别喝咖啡。	term|negation|long	CC-BY-4.0	yasno-original
+ev-0171	Не всё то золото, что блестит.	闪光的不都是金子。	idiom|negation|short	CC-BY-4.0	yasno-original
+ev-0172	Он взял себя в руки и всё-таки выступил перед большой аудиторией.	他打起精神，还是在众多听众面前发了言。	idiom|punct|aspect	CC-BY-4.0	yasno-original
+ev-0173	Замок оказался совсем не таким, каким мы его себе представляли.	这座城堡完全不像我们想象的那样。	polysemy|negation|long	CC-BY-4.0	yasno-original
+ev-0174	«Слово не воробей, вылетит — не поймаешь», — напомнила бабушка.	“话不是麻雀，飞出去就抓不回来，”奶奶提醒道。	idiom|punct|negation	CC-BY-4.0	yasno-original
+ev-0175	К 2030 году город планирует построить ещё две линии метро.	到2030年，该市计划再建两条地铁线路。	numeral|term|long	CC-BY-4.0	yasno-original
+ev-0176	На прошлой неделе Иван Петрович ездил в Санкт-Петербург по делам.	上周伊万·彼得罗维奇去圣彼得堡出差了。	name|place|aspect	CC-BY-4.0	yasno-original
+ev-0177	Эта задача оказалась куда сложнее, чем мы думали сначала.	这道题比我们起初想的难得多。	colloquial|particle|long	CC-BY-4.0	yasno-original
+ev-0178	Известно, что мозг лучше запоминает информацию перед сном.	众所周知，大脑在睡前更容易记住信息。	term|long	CC-BY-4.0	yasno-original
+ev-0179	Что бы ты ни говорил, я всё равно поеду в Казань.	不管你怎么说，我还是要去喀山。	place|particle|word_order	CC-BY-4.0	yasno-original
+ev-0180	Сколько времени у тебя уходит на дорогу до работы?	你上班路上要花多长时间？	colloquial|word_order|short	CC-BY-4.0	yasno-original

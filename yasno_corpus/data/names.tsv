@@ -906,3 +906,96 @@ ru	zh	alt	type	gender	note	source	status
 Инга	英加		given_f	f		manual	verified
 Эльвира	埃尔薇拉		given_f	f		manual	verified
 Элина	埃莉娜		given_f	f		manual	verified
+Великие Луки	大卢基		place		普斯科夫州城市	manual	verified
+Старая Русса	旧鲁萨		place		诺夫哥罗德州疗养城市	manual	verified
+Выборг	维堡		place		列宁格勒州城市，芬兰湾港口	manual	verified
+Кижи	基日岛		place		卡累利阿的木结构建筑群，世界遗产	manual	verified
+Соловецкие острова	索洛韦茨基群岛		place		白海群岛，世界遗产	manual	verified
+Валаам	瓦拉姆岛		place		拉多加湖岛屿，以修道院闻名	manual	verified
+Дивеево	季韦耶沃		place		下诺夫哥罗德州宗教圣地	manual	verified
+Куликово поле	库利科沃原野		place		1380年古战场	manual	verified
+Бородино	博罗季诺		place		1812年博罗季诺战役发生地	manual	verified
+Великий Устюг	大乌斯秋格		place		沃洛格达州古城，严寒老人的故乡	manual	verified
+Тотьма	托季马		place		沃洛格达州古城	manual	verified
+Каргополь	卡尔戈波尔		place		阿尔汉格尔斯克州古城，传统泥玩具产地	manual	verified
+Глазов	格拉佐夫		place		乌德穆尔特共和国城市	manual	verified
+Воткинск	沃特金斯克		place		乌德穆尔特共和国城市，柴可夫斯基故乡	manual	verified
+Сарапул	萨拉普尔		place		乌德穆尔特共和国城市	manual	verified
+Набережные Челны	卡马河畔切尔内		place		鞑靼斯坦城市，卡马汽车厂所在地	manual	verified
+Нижнекамск	下卡姆斯克		place		鞑靼斯坦工业城市	manual	verified
+Альметьевск	阿尔梅季耶夫斯克		place		鞑靼斯坦石油城市	manual	verified
+Орск	奥尔斯克		place		奥伦堡州城市	manual	verified
+Стерлитамак	斯捷尔利塔马克		place		巴什科尔托斯坦城市	manual	verified
+Салават	萨拉瓦特		place		巴什科尔托斯坦城市	manual	verified
+Кунгур	昆古尔		place		彼尔姆边疆区城市，以昆古尔冰洞闻名	manual	verified
+Соликамск	索利卡姆斯克		place		彼尔姆边疆区盐业古城	manual	verified
+Березники	别列兹尼基		place		彼尔姆边疆区工业城市	manual	verified
+Кронштадт	喀琅施塔得		place		圣彼得堡芬兰湾港口城市	manual	verified
+Петергоф	彼得宫城		place		圣彼得堡郊外，夏宫所在地	manual	verified
+Царское Село	皇村		place		普希金市旧称，叶卡捷琳娜宫所在地	manual	verified
+Мамин-Сибиряк	马明-西比利亚克		person	m	作家	manual	verified
+Короленко	柯罗连科		person	m	作家，《盲音乐家》	manual	verified
+Гаршин	加尔申		person	m	作家	manual	verified
+Мережковский	梅列日科夫斯基		person	m	作家、诗人	manual	verified
+Гиппиус	吉皮乌斯		person	f	诗人	manual	verified
+Бальмонт	巴尔蒙特		person	m	诗人	manual	verified
+Гумилёв	古米廖夫		person	m	诗人，阿克梅派代表	manual	verified
+Ходасевич	霍达谢维奇		person	m	诗人	manual	verified
+Зощенко	左琴科		person	m	讽刺作家	manual	verified
+Катаев	卡塔耶夫		person	m	作家	manual	verified
+Олеша	奥列沙		person	m	作家，《三个胖子》	manual	verified
+Бабель	巴别尔		person	m	作家，《敖德萨故事》	manual	verified
+Паустовский	帕乌斯托夫斯基		person	m	作家	manual	verified
+Пришвин	普里什温		person	m	作家	manual	verified
+Чуковский	楚科夫斯基		person	m	作家、翻译家	manual	verified
+Маршак	马尔沙克		person	m	诗人、翻译家	manual	verified
+Барто	巴尔托		person	f	儿童诗人	manual	verified
+Носов	诺索夫		person	m	儿童文学作家	manual	verified
+Гайдар	盖达尔		person	m	儿童文学作家	manual	verified
+Каверин	卡韦林		person	m	作家，《两个船长》	manual	verified
+Жванецкий	日瓦涅茨基		person	m	讽刺作家、幽默表演者	manual	verified
+Хворостовский	赫沃罗斯托夫斯基		person	m	歌剧演唱家	manual	verified
+Смоктуновский	斯莫克图诺夫斯基		person	m	演员	manual	verified
+Фрейндлих	弗雷因德利希		person	f	女演员	manual	verified
+Хабенский	哈宾斯基		person	m	演员	manual	verified
+Кобзон	科布宗		person	m	歌唱家	manual	verified
+Правительство России	俄罗斯联邦政府		org			manual	verified
+Федеральное собрание	俄罗斯联邦会议		org			manual	verified
+МВД России	俄罗斯内务部		org			manual	verified
+Минздрав	俄罗斯卫生部		org			manual	verified
+Минобрнауки	俄罗斯科学与高等教育部		org			manual	verified
+Росгвардия	俄罗斯国民近卫军		org			manual	verified
+Генпрокуратура	俄罗斯总检察院		org			manual	verified
+Счётная палата	俄罗斯审计署		org			manual	verified
+ЦИК	俄罗斯中央选举委员会		org			manual	verified
+ФАС	俄罗斯联邦反垄断局		org			manual	verified
+Рособрнадзор	俄罗斯联邦教育与科学监督局		org			manual	verified
+ИТМО	圣彼得堡ITMO大学		org			manual	verified
+МГЛУ	莫斯科国立语言大学		org			manual	verified
+РГГУ	俄罗斯国立人文大学		org			manual	verified
+МАИ	莫斯科航空学院		org			manual	verified
+ГИТИС	俄罗斯戏剧艺术学院		org			manual	verified
+Театр на Таганке	塔甘卡剧院		org			manual	verified
+Театр Ленком	列宁共青团剧院		org			manual	verified
+Музей Победы	胜利博物馆		org			manual	verified
+Мегафон	美加丰		org		移动运营商	manual	verified
+Артемий	阿尔捷米		given_m	m		manual	verified
+Афанасий	阿法纳西		given_m	m		manual	verified
+Вениамин	韦尼阿明		given_m	m		manual	verified
+Гавриил	加夫里尔		given_m	m		manual	verified
+Гордей	戈尔杰伊		given_m	m		manual	verified
+Елисей	叶利谢伊		given_m	m		manual	verified
+Игнат	伊格纳特		given_m	m		manual	verified
+Мирон	米龙		given_m	m		manual	verified
+Нестор	涅斯托尔		given_m	m		manual	verified
+Ростислав	罗斯季斯拉夫		given_m	m		manual	verified
+Агния	阿格尼娅		given_f	f		manual	verified
+Алевтина	阿列夫京娜		given_f	f		manual	verified
+Антонина	安东尼娜		given_f	f		manual	verified
+Евдокия	叶夫多基娅		given_f	f		manual	verified
+Злата	兹拉塔		given_f	f		manual	verified
+Кира	基拉		given_f	f		manual	verified
+Милана	米拉娜		given_f	f		manual	verified
+Нелли	内莉		given_f	f		manual	verified
+Олеся	奥列西娅		given_f	f		manual	verified
+Фаина	法伊娜		given_f	f		manual	verified

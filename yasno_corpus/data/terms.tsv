@@ -443,3 +443,59 @@ ru	zh	alt	domain	note	source	status
 аукцион	拍卖		business	商务	manual	verified
 сафари	游猎		travel	旅游	manual	verified
 круиз	邮轮旅行		travel	旅游	manual	verified
+строфа	诗节		literature		manual	verified
+развязка	结局		literature		manual	verified
+монолог	独白		literature		manual	verified
+ода	颂诗		literature		manual	verified
+баллада	叙事诗		literature		manual	verified
+повесть	中篇小说		literature		manual	verified
+летопись	编年史		literature		manual	verified
+пословица	谚语		literature		manual	verified
+аллегория	讽喻		literature		manual	verified
+зонт	雨伞		daily		manual	verified
+полотенце	毛巾		daily		manual	verified
+подушка	枕头		daily		manual	verified
+одеяло	被子		daily		manual	verified
+чайник	茶壶		daily		manual	verified
+тарелка	盘子		daily		manual	verified
+вилка	叉子		daily		manual	verified
+рюкзак	背包		daily		manual	verified
+ректор	校长		education		manual	verified
+декан	院长		education	系主任	manual	verified
+учебник	教科书		education		manual	verified
+общежитие	宿舍		education		manual	verified
+абитуриент	考生		education		manual	verified
+выпускной	毕业典礼		education		manual	verified
+оценка	分数		education		manual	verified
+рейтинг	排行榜		news		manual	verified
+опрос	民意调查		news		manual	verified
+сенсация	轰动新闻		news		manual	verified
+цензура	审查		news		manual	verified
+тираж	发行量		news		manual	verified
+подписка	订阅		news		manual	verified
+трансляция	转播		news		manual	verified
+прокурор	检察官		legal		manual	verified
+следователь	侦查员		legal		manual	verified
+потерпевший	受害人		legal		manual	verified
+подозреваемый	嫌疑人		legal		manual	verified
+обвиняемый	被告人		legal		manual	verified
+улика	证据		legal		manual	verified
+мошенничество	诈骗		legal		manual	verified
+аптека	药店		health		manual	verified
+мазь	药膏		health		manual	verified
+капельница	输液		health		manual	verified
+пульс	脉搏		health		manual	verified
+инфекция	感染		health		manual	verified
+осмотр	检查		health	体检	manual	verified
+экскурсия	游览		travel		manual	verified
+путеводитель	旅行指南		travel		manual	verified
+страховка	保险		travel		manual	verified
+хостел	青年旅舍		travel		manual	verified
+достопримечательность	景点		travel		manual	verified
+сувенир	纪念品		travel		manual	verified
+гипотеза	假说		science		manual	verified
+эксперимент	实验		science		manual	verified
+плазма	等离子体		science		manual	verified
+ценность	价值		general		manual	verified
+традиция	传统		general		manual	verified
+судьба	命运		general		manual	verified

@@ -39,11 +39,11 @@ def test_validate_data_ok():
 
 def test_tables_non_trivial(corpus):
     stats = corpus.stats()
-    assert stats["names"] >= 900
-    assert stats["terms"] >= 440
-    assert stats["loanwords"] >= 210
-    assert stats["sentences"] >= 500
-    assert stats["eval"] >= 160
+    assert stats["names"] >= 1000
+    assert stats["terms"] >= 500
+    assert stats["loanwords"] >= 250
+    assert stats["sentences"] >= 600
+    assert stats["eval"] >= 180
 
 def test_eval_covers_all_tags(corpus):
     seen = set()
@@ -172,7 +172,7 @@ def test_build_sqlite_roundtrip(tmp_path):
     conn = sqlite3.connect(str(tmp_path / "ru-zh-corpus-v1.sqlite"))
     try:
         n = conn.execute("SELECT COUNT(*) FROM names").fetchone()[0]
-        assert n >= 900
+        assert n >= 1000
         row = conn.execute("SELECT zh FROM terms WHERE ru = ?", ("сервер",)).fetchone()
         assert row and row[0] == "服务器"
     finally:
@@ -508,8 +508,8 @@ def test_stats_cli_json(capsys):
     assert rc == 0
     data = json.loads(out)
     assert data["version"] == schema.VERSION
-    assert data["totals"]["sentences"] >= 500
-    assert data["totals"]["eval"] >= 160
+    assert data["totals"]["sentences"] >= 600
+    assert data["totals"]["eval"] >= 180
     assert sum(data["sentences"]["domains"].values()) == data["totals"]["sentences"]
     assert len(data["eval"]["tags"]) >= len(schema.EVAL_TAGS)
 
@@ -530,3 +530,120 @@ def test_stats_cli_data_dir(tmp_path, capsys):
     assert data["sentences"]["levels"] == {}
     assert data["sentences"]["domains"] == {}
     assert data["eval"]["tags"] == {}
+
+
+# ---------------------------------------------------------------- 质量体检（audit）
+
+def _write_empty_tables(d):
+    for spec in schema.TABLES.values():
+        header = "\t".join(spec["columns"]) + "\n"
+        (d / spec["file"]).write_text(header, encoding="utf-8", newline="\n")
+
+
+def test_audit_clean_on_real_data(corpus):
+    from yasno_corpus import audit as au
+
+    rep = au.audit(corpus)
+    assert rep["version"] == schema.VERSION
+    assert rep["threshold"] == au.DEFAULT_THRESHOLD
+    assert rep["totals"] == corpus.stats()
+    # 句子/评测集：无近重复、无同译文重复、难度×领域无空缺
+    assert rep["near_duplicates"] == []
+    assert rep["zh_duplicates"]["sentences"] == []
+    assert rep["zh_duplicates"]["eval"] == []
+    assert rep["gaps"]["cells"] == []
+    assert rep["problems"] == 0
+    # 专名/术语/外来词允许合理的同译名（异名、缩写与全称），只做信息展示
+    assert isinstance(rep["zh_duplicates"]["names"], list)
+    assert isinstance(rep["cross_table"], list)
+    assert json.loads(json.dumps(rep, ensure_ascii=False)) == rep
+
+
+def test_audit_near_duplicates_ignores_punctuation():
+    from yasno_corpus import audit as au
+
+    rows = [
+        {"id": "a", "ru": "Он читает книгу."},
+        {"id": "b", "ru": "Он читает книгу!"},
+        {"id": "c", "ru": "Сегодня идёт сильный дождь."},
+    ]
+    pairs = au.near_duplicates(rows, threshold=0.9)
+    assert len(pairs) == 1
+    assert {pairs[0]["a"], pairs[0]["b"]} == {"a", "b"}
+    assert pairs[0]["ratio"] == 1.0  # 仅标点不同 → 归一化后完全相同
+    assert len(au.near_duplicates(rows, threshold=1.0)) == 1
+    assert au.near_duplicates(rows[:1], threshold=0.9) == []
+
+
+def test_audit_cross_table_and_gaps(corpus):
+    from yasno_corpus import audit as au
+
+    ct = au.cross_table(corpus)
+    assert all(x["total"] == len(x["tables"]) >= 2 for x in ct)
+    gp = au.gaps(corpus)
+    assert gp["levels"] == ["A1", "A2", "B1", "B2", "C1", "C2"]
+    assert len(gp["domains"]) == len(schema.DOMAINS)
+    # 601 句全部落在矩阵内，空缺 = 66 格 - 出现的格子数
+    total_cells = len(gp["levels"]) * len(gp["domains"])
+    seen = {(r["level"], r["domain"]) for r in corpus.sentences()}
+    assert len(gp["cells"]) == total_cells - len(seen)
+
+
+def test_audit_cli_text(capsys):
+    from yasno_corpus import audit as au
+
+    rc = au.main([])
+    out = capsys.readouterr().out
+    assert rc == 0
+    assert "质量体检" in out
+    assert "近重复句子" in out
+    assert "跨表同名" in out
+    assert "分布空缺" in out
+    assert "结论：通过" in out
+
+
+def test_audit_cli_json(capsys):
+    from yasno_corpus import audit as au
+
+    rc = au.main(["--json", "--threshold", "1.0"])
+    out = capsys.readouterr().out
+    assert rc == 0
+    data = json.loads(out)
+    assert data["threshold"] == 1.0
+    assert data["problems"] == 0
+    assert data["totals"]["sentences"] >= 600
+    assert data["totals"]["names"] >= 1000
+
+
+def test_audit_cli_bad_threshold():
+    from yasno_corpus import audit as au
+
+    with pytest.raises(SystemExit) as e:
+        au.main(["--threshold", "1.5"])
+    assert e.value.code == 2
+    with pytest.raises(SystemExit) as e:
+        au.main(["--threshold", "0"])
+    assert e.value.code == 2
+
+
+def test_audit_cli_detects_problems_in_temp_dataset(tmp_path, capsys):
+    from yasno_corpus import audit as au
+
+    _write_empty_tables(tmp_path)
+    spec = schema.TABLES["sentences"]
+    header = "\t".join(spec["columns"])
+    rows = [
+        ("s1", "Он читает книгу.", "他在读书。", "daily", "A1", "CC-BY-4.0", "test"),
+        ("s2", "Он читает книгу!", "他在读书。", "daily", "A1", "CC-BY-4.0", "test"),
+    ]
+    text = "\n".join([header] + ["\t".join(r) for r in rows]) + "\n"
+    (tmp_path / spec["file"]).write_text(text, encoding="utf-8", newline="\n")
+    rc = au.main(["--data-dir", str(tmp_path), "--json"])
+    data = json.loads(capsys.readouterr().out)
+    assert rc == 1
+    assert data["problems"] == 2  # 1 对近重复 + 1 组同译文重复
+    assert len(data["near_duplicates"]) == 1
+    assert data["near_duplicates"][0]["ratio"] == 1.0
+    assert len(data["zh_duplicates"]["sentences"]) == 1
+    assert data["zh_duplicates"]["sentences"][0]["ru"] == ["Он читает книгу.", "Он читает книгу!"]
+    assert data["gaps"]["cells"]  # 空表：矩阵全 0

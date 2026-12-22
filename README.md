@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-brightgreen.svg)](LICENSE-CC-BY-4.0.txt)
 [![License: GPL v3](https://img.shields.io/badge/code-GPL%203.0-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/data-v1.5.0-orange.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/data-v1.6.0-orange.svg)](CHANGELOG.md)
 [![Python](https://img.shields.io/badge/python-%E2%89%A53.10-3776AB.svg)](pyproject.toml)
 
 > 一个开放、可机读、可复现的**俄汉双语共享语料资产**：平行句、专名/地名/机构名对照、术语表、不变格外来词表，以及带标签的翻译评测集。
@@ -12,23 +12,23 @@
 
 ---
 
-## 数据一览（v1.5.0）
+## 数据一览（v1.6.0）
 
 | 文件 | 内容 | 条数 | 说明 |
 |---|---|---:|---|
-| `yasno_corpus/data/sentences.tsv` | 俄汉平行句（原创新写） | **500** | 覆盖 11 个领域、A1–C2 难度 |
-| `yasno_corpus/data/eval_benchmark_v1.tsv` | 翻译评测集 | **160** | 16 种难点标签全覆盖，每条可多标签 |
-| `yasno_corpus/data/names.tsv` | 专名 / 地名 / 机构名 | **907** | 俄中互译 + 英文/拉丁音译备选（`alt`） |
-| `yasno_corpus/data/terms.tsv` | 领域术语表 | **444** | 商务 / 科技 / 语言 / 科学 / 旅游 / 法律 / 医疗 / 教育 / 新闻 / 综合 / 文学 / 日常 |
-| `yasno_corpus/data/loanwords.tsv` | 外来词与特殊变格词 | **215** | 不变格 105（含 28 条缩略语）与可变格 110（含只有复数的词 40） |
+| `yasno_corpus/data/sentences.tsv` | 俄汉平行句（原创新写） | **601** | 覆盖 11 个领域、A1–C2 难度，难度 × 领域 66 格无空缺 |
+| `yasno_corpus/data/eval_benchmark_v1.tsv` | 翻译评测集 | **180** | 16 种难点标签全覆盖，每条可多标签，最少 19 条 |
+| `yasno_corpus/data/names.tsv` | 专名 / 地名 / 机构名 | **1000** | 俄中互译 + 英文/拉丁音译备选（`alt`） |
+| `yasno_corpus/data/terms.tsv` | 领域术语表 | **500** | 商务 / 科技 / 语言 / 法律 / 科学 / 旅游 / 综合 / 医疗 / 教育 / 新闻 / 文学 / 日常 |
+| `yasno_corpus/data/loanwords.tsv` | 外来词与特殊变格词 | **250** | 不变格 122（含 28 条缩略语）与可变格 128（含只有复数的词 42） |
 
-**平行句领域分布**：日常 82、商务 52、旅游 50、科技 43、语言 41、新闻 41、教育 39、综合 39、文学 39、科学 38、医疗 36。
-**平行句难度分布**：A1 36、A2 128、B1 139、B2 89、C1 54、C2 54。
-**评测集标签分布**：短句 27、格 24、否定 23、长句 19、数词 19、语气词 19、介词 19、成语 18、人名 18、多义 18、术语 18、语序 18、标点 17、体 16、口语 16、地名 16。
-**专名类型分布**：地名 421、人物 259、机构 96、男名 71、女名 60；状态全部为 `verified`（已校对）。
-**外来词**：不变格 105（其中 28 条为缩略语，如 США / МГУ / СМИ / РЖД / ПВО / ВИЧ / МЧС）、变格 110（按性别统计：m 104、n 48、pl 40、f 20、mf 3）。
-**术语领域分布**：business 71、tech 67、language 59、science 37、general 35、travel 34、legal 33、health 32、news 28、education 28、literature 13、daily 7。
-**难度 × 领域交叉分布**：运行 `python -m yasno_corpus.stats` 可直接查看完整矩阵（累计分布统计不会随版本漂移）。
+**平行句领域分布**：日常 88、商务 57、旅游 55、新闻 51、教育 50、综合 50、医疗 50、语言 50、文学 50、科学 50、科技 50。
+**平行句难度分布**：A1 51、A2 148、B1 158、B2 104、C1 70、C2 70。
+**评测集标签分布**：短句 31、否定 30、长句 25、语气词 25、格 23、口语 22、数词 22、语序 22、体 21、成语 21、人名 21、地名 21、介词 21、标点 21、术语 21、多义 19。
+**专名类型分布**：地名 448、人物 285、机构 116、男名 81、女名 70；状态全部为 `verified`（已核对）。
+**外来词**：不变格 122（其中 28 条为缩略语，如 США / МГУ / СМИ / РЖД / ПВО / ВИЧ / МЧС）、变格 128（按性别统计：m 122、n 59、pl 42、f 24、mf 3）。
+**术语领域分布**：business 71、tech 67、language 59、legal 40、science 40、travel 40、general 38、health 38、education 35、news 35、literature 22、daily 15。
+**难度 × 领域交叉分布**：运行 `python -m yasno_corpus.stats` 可直接查看完整矩阵；`python -m yasno_corpus.audit` 做质量体检（同译名 / 近重复 / 跨表同名 / 分布空缺），当前结论为「通过」。
 
 > 外部来源（Tatoeba 等）不进仓库，也不计入上面的条数；用 `yasno_corpus.tools.fetch_tatoeba` 拉取到 `sources/`，构建时用 `--with-sources` 一起打包。
 
@@ -47,7 +47,7 @@ pip install git+https://github.com/Ningqifeng2026/yasno-corpus.git
 from yasno_corpus import Corpus, get_corpus
 
 c = get_corpus()            # 单例，默认读包内 data/*.tsv
-print(c.stats())            # {'names': 907, 'terms': 444, 'loanwords': 215, 'sentences': 500, 'eval': 160}
+print(c.stats())            # {'names': 1000, 'terms': 500, 'loanwords': 250, 'sentences': 601, 'eval': 180}
 
 c.distributions()           # 分布统计：难度/领域/交叉矩阵/标签/类型/性别（可直接 json.dumps）
 
@@ -80,6 +80,10 @@ python -m yasno_corpus.validate --strict --json
 python -m yasno_corpus.stats
 python -m yasno_corpus.stats --json          # 机器可读（等价于 Corpus.distributions()）
 python -m yasno_corpus.stats --data-dir path/to/data
+
+# 质量体检：同译名 / 近重复句子 / 跨表同名 / 难度×领域空缺
+python -m yasno_corpus.audit
+python -m yasno_corpus.audit --json --threshold 0.9
 
 # 构建分发文件 → dist/（JSONL + SQLite + manifest.json）
 python -m yasno_corpus.build                 # 只打仓库内数据
@@ -127,29 +131,64 @@ $ python -m yasno_corpus.lookup 海参崴 --examples 0
 
 ```text
 $ python -m yasno_corpus.stats
-Yasno ru-zh corpus v1.5.0
-总计    平行句 500 · 评测集 160 · 专名 907 · 术语 444 · 外来词 215
+Yasno ru-zh corpus v1.6.0
+总计    平行句 601 · 评测集 180 · 专名 1000 · 术语 500 · 外来词 250
 
-平行句 500
-  难度    A1 36 · A2 128 · B1 139 · B2 89 · C1 54 · C2 54
-  领域    日常 82 · 商务 52 · 旅游 50 · 科技 43 · 语言 41 · 新闻 41 · 教育 39 · 综合 39 · 文学 39 · 科学 38 · 医疗 36
+平行句 601
+  难度    A1 51 · A2 148 · B1 158 · B2 104 · C1 70 · C2 70
+  领域    日常 88 · 商务 57 · 旅游 55 · 新闻 51 · 教育 50 · 综合 50 · 医疗 50 · 语言 50 · 文学 50 · 科学 50 · 科技 50
   难度 × 领域
             日常   旅游   商务   科技   文学   新闻   综合   语言   科学   教育   医疗
-  A1      14   9    1    1    0    0    3    3    0    2    3
-  A2      44   17   8    8    2    6    7    10   4    12   10
-  B1      20   15   20   14   10   11   7    13   10   10   9
-  B2      2    4    12   10   9    11   12   6    11   7    5
-  C1      1    3    6    5    7    6    4    5    7    5    5
-  C2      1    2    5    5    11   7    6    4    6    3    4
+  A1      17   10   1    1    1    1    5    4    1    3    7
+  A2      46   18   9    10   4    7    9    12   6    14   13
+  B1      21   16   21   16   12   13   9    15   12   12   11
+  B2      2    5    13   11   11   13   14   7    13   9    6
+  C1      1    4    7    6    9    8    6    6    9    7    7
+  C2      1    2    6    6    13   9    7    6    9    5    6
 
-评测集 160（标签覆盖 16/16）
-  标签    短句 27 · 格 24 · 否定 23 · 长句 19 · 数词 19 · 语气词 19 · 介词 19 · 成语 18 · 人名 18 · 多义 18 · 术语 18 · 语序 18 · 标点 17 · 体 16 · 口语 16 · 地名 16
+评测集 180（标签覆盖 16/16）
+  标签    短句 31 · 否定 30 · 长句 25 · 语气词 25 · 格 23 · 口语 22 · 数词 22 · 语序 22 · 体 21 · 成语 21 · 人名 21 · 地名 21 · 介词 21 · 标点 21 · 术语 21 · 多义 19
 ...
 ```
 
 - `--json` 输出与 `Corpus.distributions()` 完全一致的 JSON（可管道给 `jq`）；`--data-dir DIR` 指向别的数据目录（例如外部合并语料或只含表头的空表，用来做脚本校验）。
 - 领域、难度、标签、专名类型等中文名映射集中在 `yasno_corpus/stats.py`，新增枚举时在对应字典里补一行即可。
 - 退出码：`0` 成功，`2` 参数错误。
+
+### 质量体检 CLI（`audit`）
+
+`validate` 回答「格式对不对」，`audit` 回答「内容像不像样」。控制台命令 `yasno-audit` 等价于 `python -m yasno_corpus.audit`：
+
+- **同译名**：中文相同、俄语不同的词条（专名 / 术语 / 外来词里是合理的异名、缩写与全称；句子与评测集里出现则算重复）；
+- **近重复句子**：把俄语文本归一化（小写、`ё→е`、标点转空格、压缩空白）后用 `difflib` 计算相似度，列出 ≥ 阈值（默认 0.85，`--threshold` 可调）的句子对（平行句 + 评测集合在一起比）；
+- **跨表同名**：同一个俄语词同时出现在专名 / 术语 / 外来词的多张表里（例如缩略语既在 `names` 又在 `loanwords`，供人工确认是否刻意重复）；
+- **分布空缺**：难度 × 领域矩阵里计数为 0 的格子。
+
+```text
+$ python -m yasno_corpus.audit
+Yasno ru-zh corpus v1.6.0 · 质量体检
+总计    平行句 601 · 评测集 180 · 专名 1000 · 术语 500 · 外来词 250
+
+同译名（中文相同、俄语不同；多为异名/近义，供人工复核）
+  平行句   0 组
+  评测集   0 组
+  专名    4 组：世界贸易组织（2） · 外交部（2） · 特列季亚科夫画廊（2） · 索菲娅（2）
+  术语    7 组：保险（2） · 公司（2） · 合同（2） · 后果（2） · 诉讼时效（2） · 课程论文（2） · 账户（2）
+  外来词   2 组：夫人（2） · 小姐（2）
+
+近重复句子（规范化俄语相似度 ≥ 0.85）：0 对
+
+跨表同名（同一俄语词出现在多张表）：38 个
+  ВОЗ〔loanwords+names〕 · ЕС〔loanwords+names〕 · ...
+
+分布空缺（难度 × 领域 = 0）：0 格
+
+结论：通过（无近重复、无句子同译文重复）
+```
+
+- `--json` 输出完整结构 `{version, threshold, totals, zh_duplicates, near_duplicates, cross_table, gaps, problems}`；`--data-dir DIR` 指定数据目录；`--threshold 0.9` 调整近重复阈值（必须在 `(0, 1]` 内，否则退出码 2）。
+- **退出码**：`0` 无告警；`1` 句子/评测集存在近重复或同译文重复（`problems > 0`），适合放进 CI 或提交前检查。
+- **Python 调用**：`from yasno_corpus.audit import audit, near_duplicates, cross_table, gaps`。
 
 ### 分发产物（`dist/`，随 Release 提供）
 
@@ -213,7 +252,7 @@ Yasno ru-zh corpus v1.5.0
 见 [`CITATION.cff`](CITATION.cff)：
 
 ```
-大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.5.0) [Data set]. CC-BY-4.0.
+大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.6.0) [Data set]. CC-BY-4.0.
 https://github.com/Ningqifeng2026/yasno-corpus
 ```
 
