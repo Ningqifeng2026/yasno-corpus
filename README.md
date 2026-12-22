@@ -3,7 +3,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-brightgreen.svg)](LICENSE-CC-BY-4.0.txt)
 [![License: GPL v3](https://img.shields.io/badge/code-GPL%203.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/data-v1.4.0-orange.svg)](CHANGELOG.md)
-[![Python](https://img.shields.io/badge/python-%E2%89%A53.9-3776AB.svg)](pyproject.toml)
+[![Python](https://img.shields.io/badge/python-%E2%89%A53.10-3776AB.svg)](pyproject.toml)
 
 > 一个开放、可机读、可复现的**俄汉双语共享语料资产**：平行句、专名/地名/机构名对照、术语表、不变格外来词表，以及带标签的翻译评测集。
 > 语料数据以 **CC-BY-4.0** 发布，代码以 **GPL-3.0** 发布。

@@ -7,7 +7,7 @@ name = "yasno-corpus"
 version = "1.4.0"
 description = "Yasno ru-zh corpus — open Russian–Chinese parallel sentences, names/terms glossary and benchmark (CC-BY-4.0)"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [{ name = "大连逍遥游咨询服务有限公司" }]
 keywords = ["russian", "chinese", "corpus", "parallel-corpus", "translation", "nlp", "yasno"]
