@@ -296,3 +296,38 @@ ru	zh	alt	domain	note	source	status
 светофор	红绿灯		travel		manual	verified
 парковка	停车场		travel		manual	verified
 топливо	燃料		travel		manual	verified
+правосудие	司法		legal		manual	verified
+законодательство	立法	法律体系	legal		manual	verified
+юрисдикция	管辖权		legal		manual	verified
+истец	原告		legal		manual	verified
+ответчик	被告		legal		manual	verified
+третье лицо	第三人		legal		manual	verified
+апелляция	上诉		legal		manual	verified
+кассация	撤销原判程序		legal		manual	verified
+вердикт	裁决		legal		manual	verified
+судебное решение	法院判决		legal		manual	verified
+юридическое лицо	法人		legal		manual	verified
+физическое лицо	自然人		legal		manual	verified
+дееспособность	行为能力		legal		manual	verified
+неустойка	违约金		legal		manual	verified
+возмещение ущерба	损害赔偿		legal		manual	verified
+пресс-конференция	新闻发布会		news		manual	verified
+источник	消息人士	来源	news		manual	verified
+официальный представитель	官方发言人		news		manual	verified
+заявление	声明		news		manual	verified
+брифинг	简报会		news		manual	verified
+редакция	编辑部		news		manual	verified
+репортаж	报道		news		manual	verified
+аттестат	毕业证书		education		manual	verified
+бакалавриат	本科阶段	本科	education		manual	verified
+магистратура	硕士阶段	硕士	education		manual	verified
+аспирантура	研究生院	博士阶段	education		manual	verified
+учебный план	教学计划		education		manual	verified
+учёная степень	学位		education		manual	verified
+зачёт	考查	通过考试	education		manual	verified
+конспект	课堂笔记	提纲	education		manual	verified
+семинар	研讨课		education		manual	verified
+навык	技能		general		manual	verified
+привычка	习惯		general		manual	verified
+опыт	经验	实验	general	опыт = experience / experiment	manual	verified
+впечатление	印象		general		manual	verified

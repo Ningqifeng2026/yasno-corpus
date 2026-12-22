@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-brightgreen.svg)](LICENSE-CC-BY-4.0.txt)
 [![License: GPL v3](https://img.shields.io/badge/code-GPL%203.0-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/data-v1.1.0-orange.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/data-v1.2.0-orange.svg)](CHANGELOG.md)
 [![Python](https://img.shields.io/badge/python-%E2%89%A53.9-3776AB.svg)](pyproject.toml)
 
 > 一个开放、可机读、可复现的**俄汉双语共享语料资产**：平行句、专名/地名/机构名对照、术语表、不变格外来词表，以及带标签的翻译评测集。
@@ -12,21 +12,22 @@
 
 ---
 
-## 数据一览（v1.1.0）
+## 数据一览（v1.2.0）
 
 | 文件 | 内容 | 条数 | 说明 |
 |---|---|---:|---|
-| `yasno_corpus/data/sentences.tsv` | 俄汉平行句（原创新写） | **300** | 覆盖 11 个领域、A1–C1 难度 |
-| `yasno_corpus/data/eval_benchmark_v1.tsv` | 翻译评测集 | **100** | 16 种难点标签全覆盖，每条可多标签 |
-| `yasno_corpus/data/names.tsv` | 专名 / 地名 / 机构名 | **636** | 俄中互译 + 英文/拉丁音译备选（`alt`） |
-| `yasno_corpus/data/terms.tsv` | 领域术语表 | **297** | 科技 / 商务 / 法律 / 语言 / 科学 / 医疗 / 旅游 / 教育 / 新闻 |
+| `yasno_corpus/data/sentences.tsv` | 俄汉平行句（原创新写） | **340** | 覆盖 11 个领域、A1–C2 难度 |
+| `yasno_corpus/data/eval_benchmark_v1.tsv` | 翻译评测集 | **124** | 16 种难点标签全覆盖，每条可多标签 |
+| `yasno_corpus/data/names.tsv` | 专名 / 地名 / 机构名 | **700** | 俄中互译 + 英文/拉丁音译备选（`alt`） |
+| `yasno_corpus/data/terms.tsv` | 领域术语表 | **332** | 科技 / 商务 / 法律 / 语言 / 科学 / 医疗 / 旅游 / 教育 / 新闻 / 综合 |
 | `yasno_corpus/data/loanwords.tsv` | 外来词与特殊变格词 | **150** | 不变格词（格 83 条）与只有复数的词（30 条） |
 
-**平行句领域分布**：日常 69、旅游 34、商务 30、科技 25、语言 24、教育 21、新闻 21、综合 21、科学 20、医疗 18、文学 17。
-**评测集标签分布**：格 19、数词 19、否定 19、介词 17、术语 16、语气词 16、口语 14、长句 13、语序 13、短句 10、体 10、地名 10、标点 9、成语 7、多义 7、人名 5。
-**专名状态**：`verified` 596 条（已校对）/ `review` 40 条（音译待校对，欢迎 PR 修正）。
+**平行句领域分布**：日常 69、旅游 37、商务 34、科技 29、语言 27、教育 25、综合 25、新闻 25、科学 24、文学 23、医疗 22。
+**平行句难度分布**：A1 16、A2 108、B1 119、B2 63、C1 22、C2 12。
+**评测集标签分布**：否定 21、数词 19、格 19、短句 19、介词 17、语气词 17、术语 16、标点 15、口语 14、地名 14、体 14、语序 13、长句 13、多义 13、成语 12、人名 10。
+**专名类型分布**：地名 344、人物 191、机构 69、男名 55、女名 41；状态全部为 `verified`（已校对）。
 **外来词**：不变格 83（含 31 条缩略语，如 США / МГУ / СМИ / РЖД / ПВО）、变格 67（按性别：m 68、n 36、pl 30、f 14、mf 2）。
-**术语领域分布**：business 69、tech 67、language 59、travel 32、science 22、health 18、education 9、news 8、general 8、legal 5。
+**术语领域分布**：business 69、tech 67、language 59、travel 32、science 22、legal 20、health 18、education 18、news 15、general 12。
 
 > 外部来源（Tatoeba 等）不进仓库，也不计入上面的条数；用 `yasno_corpus.tools.fetch_tatoeba` 拉取到 `sources/`，构建时用 `--with-sources` 一起打包。
 
@@ -45,7 +46,7 @@ pip install git+https://github.com/Ningqifeng2026/yasno-corpus.git
 from yasno_corpus import Corpus, get_corpus
 
 c = get_corpus()            # 单例，默认读包内 data/*.tsv
-print(c.stats())            # {'names': 636, 'terms': 297, 'loanwords': 150, 'sentences': 300, 'eval': 100}
+print(c.stats())            # {'names': 700, 'terms': 332, 'loanwords': 150, 'sentences': 340, 'eval': 124}
 
 c.lookup_name("Пушкин")     # -> {'ru': 'Пушкин', 'zh': '普希金', ...}
 c.lookup_term("инфляция")   # -> {'ru': 'инфляция', 'zh': '通货膨胀', 'domain': 'business', ...}
@@ -124,7 +125,7 @@ python -m yasno_corpus.tools.fetch_tatoeba --limit 2000
 - 本仓库内 `sentences.tsv` / `eval_benchmark_v1.tsv` / `names.tsv` / `terms.tsv` / `loanwords.tsv` 均为**原创人工编写**（`source` 为 `manual` / `yasno-original`），以 **CC-BY-4.0** 授权，署名：`大连逍遥游咨询服务有限公司（Yasno）`。
 - `sources/` 下的外部数据（如 Tatoeba）**不进入本仓库**，每行自带 `license` 字段，使用时请遵守其原始许可（Tatoeba 句子为 CC-BY-2.0-FR）。
 - **代码**（`yasno_corpus/*.py`、工具与测试）以 **GPL-3.0** 授权，见 [`LICENSE`](LICENSE)；**数据**见 [`LICENSE-CC-BY-4.0.txt`](LICENSE-CC-BY-4.0.txt)。
-- 明确标注 `status=review` 的专名音译可能不够准确，使用前请复核。
+- `names.tsv` 目前全部为 `status=verified`；`review` 状态仍保留在枚举中，供新增、尚未核对的词条使用。
 
 ---
 
@@ -147,7 +148,7 @@ python -m yasno_corpus.tools.fetch_tatoeba --limit 2000
 见 [`CITATION.cff`](CITATION.cff)：
 
 ```
-大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.1.0) [Data set]. CC-BY-4.0.
+大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.2.0) [Data set]. CC-BY-4.0.
 https://github.com/Ningqifeng2026/yasno-corpus
 ```
 

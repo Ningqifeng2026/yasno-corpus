@@ -99,3 +99,27 @@ ev-0097	Зимой в Сибири морозы достигают минус с
 ev-0098	Он вернулся домой только поздней ночью.	他直到深夜才回到家。	particle|case	CC-BY-4.0	yasno-original
 ev-0099	Как бы мне хотелось вернуться в те годы!	我多么想回到那些岁月啊！	particle|colloquial	CC-BY-4.0	yasno-original
 ev-0100	Никогда не откладывай на завтра то, что можно сделать сегодня.	今天能做的事，绝不要拖到明天。	idiom|negation|long	CC-BY-4.0	yasno-original
+ev-0101	Лев Толстой написал роман «Война и мир».	列夫·托尔斯泰写下了长篇小说《战争与和平》。	name|punct	CC-BY-4.0	yasno-original
+ev-0102	Пётр Ильич Чайковский родился в Воткинске.	彼得·伊里奇·柴可夫斯基出生于沃特金斯克。	name|place	CC-BY-4.0	yasno-original
+ev-0103	Достоевский родился в Москве, а умер в Петербурге.	陀思妥耶夫斯基生于莫斯科，卒于彼得堡。	name|place	CC-BY-4.0	yasno-original
+ev-0104	Анна Ахматова жила в Ленинграде во время войны.	安娜·阿赫玛托娃在战争期间住在列宁格勒。	name|place	CC-BY-4.0	yasno-original
+ev-0105	Юрий Гагарин первым полетел в космос.	尤里·加加林第一个飞上太空。	name|short	CC-BY-4.0	yasno-original
+ev-0106	Он как две капли воды похож на отца.	他和父亲长得一模一样。	idiom	CC-BY-4.0	yasno-original
+ev-0107	Не плюй в колодец: пригодится воды напиться.	别往井里吐痰——将来还要喝井水。	idiom|punct	CC-BY-4.0	yasno-original
+ev-0108	Он взял себя в руки и продолжил выступление.	他镇定下来，继续演讲。	idiom	CC-BY-4.0	yasno-original
+ev-0109	Они жили душа в душу долгие годы.	他们多年来和睦相处。	idiom	CC-BY-4.0	yasno-original
+ev-0110	Работа горит у него в руках.	他干起活来十分麻利。	idiom|short	CC-BY-4.0	yasno-original
+ev-0111	Ключ лежал на столе.	钥匙放在桌上。	polysemy|short	CC-BY-4.0	yasno-original
+ev-0112	Это ключ к решению проблемы.	这是解决问题的关键。	polysemy	CC-BY-4.0	yasno-original
+ev-0113	Мир устроен сложнее, чем кажется.	世界比看上去更复杂。	polysemy	CC-BY-4.0	yasno-original
+ev-0114	Стороны подписали мир.	双方签署了和约。	polysemy|short	CC-BY-4.0	yasno-original
+ev-0115	Лук растёт на грядке.	洋葱长在菜畦里。	polysemy|short	CC-BY-4.0	yasno-original
+ev-0116	Он взял лук и выстрелил.	他拿起弓射了一箭。	polysemy|short	CC-BY-4.0	yasno-original
+ev-0117	Ты, кажется, не готов к экзамену.	你似乎没有准备好考试。	punct|particle	CC-BY-4.0	yasno-original
+ev-0118	Впрочем, это не важно.	不过，这并不重要。	punct|short	CC-BY-4.0	yasno-original
+ev-0119	Итак, подведём итоги.	那么，我们来总结一下。	punct|short	CC-BY-4.0	yasno-original
+ev-0120	Москва — столица России.	莫斯科是俄罗斯的首都。	punct|place|short	CC-BY-4.0	yasno-original
+ev-0121	Он решал задачу два часа и наконец решил.	他解这道题解了两个小时，终于解出来了。	aspect	CC-BY-4.0	yasno-original
+ev-0122	Она обычно пишет письма вечером, а вчера написала утром.	她通常晚上写信，昨天却在早上写完了。	aspect	CC-BY-4.0	yasno-original
+ev-0123	Я читал эту книгу, но не дочитал.	这本书我读过，但没读完。	aspect|negation	CC-BY-4.0	yasno-original
+ev-0124	Он приходил вчера, но не пришёл сегодня.	他昨天来过，今天却没来。	aspect|negation	CC-BY-4.0	yasno-original

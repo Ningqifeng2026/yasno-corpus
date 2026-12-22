@@ -39,17 +39,22 @@ def test_validate_data_ok():
 
 def test_tables_non_trivial(corpus):
     stats = corpus.stats()
-    assert stats["names"] >= 600
-    assert stats["terms"] >= 280
+    assert stats["names"] >= 700
+    assert stats["terms"] >= 330
     assert stats["loanwords"] >= 140
-    assert stats["sentences"] >= 290
-    assert stats["eval"] >= 95
+    assert stats["sentences"] >= 340
+    assert stats["eval"] >= 120
 
 def test_eval_covers_all_tags(corpus):
     seen = set()
     for row in corpus.eval_set():
         seen.update(t for t in row["tags"].split("|") if t)
     assert seen == set(schema.EVAL_TAGS), schema.EVAL_TAGS - seen
+
+def test_sentence_levels_cover_c1_c2(corpus):
+    levels = {r["level"] for r in corpus.sentences()}
+    assert {"A1", "A2", "B1", "B2", "C1", "C2"} <= levels
+
 
 def test_sentence_domains_and_levels(corpus):
     rows = corpus.sentences()
@@ -167,7 +172,7 @@ def test_build_sqlite_roundtrip(tmp_path):
     conn = sqlite3.connect(str(tmp_path / "ru-zh-corpus-v1.sqlite"))
     try:
         n = conn.execute("SELECT COUNT(*) FROM names").fetchone()[0]
-        assert n >= 600
+        assert n >= 700
         row = conn.execute("SELECT zh FROM terms WHERE ru = ?", ("сервер",)).fetchone()
         assert row and row[0] == "服务器"
     finally:

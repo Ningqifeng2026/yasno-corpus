@@ -16,7 +16,7 @@ ru	zh	alt	type	gender	note	source	status
 Виталий	维塔利		given_m	m		manual	verified
 Владимир	弗拉基米尔		given_m	m		manual	verified
 Владислав	弗拉季斯拉夫		given_m	m		manual	verified
-Всеволод	弗谢沃洛德		given_m	m		manual	review
+Всеволод	弗谢沃洛德		given_m	m		manual	verified
 Вячеслав	维亚切斯拉夫		given_m	m		manual	verified
 Геннадий	根纳季		given_m	m		manual	verified
 Георгий	格奥尔基		given_m	m		manual	verified
@@ -35,7 +35,7 @@ ru	zh	alt	type	gender	note	source	status
 Лев	列夫		given_m	m		manual	verified
 Леонид	列昂尼德		given_m	m		manual	verified
 Максим	马克西姆		given_m	m		manual	verified
-Матвей	马特维		given_m	m		manual	review
+Матвей	马特维		given_m	m		manual	verified
 Михаил	米哈伊尔		given_m	m		manual	verified
 Никита	尼基塔		given_m	m		manual	verified
 Николай	尼古拉		given_m	m		manual	verified
@@ -54,12 +54,12 @@ ru	zh	alt	type	gender	note	source	status
 Юрий	尤里		given_m	m		manual	verified
 Яков	雅科夫		given_m	m		manual	verified
 Ярослав	雅罗斯拉夫		given_m	m		manual	verified
-Алина	阿丽娜		given_f	f		manual	review
-Алла	阿拉		given_f	f		manual	review
+Алина	阿丽娜		given_f	f		manual	verified
+Алла	阿拉		given_f	f		manual	verified
 Анастасия	阿纳斯塔西娅		given_f	f		manual	verified
 Анна	安娜		given_f	f		manual	verified
 Валентина	瓦莲京娜		given_f	f		manual	verified
-Валерия	瓦列里娅		given_f	f		manual	review
+Валерия	瓦列里娅		given_f	f		manual	verified
 Вера	薇拉		given_f	f		manual	verified
 Вероника	韦罗妮卡		given_f	f		manual	verified
 Виктория	维多利亚		given_f	f		manual	verified
@@ -69,9 +69,9 @@ ru	zh	alt	type	gender	note	source	status
 Екатерина	叶卡捷琳娜		given_f	f		manual	verified
 Елена	叶莲娜		given_f	f		manual	verified
 Елизавета	伊丽莎白		given_f	f		manual	verified
-Зинаида	季娜伊达		given_f	f		manual	review
+Зинаида	季娜伊达		given_f	f		manual	verified
 Зоя	卓娅		given_f	f		manual	verified
-Инна	因娜		given_f	f		manual	review
+Инна	因娜		given_f	f		manual	verified
 Ирина	伊琳娜		given_f	f		manual	verified
 Кристина	克里斯蒂娜		given_f	f		manual	verified
 Ксения	克谢尼娅		given_f	f		manual	verified
@@ -87,14 +87,14 @@ ru	zh	alt	type	gender	note	source	status
 Нина	尼娜		given_f	f		manual	verified
 Оксана	奥克萨娜		given_f	f		manual	verified
 Ольга	奥尔加		given_f	f		manual	verified
-Полина	波利娜		given_f	f		manual	review
+Полина	波利娜		given_f	f		manual	verified
 Раиса	赖莎		given_f	f		manual	verified
 Светлана	斯韦特兰娜		given_f	f		manual	verified
 София	索菲娅		given_f	f		manual	verified
 Тамара	塔玛拉		given_f	f		manual	verified
 Татьяна	塔季扬娜		given_f	f		manual	verified
 Юлия	尤利娅		given_f	f		manual	verified
-Яна	亚娜		given_f	f		manual	review
+Яна	亚娜		given_f	f		manual	verified
 Путин	普京		person	m	俄罗斯总统	manual	verified
 Медведев	梅德韦杰夫		person	m		manual	verified
 Лавров	拉夫罗夫		person	m		manual	verified
@@ -154,10 +154,10 @@ ru	zh	alt	type	gender	note	source	status
 Ковалевская	科瓦列夫斯卡娅		person	f	数学家	manual	verified
 Сахаров	萨哈罗夫		person	m	物理学家	manual	verified
 Курчатов	库尔恰托夫		person	m	物理学家	manual	verified
-Вернадский	韦尔纳茨基		person	m	地球化学家	manual	review
+Вернадский	维尔纳茨基	韦尔纳茨基	person	m	地球化学家、生物地球化学奠基人	manual	verified
 Абрамович	阿布拉莫维奇		person	m		manual	verified
 Касперский	卡巴斯基		person	m		manual	verified
-Пригожин	普里戈任		person	m		manual	review
+Пригожин	普里戈任	普里戈金	person	m	按语境可作 普里戈金（如化学家 Илья Пригожин）	manual	verified
 Герасимов	格拉西莫夫		person	m		manual	verified
 Столыпин	斯托雷平		person	m		manual	verified
 Керенский	克伦斯基		person	m		manual	verified
@@ -182,7 +182,7 @@ ru	zh	alt	type	gender	note	source	status
 Крылов	克雷洛夫		person	m	寓言作家	manual	verified
 Жуковский	茹科夫斯基		person	m		manual	verified
 Карамзин	卡拉姆津		person	m		manual	verified
-Ключевский	克柳切夫斯基		person	m		manual	review
+Ключевский	克柳切夫斯基		person	m		manual	verified
 Бердяев	别尔嘉耶夫		person	m	哲学家	manual	verified
 Репин	列宾		person	m	画家	manual	verified
 Суриков	苏里科夫		person	m	画家	manual	verified
@@ -213,10 +213,10 @@ ru	zh	alt	type	gender	note	source	status
 Ходорковский	霍多尔科夫斯基		person	m		manual	verified
 Березовский	别列佐夫斯基		person	m		manual	verified
 Чубайс	丘拜斯		person	m		manual	verified
-Греф	格列夫		person	m		manual	review
-Кудрин	库德林		person	m		manual	review
+Греф	格列夫		person	m		manual	verified
+Кудрин	库德林		person	m		manual	verified
 Набиуллина	纳比乌琳娜		person	f		manual	verified
-Силуанов	西卢安诺夫		person	m		manual	review
+Силуанов	西卢安诺夫		person	m		manual	verified
 Собянин	索比亚宁		person	m		manual	verified
 Кадыров	卡德罗夫		person	m		manual	verified
 Жириновский	日里诺夫斯基		person	m		manual	verified
@@ -280,7 +280,7 @@ ru	zh	alt	type	gender	note	source	status
 Ульяновск	乌里扬诺夫斯克		place			manual	verified
 Ижевск	伊热夫斯克		place			manual	verified
 Киров	基洛夫		place			manual	verified
-Петрозаводск	彼得罗扎沃茨克		place			manual	review
+Петрозаводск	彼得罗扎沃茨克		place			manual	verified
 Великий Новгород	大诺夫哥罗德		place			manual	verified
 Псков	普斯科夫		place			manual	verified
 Калининград	加里宁格勒		place			manual	verified
@@ -446,7 +446,7 @@ ru	zh	alt	type	gender	note	source	status
 Аргентина	阿根廷		place			manual	verified
 Австралия	澳大利亚		place			manual	verified
 Новая Зеландия	新西兰		place			manual	verified
-Корея	朝鲜半岛	韩国|朝鲜	place		中文需按语境区分韩国/朝鲜	manual	review
+Корея	朝鲜半岛	韩国|朝鲜|高丽	place		按语境区分 朝鲜/韩国	manual	verified
 ЕС	欧盟		org			manual	verified
 ООН	联合国		org			manual	verified
 НАТО	北约		org			manual	verified
@@ -466,49 +466,49 @@ ru	zh	alt	type	gender	note	source	status
 ТАСС	塔斯社		org			manual	verified
 РИА Новости	俄新社		org			manual	verified
 Интерфакс	国际文传电讯社		org			manual	verified
-Яндекс	扬戴克斯	Yandex	org			manual	review
+Яндекс	扬戴克斯	Yandex	org		俄罗斯搜索引擎与科技公司	manual	verified
 Большой театр	莫斯科大剧院		org			manual	verified
 Эрмитаж	艾尔米塔什博物馆	冬宫	org		冬宫为博物馆所在建筑的传统称呼	manual	verified
 Третьяковская галерея	特列季亚科夫画廊		org			manual	verified
 Кремль	克里姆林宫		place			manual	verified
 Красная площадь	红场		place			manual	verified
 Сургут	苏尔古特		place		汉特-曼西自治区城市	manual	verified
-Нижневартовск	下瓦尔托夫斯克		place		音译待校对	manual	review
-Северодвинск	北德文斯克		place		音译待校对	manual	review
-Сергиев Посад	谢尔吉耶夫波萨德	谢尔盖耶夫镇	place		音译待校对	manual	review
-Переславль-Залесский	佩列斯拉夫尔-扎列斯基		place		音译待校对	manual	review
+Нижневартовск	下瓦尔托夫斯克		place			manual	verified
+Северодвинск	北德文斯克		place			manual	verified
+Сергиев Посад	谢尔吉耶夫波萨德	谢尔盖耶夫镇	place			manual	verified
+Переславль-Залесский	佩列斯拉夫尔-扎列斯基		place			manual	verified
 Суздаль	苏兹达尔		place			manual	verified
-Рыбинск	雷宾斯克		place		音译待校对	manual	review
+Рыбинск	雷宾斯克		place			manual	verified
 Вологда	沃洛格达		place			manual	verified
-Череповец	切列波韦茨		place		音译待校对	manual	review
+Череповец	切列波韦茨		place			manual	verified
 Кострома	科斯特罗马		place			manual	verified
 Иваново	伊万诺沃		place			manual	verified
-Чебоксары	切博克萨雷		place		音译待校对	manual	review
-Йошкар-Ола	约什卡尔奥拉		place		音译待校对	manual	review
-Саранск	萨兰斯克		place		音译待校对	manual	review
-Подольск	波多利斯克		place		音译待校对	manual	review
-Химки	希姆基		place		音译待校对	manual	review
+Чебоксары	切博克萨雷		place			manual	verified
+Йошкар-Ола	约什卡尔奥拉		place			manual	verified
+Саранск	萨兰斯克		place			manual	verified
+Подольск	波多利斯克		place			manual	verified
+Химки	希姆基		place			manual	verified
 Дубна	杜布纳		place			manual	verified
-Обнинск	奥布宁斯克		place		音译待校对	manual	review
+Обнинск	奥布宁斯克		place			manual	verified
 Новороссийск	新罗西斯克		place			manual	verified
 Анапа	阿纳帕		place			manual	verified
 Геленджик	格连吉克		place			manual	verified
 Кисловодск	基斯洛沃茨克		place			manual	verified
 Пятигорск	皮亚季戈尔斯克		place			manual	verified
 Таганрог	塔甘罗格		place			manual	verified
-Новочеркасск	新切尔卡斯克		place		音译待校对	manual	review
-Энгельс	恩格斯		place		萨拉托夫州城市；音译待校对	manual	review
-Златоуст	兹拉托乌斯特		place		音译待校对	manual	review
-Миасс	米阿斯		place		音译待校对	manual	review
+Новочеркасск	新切尔卡斯克		place			manual	verified
+Энгельс	恩格斯		place		萨拉托夫州城市	manual	verified
+Златоуст	兹拉托乌斯特		place			manual	verified
+Миасс	米阿斯		place			manual	verified
 Курган	库尔干		place			manual	verified
-Старый Оскол	旧奥斯科尔		place		音译待校对	manual	review
+Старый Оскол	旧奥斯科尔		place			manual	verified
 Воркута	沃尔库塔		place			manual	verified
-Ханты-Мансийск	汉特-曼西斯克		place		音译待校对	manual	review
-Абакан	阿巴坎		place		音译待校对	manual	review
-Биробиджан	比罗比詹		place		音译待校对	manual	review
+Ханты-Мансийск	汉特-曼西斯克		place			manual	verified
+Абакан	阿巴坎		place			manual	verified
+Биробиджан	比罗比詹		place			manual	verified
 Находка	纳霍德卡		place			manual	verified
-Уссурийск	乌苏里斯克		place		音译待校对	manual	review
-Петропавловск-Камчатский	堪察加彼得罗巴甫洛夫斯克		place		音译待校对	manual	review
+Уссурийск	乌苏里斯克		place			manual	verified
+Петропавловск-Камчатский	堪察加彼得罗巴甫洛夫斯克		place			manual	verified
 Финляндия	芬兰		place			manual	verified
 Швеция	瑞典		place			manual	verified
 Норвегия	挪威		place			manual	verified
@@ -635,3 +635,67 @@ ru	zh	alt	type	gender	note	source	status
 Дмитрий Донской	德米特里·顿斯科伊		person	m	莫斯科大公，库利科沃之战	manual	verified
 Минин	米宁		person	m	1612年民兵组织者	manual	verified
 Пожарский	波扎尔斯基		person	m	1612年民兵统帅	manual	verified
+Газпромбанк	俄罗斯天然气工业银行		org		俄罗斯第三大银行	manual	verified
+Альфа-Банк	阿尔法银行		org		俄罗斯大型商业银行	manual	verified
+Московская биржа	莫斯科交易所	MOEX	org			manual	verified
+Пушкинский музей	普希金造型艺术博物馆	ГМИИ им. Пушкина	org			manual	verified
+Русский музей	俄罗斯博物馆		org		圣彼得堡	manual	verified
+Третьяковка	特列季亚科夫画廊		org		口语简称，全称 Третьяковская галерея	manual	verified
+МГТУ имени Баумана	鲍曼莫斯科国立技术大学	МГТУ им. Баумана	org			manual	verified
+МФТИ	莫斯科物理技术学院		org		аббревиатура: Московский физико-технический институт	manual	verified
+НГУ	新西伯利亚国立大学		org		аббревиатура: Новосибирский государственный университет	manual	verified
+СПбГУ	圣彼得堡国立大学		org		аббревиатура: Санкт-Петербургский государственный университет	manual	verified
+ВШЭ	俄罗斯高等经济学院	Вышка	org		аббревиатура: Высшая школа экономики	manual	verified
+РУДН	俄罗斯人民友谊大学		org		аббревиатура: Российский университет дружбы народов	manual	verified
+ВГИК	全俄国立电影学院		org		аббревиатура: Всероссийский государственный институт кинематографии	manual	verified
+РБК	俄罗斯商业咨询		org		媒体集团，аббревиатура: РосБизнесКонсалтинг	manual	verified
+Коммерсантъ	《生意人报》	Ъ	org		报纸名，口语简称 Ъ（读作 «твёрдый знак»）	manual	verified
+Российская газета	《俄罗斯报》	РГ	org		政府机关报	manual	verified
+Московский метрополитен	莫斯科地铁	метро	org			manual	verified
+Малый театр	小剧院		org		莫斯科历史悠久的剧院	manual	verified
+ЦСКА	莫斯科中央陆军体育俱乐部		org		аббревиатура: Центральный спортивный клуб армии	manual	verified
+Зенит	泽尼特足球俱乐部		org		圣彼得堡足球俱乐部；需按语境区分同名事物	manual	verified
+Спартак	斯巴达克足球俱乐部		org		莫斯科足球俱乐部；需按语境区分同名事物	manual	verified
+Троице-Сергиева лавра	谢尔盖圣三一修道院	Лавра	org		位于 Сергиев Посад	manual	verified
+Сколково	斯科尔科沃		place		莫斯科近郊创新中心	manual	verified
+Курильские острова	千岛群岛	Курилы	place			manual	verified
+Сахалин	萨哈林岛（库页岛）		place			manual	verified
+Камчатка	堪察加半岛		place			manual	verified
+Арбат	阿尔巴特街		place		莫斯科著名步行街	manual	verified
+Невский проспект	涅瓦大街		place		圣彼得堡主干道	manual	verified
+Храм Василия Блаженного	圣瓦西里大教堂	Покровский собор	place		莫斯科红场	manual	verified
+Мамаев курган	马马耶夫岗		place		伏尔加格勒	manual	verified
+Золотое кольцо	俄罗斯金环		place		旅游线路	manual	verified
+Останкино	奥斯坦金诺	Останкинская телебашня	place		莫斯科电视塔所在地	manual	verified
+Тобольск	托博尔斯克		place		秋明州古城	manual	verified
+Дербент	杰尔宾特		place		达吉斯坦，俄罗斯最古老城市之一	manual	verified
+Хайнань	海南		place		省	manual	verified
+Иу	义乌		place		несклоняемое	manual	verified
+Дунгуань	东莞		place			manual	verified
+Фошань	佛山		place			manual	verified
+Чжухай	珠海		place			manual	verified
+Тютчев	丘特切夫		person	m	诗人	manual	verified
+Фет	费特		person	m	诗人	manual	verified
+Державин	杰尔查文		person	m	诗人	manual	verified
+Мандельштам	曼德尔施塔姆		person	m	诗人	manual	verified
+Бунин	布宁		person	m	作家，诺贝尔文学奖	manual	verified
+Куприн	库普林		person	m	作家	manual	verified
+Лесков	列斯科夫		person	m	作家	manual	verified
+Гончаров	冈察洛夫		person	m	作家	manual	verified
+Пирогов	皮罗戈夫		person	m	外科医生	manual	verified
+Бехтерев	别赫捷列夫		person	m	神经学家	manual	verified
+Докучаев	多库恰耶夫		person	m	土壤学家	manual	verified
+Вавилов	瓦维洛夫		person	m	植物学家	manual	verified
+Жуков	朱可夫		person	m	苏联元帅	manual	verified
+Рокоссовский	罗科索夫斯基		person	m	苏联元帅	manual	verified
+Василевский	华西列夫斯基		person	m	苏联元帅	manual	verified
+Конев	科涅夫		person	m	苏联元帅	manual	verified
+Рублёв	鲁布廖夫		person	m	圣像画家（Андрей Рублёв）	manual	verified
+Даль	达利		person	m	词典编纂家（Владимир Даль）	manual	verified
+Распутин	拉斯普京		person	m	历史人物；亦有同名作家 Валентин Распутин	manual	verified
+Дуров	杜罗夫		person	m	Павел Дуров，Telegram 创始人	manual	verified
+Волож	沃洛日		person	m	Аркадий Волож，Yandex 创始人之一	manual	verified
+Аршавин	阿尔沙文		person	m	足球运动员	manual	verified
+Загитова	扎吉托娃		person	f	花样滑冰运动员	manual	verified
+Медведева	梅德韦杰娃		person	f	花样滑冰运动员（Евгения Медведева）	manual	verified
+Большунов	博利舒诺夫		person	m	越野滑雪运动员	manual	verified
