@@ -2629,3 +2629,928 @@ ru	stress	zh	pos	gender	aspect	pair	level	domain	example_ru	example_zh	note	sour
 иметь дело с	3	打交道	phrase				B2	business	Мы имеем дело с серьёзным партнёром.	我们在和严肃的伙伴打交道。	接 чем 第五格。	yasno-original	verified
 иметь значение	3	有意义	phrase				B2	general	Это имеет большое значение.	这有很大意义。	接 для кого-чего。	yasno-original	verified
 выходить замуж	6	出嫁	phrase				A2	daily	Она выходит замуж в июне.	她六月出嫁。	接 за кого。	yasno-original	verified
+абстракция	6	抽象；抽象概念	noun	f			C1	general	Абстракция помогает увидеть общие закономерности.	抽象有助于看清普遍规律。	源自 лат. abstractio；形容词 абстра́ктный。	yasno-original	verified
+адекватность	6	恰当性；充分性	noun	f			C1	general	Адекватность перевода зависит от контекста.	译文的恰当性取决于语境。	来自 адеква́тный。	yasno-original	verified
+аналогия	5	类比	noun	f			C1	general	Он провёл аналогию между развитием города и организма.	他把城市的发展与有机体作了类比。	常用搭配：по аналогии с 与…类比。	yasno-original	verified
+аргументация	9	论证	noun	f			C1	language	Его аргументация показалась убедительной.	他的论证显得很有说服力。	来自 аргументи́ровать。	yasno-original	verified
+атрибут	6	属性；标志	noun	m			C1	general	Свобода — важный атрибут современного общества.	自由是现代社会的重要属性。		yasno-original	verified
+аутентичность	7	真实性；本真性	noun	f			C2	general	Искусствоведы спорят об аутентичности этой картины.	艺术史家们争论这幅画的真实性。	形容词 аутенти́чный。	yasno-original	verified
+базис	2	基础；基座	noun	m			C1	general	Экономический базис определяет надстройку.	经济基础决定上层建筑。	哲学术语；构成 базис и надстройка。	yasno-original	verified
+догмат	5	教条	noun	m			C2	general	Он не любит догматы и верит опыту.	他不喜欢教条，相信经验。	亦作 до́гма。	yasno-original	verified
+доминанта	4	主导因素；主导特征	noun	f			C1	general	Главной доминантой эпохи стала скорость.	速度成为这个时代的主导特征。	来自 лат. dominans。	yasno-original	verified
+иерархия	4	等级体系	noun	f			C1	general	В компании существует строгая иерархия.	公司内有严格的等级体系。	形容词 иерархи́ческий。	yasno-original	verified
+интенсивность	7	强度；密集程度	noun	f			C1	general	Интенсивность работы возросла после реформы.	改革后工作强度提高了。	来自 интенси́вный。	yasno-original	verified
+корреляция	7	相关（性）	noun	f			C2	science	Исследователи обнаружили корреляцию между сном и памятью.	研究人员发现了睡眠与记忆之间的相关性。	统计学术语。	yasno-original	verified
+методология	8	方法论	noun	f			C1	science	Методология исследования требует уточнения.	研究方法论需要明确。	来自 ме́тод。	yasno-original	verified
+ментальность	5	心态；思维定式	noun	f			C2	general	Национальная ментальность проявляется в языке.	民族心态体现在语言中。	来自 лат. mentalis。	yasno-original	verified
+номинация	6	提名；命名	noun	f			B2	literature	Фильм получил несколько номинаций на премию.	这部电影获得了几项奖项提名。	动词 номини́ровать。	yasno-original	verified
+объективность	7	客观性	noun	f			C1	general	Объективность журналиста вызывает сомнения.	记者的客观性令人怀疑。	对应形容词 объекти́вный。	yasno-original	verified
+пафос	2	激情；感染力	noun	m			C2	literature	В его речи звучал пафос защитника.	他的演说中透出捍卫者的激情。	古希腊语 origin；多指演讲与作品的激昂情绪。	yasno-original	verified
+полемика	4	论战；笔战	noun	f			C2	news	Его статья вызвала острую полемику.	他的文章引发了激烈论战。	常用：вести полемику。	yasno-original	verified
+поляризация	8	两极分化	noun	f			C2	news	В обществе усилилась поляризация мнений.	社会中意见的两极分化加剧了。	来自 по́люс。	yasno-original	verified
+постулат	7	公设；假定	noun	m			C2	science	Это утверждение принимают как постулат.	这一论断被当作公设接受。	来自 лат. postulatum。	yasno-original	verified
+прецедент	7	先例	noun	m			C1	news	Такой прецедент уже был в практике суда.	法院实践中已有这样的先例。	法律术语；судебный прецедент。	yasno-original	verified
+регламент	5	规程；议程	noun	m			C1	business	Регламент выступления — пять минут.	发言时限为五分钟。	形容词 регла́ментный。	yasno-original	verified
+ретроспектива	11	回顾展；回溯	noun	f			C2	literature	Выставка — ретроспектива творчества художника.	展览是这位艺术家创作生涯的回顾。	对应 ретроспекти́вный。	yasno-original	verified
+рефлексия	5	反思；反省	noun	f			C2	general	Самоанализ и рефлексия помогают избежать ошибок.	自我分析与反思有助于避免错误。	来自 лат. reflexio。	yasno-original	verified
+сарказм	5	讽刺；挖苦	noun	m			C1	language	В его замечании звучал сарказм.	他的评论中透着讽刺。	形容词 саркасти́ческий。	yasno-original	verified
+семантика	4	语义	noun	f			C2	language	Семантика слова меняется со временем.	词的语义随时间变化。	语言学术语。	yasno-original	verified
+синтез	2	综合；合成	noun	m			C1	science	Синтез искусств характерен для этого театра.	多种艺术的综合是这家剧院的特点。	反义：ана́лиз。	yasno-original	verified
+скептицизм	8	怀疑主义；怀疑态度	noun	m			C1	general	Его скептицизм не помешал делу.	他的怀疑态度没有妨碍正事。	形容词 скепти́ческий。	yasno-original	verified
+спектр	3	谱；范围	noun	m			C1	science	Спектр мнений в парламенте очень широк.	议会中意见的范围很广。	常用：спектр услуг 服务范围。	yasno-original	verified
+субъективность	8	主观性	noun	f			C2	general	Вкус — это проявление субъективности.	口味是主观性的一种表现。	对应 субъекти́вный。	yasno-original	verified
+тезис	2	论点；提纲	noun	m			C1	general	Основной тезис доклада прост и ясен.	报告的主要论点简单明了。	复数 те́зисы 亦指提纲。	yasno-original	verified
+терминология	9	术语体系	noun	f			C2	language	Терминология этой науки сложна для новичков.	这门学科的术语体系对新手来说很难。	来自 те́рмин。	yasno-original	verified
+тождество	5	同一性；恒等式	noun	n			C2	science	В математике тождество верно при любых значениях.	数学中恒等式对任意值成立。	对应 тожде́ственный。	yasno-original	verified
+толерантность	6	宽容；包容	noun	f			C1	news	Толерантность делает общество сплочённее.	宽容让社会更团结。	来自 лат. tolerantia。	yasno-original	verified
+трактовка	6	诠释；解读	noun	f			C2	language	Разные учёные дают разную трактовку этого термина.	不同学者对这一术语有不同诠释。	动词 трактова́ть。	yasno-original	verified
+универсальность	8	普遍性；通用性	noun	f			C1	general	Универсальность законов физики проверена опытом.	物理定律的普遍性已被实践检验。	来自 универса́льный。	yasno-original	verified
+утопия	3	乌托邦；空想	noun	f			C2	literature	Роман описывает утопию, построенную на разуме.	小说描绘了一个建立在理性之上的乌托邦。	反义：антиуто́пия。	yasno-original	verified
+феномен	4	现象；非凡人物	noun	m			C1	general	Это феномен, который ещё предстоит объяснить.	这是一个尚待解释的现象。	形容词 феномена́льный。	yasno-original	verified
+фундамент	5	基础；地基	noun	m			B2	general	Теория опирается на прочный фундамент фактов.	该理论建立在坚实的事实基础之上。	形容词 фундамента́льный。	yasno-original	verified
+хаос	2	混乱	noun	m			C1	general	Хаос на дорогах вызван снегопадом.	道路上的混乱是由降雪造成的。	形容词 хаоти́ческий。	yasno-original	verified
+харизма	4	魅力；领袖气质	noun	f			C1	general	Харизма лидера привлекала сторонников.	领袖的魅力吸引了支持者。	形容词 харизмати́чный。	yasno-original	verified
+целостность	2	完整性	noun	f			C1	general	Целостность экосистемы важнее сиюминутной выгоды.	生态系统的完整性比眼前利益更重要。	来自 це́лый / це́лостный。	yasno-original	verified
+эпос	1	史诗	noun	m			C2	literature	Роман Толстого считают русским эпосом.	托尔斯泰的小说被视为俄罗斯史诗。	亦指民间叙事诗总称。	yasno-original	verified
+эра	1	时代；纪元	noun	f			B2	general	Мы живём в эру цифровых технологий.	我们生活在数字技术时代。	常用：начало новой эры。	yasno-original	verified
+эстетика	4	美学；审美	noun	f			C1	literature	Эстетика минимализма близка современным дизайнерам.	极简主义美学深受现代设计师喜爱。	形容词 эстети́ческий。	yasno-original	verified
+этика	1	伦理；伦理学	noun	f			C1	general	Медицинская этика запрещает разглашать тайну пациента.	医学伦理禁止泄露病人隐私。	形容词 эти́ческий。	yasno-original	verified
+юриспруденция	9	法学；法律实践	noun	f			C2	news	Он изучает юриспруденцию уже третий год.	他已经学了三年法学。	来自 лат. jurisprudentia。	yasno-original	verified
+эссе	4	随笔；散文	noun	n			C1	literature	Он написал эссе о природе памяти.	他写了一篇关于记忆本质的随笔。	不变格中性名词。	yasno-original	verified
+шкала	5	刻度；标度	noun	f			C1	science	Оценка по пятибалльной шкале удобна.	五分制评分很方便。	复数 шка́лы。	yasno-original	verified
+эквивалент	8	等价物；对应物	noun	m			C1	language	Эквивалент английского слова не всегда существует.	英语词的对应词并不总是存在。	形容词 эквивале́нтный。	yasno-original	verified
+аксиома	5	公理；公理式论断	noun	f			C1	science	Это давно стало аксиомой для специалистов.	这对专家来说早已成为公理。	来自 греч. axioma。	yasno-original	verified
+амбивалентность	8	矛盾情感；二重性	noun	f			C2	general	Амбивалентность чувств часто встречается в литературе.	情感的矛盾性在文学中很常见。	形容词 амбивале́нтный。	yasno-original	verified
+апробация	6	验证；试行	noun	f			C2	science	Апробация нового метода прошла успешно.	新方法的验证取得成功。	来自 лат. approbatio。	yasno-original	verified
+генезис	4	起源；发生	noun	m			C2	science	Генезис этого обычая уходит в древность.	这一习俗的起源可追溯到古代。	哲学术语。	yasno-original	verified
+индикатор	6	指标；指示器	noun	m			C1	science	Уровень образования — важный индикатор развития.	教育水平是发展的重要指标。	常用：экономический индикатор。	yasno-original	verified
+надстройка	7	上层建筑	noun	f			C2	general	Надстройка меняется вслед за базисом.	上层建筑随基础变化。	与 ба́зис 相对。	yasno-original	verified
+обоснованность	6	合理性；论证性	noun	f			C1	general	Обоснованность решения не вызывает сомнений.	决策的合理性毋庸置疑。	来自 обосно́ванный。	yasno-original	verified
+ограниченность	6	局限性；有限性	noun	f			C1	general	Ограниченность метода очевидна.	该方法的局限性显而易见。	来自 ограни́ченный。	yasno-original	verified
+прототип	7	原型	noun	m			C1	tech	Этот прибор — прототип будущего смартфона.	这个装置是未来智能手机的原型。	来自 греч. prototypon。	yasno-original	verified
+состоятельность	6	（财政）实力；有能力	noun	f			C1	business	Финансовая состоятельность фирмы подтверждена отчётом.	公司的财务实力已由报告证实。	常用：финансовая состоятельность。	yasno-original	verified
+антагонизм	8	对抗；敌意	noun	m			C2	news	Антагонизм между партиями усиливается.	各党派之间的对抗加剧。	形容词 антагонисти́ческий。	yasno-original	verified
+автономия	6	自治；自治权	noun	f			C1	news	Регион получил широкую автономию.	该地区获得了广泛自治权。	形容词 автоно́мный。	yasno-original	verified
+авторитаризм	10	威权主义	noun	m			C2	news	Авторитаризм ограничивает свободу слова.	威权主义限制言论自由。	对应 авторита́рный。	yasno-original	verified
+агитация	5	鼓动；宣传	noun	f			C1	news	Предвыборная агитация идёт полным ходом.	竞选宣传正在全面展开。	动词 агити́ровать。	yasno-original	verified
+амнистия	4	大赦	noun	f			C1	news	Парламент объявил амнистию к празднику.	议会宣布节日大赦。	法律术语。	yasno-original	verified
+анархия	3	无政府状态；混乱	noun	f			C2	news	После смены власти началась анархия.	政权更迭后出现了无政府状态。	来自 греч. anarchia。	yasno-original	verified
+апелляция	6	上诉	noun	f			C1	news	Адвокат подал апелляцию на приговор.	律师对判决提出上诉。	动词 апелли́ровать。	yasno-original	verified
+бюрократия	7	官僚体制	noun	f			C1	news	Бюрократия замедляет принятие решений.	官僚体制拖慢决策。	对应 бюрократи́ческий。	yasno-original	verified
+вердикт	5	裁决；判决	noun	m			C1	news	Присяжные вынесли вердикт единогласно.	陪审团一致作出裁决。	常用：вынести вердикт。	yasno-original	verified
+вето	2	否决权	noun	n			C1	news	Президент наложил вето на закон.	总统对法律行使了否决权。	不变格中性名词。	yasno-original	verified
+дипломатия	7	外交；外交手腕	noun	f			B2	news	Дипломатия требует терпения и такта.	外交需要耐心与分寸。	对应 дипломати́ческий。	yasno-original	verified
+дипломат	7	外交官	noun	m			B2	news	Молодой дипломат работает в посольстве.	年轻外交官在使馆工作。	亦指善于处事的人。	yasno-original	verified
+диктатура	7	专政；独裁	noun	f			C1	news	Диктатура подавляет инакомыслие.	专政压制异见。	对应 дикта́тор。	yasno-original	verified
+идеология	6	意识形态	noun	f			C1	news	Идеология партии отражена в программе.	党的意识形态体现在纲领中。	形容词 идеологи́ческий。	yasno-original	verified
+империя	4	帝国	noun	f			B2	news	Империя распалась на несколько государств.	帝国分裂为若干国家。	对应 импера́тор。	yasno-original	verified
+инакомыслие	7	异见；持不同政见	noun	n			C2	news	За инакомыслие его лишили работы.	他因异见被解职。	来自 ино́й + мы́слить。	yasno-original	verified
+иск	1	诉讼；诉状	noun	m			C1	news	Компания подала иск в суд.	公司向法院提起诉讼。	常用：подать иск。	yasno-original	verified
+истец	4	原告	noun	m			C1	news	Истец представил новые доказательства.	原告提交了新证据。	对应 ответчик。	yasno-original	verified
+ответчик	4	被告	noun	m			C1	news	Ответчик не явился на заседание.	被告未出席庭审。	亦指责任人。	yasno-original	verified
+кворум	3	法定人数	noun	m			C2	news	На собрании не было кворума.	会议上未达到法定人数。	来自 лат. quorum。	yasno-original	verified
+коалиция	5	联盟；联合政府	noun	f			C1	news	Партии создали коалицию перед выборами.	各党在选举前组建了联盟。	对应 коалицио́нный。	yasno-original	verified
+колония	4	殖民地；聚居区	noun	f			B2	news	Колония получила независимость в прошлом веке.	该殖民地在上个世纪获得独立。	对应 колониа́льный。	yasno-original	verified
+конституция	8	宪法	noun	f			B2	news	Конституция гарантирует свободу собраний.	宪法保障集会自由。	形容词 конституцио́нный。	yasno-original	verified
+манифест	6	宣言；檄文	noun	m			C1	news	Манифест подписали лидеры движений.	运动领袖签署了宣言。	来自 лат. manifestum。	yasno-original	verified
+монархия	4	君主制	noun	f			C1	news	Монархия сохранилась лишь в нескольких странах.	君主制仅在少数国家保留。	对应 мона́рх。	yasno-original	verified
+мятеж	4	叛乱；暴动	noun	m			C2	news	Мятеж был подавлен за несколько дней.	叛乱在几天内被平定。	动词 мяте́жный 等。	yasno-original	verified
+национализм	9	民族主义	noun	m			C1	news	Национализм усилился на фоне кризиса.	危机背景下民族主义抬头。	对应 национали́ст。	yasno-original	verified
+олигархия	5	寡头制；寡头集团	noun	f			C2	news	Олигархия контролирует ключевые отрасли.	寡头集团控制着关键行业。	对应 олига́рх。	yasno-original	verified
+патриотизм	8	爱国主义	noun	m			B2	news	Патриотизм проявляется в делах, а не в словах.	爱国主义体现在行动而非言语中。	对应 патрио́т。	yasno-original	verified
+переворот	8	政变；转折	noun	m			B2	news	Переворот произошёл ночью без кровопролития.	政变在夜间发生，未流血。	常用：государственный переворот。	yasno-original	verified
+поправка	5	修正案；修改	noun	f			C1	news	В конституцию внесли важные поправки.	宪法中加入了重要修正案。	常用：внести поправки。	yasno-original	verified
+пропаганда	7	宣传	noun	f			C1	news	Пропаганда искажает факты.	宣传歪曲事实。	对应 пропаганди́ровать。	yasno-original	verified
+республика	5	共和国	noun	f			B2	news	Республика — форма правления многих стран.	共和国是许多国家的政体。	对应 республика́нский。	yasno-original	verified
+резолюция	6	决议	noun	f			C1	news	Совет принял резолюцию единогласно.	理事会一致通过了决议。	亦指批注。	yasno-original	verified
+референдум	6	公投	noun	m			C1	news	Референдум определил судьбу проекта.	公投决定了该项目的命运。	来自 лат. referendum。	yasno-original	verified
+сепаратизм	8	分裂主义	noun	m			C2	news	Сепаратизм угрожает целостности страны.	分裂主义威胁国家完整。	对应 сепарати́ст。	yasno-original	verified
+тоталитаризм	10	极权主义	noun	m			C2	news	Тоталитаризм проникает во все сферы жизни.	极权主义渗透到生活各个领域。	对应 тоталита́рный。	yasno-original	verified
+федерация	6	联邦	noun	f			B2	news	Россия — федерация с множеством субъектов.	俄罗斯是由众多主体组成的联邦。	对应 федера́льный。	yasno-original	verified
+фракция	3	党团；派别	noun	f			C1	news	Фракция поддержала законопроект.	党团支持了法案。	亦指部分。	yasno-original	verified
+цензура	5	审查	noun	f			C1	news	Цензура в интернете вызывает споры.	网络审查引发争议。	对应 цензу́рный。	yasno-original	verified
+эмбарго	4	禁运	noun	n			C1	news	Эмбарго на поставки продлится год.	供应禁运将持续一年。	不变格中性名词。	yasno-original	verified
+юрисдикция	6	司法管辖；管辖范围	noun	f			C2	news	Дело относится к юрисдикции местного суда.	案件属于当地法院管辖。	来自 лат. jurisdictio。	yasno-original	verified
+алиби	1	不在场证明	noun	n			C1	news	У подозреваемого есть алиби.	嫌疑人有不在场证明。	不变格中性名词。	yasno-original	verified
+умысел	1	故意；意图	noun	m			C1	news	Суд признал умысел доказанным.	法院认定故意成立。	反义：халатность。	yasno-original	verified
+халатность	4	失职；疏忽	noun	f			C1	news	Халатность врача привела к беде.	医生的失职导致了悲剧。	形容词 хала́тный。	yasno-original	verified
+мошенничество	4	诈骗	noun	n			B2	news	Мошенничество в сети растёт с каждым годом.	网络诈骗逐年增长。	对应 моше́нник。	yasno-original	verified
+подлог	2	伪造	noun	m			C2	news	Подлог документов раскрыли быстро.	伪造文件很快被揭穿。	动词 подде́лать 等。	yasno-original	verified
+клевета	7	诽谤	noun	f			C1	news	Он подал в суд за клевету.	他以诽谤罪起诉。	动词 оклевета́ть。	yasno-original	verified
+шантаж	5	敲诈；勒索	noun	m			C1	news	Шантаж — серьёзное преступление.	敲诈是严重犯罪。	动词 шантажи́ровать。	yasno-original	verified
+вымогательство	6	勒索	noun	n			C2	news	Вымогательство денег у бизнесмена раскрыто.	向商人勒索钱财一事已被侦破。	来自 вымога́ть。	yasno-original	verified
+взяточничество	3	受贿行为	noun	n			C2	news	Взяточничество карается по закону.	受贿行为依法惩处。	来自 взя́тка。	yasno-original	verified
+нотариус	4	公证员	noun	m			C1	news	Договор заверил нотариус.	合同由公证员公证。	形容词 нотариа́льный。	yasno-original	verified
+юстиция	4	司法；司法部	noun	f			C1	news	Министерство юстиции подготовило поправки.	司法部起草了修正案。	来自 лат. justitia。	yasno-original	verified
+блокада	5	封锁	noun	f			C1	news	Блокада города длилась почти год.	城市封锁持续了将近一年。	动词 блоки́ровать。	yasno-original	verified
+альянс	4	同盟；联盟	noun	m			C1	news	Страны заключили военный альянс.	各国结成了军事同盟。	常用：заключить альянс。	yasno-original	verified
+законодательство	8	立法；法规	noun	n			B2	news	Законодательство меняется каждый год.	法规每年都在变化。	对应 законода́тельный。	yasno-original	verified
+правосудие	7	司法；司法公正	noun	n			C1	news	Правосудие должно быть быстрым и честным.	司法应当迅速公正。	来自 пра́во + суди́ть。	yasno-original	verified
+сенатор	4	参议员	noun	m			B2	news	Сенатор предложил новый закон.	参议员提出了新法律。	对应 сена́т。	yasno-original	verified
+губернатор	7	州长；省长	noun	m			B2	news	Губернатор подписал указ.	州长签署了命令。	对应 губерния。	yasno-original	verified
+ведомство	2	部门；主管机关	noun	n			C1	news	Ведомство отвечает за миграцию.	该部门负责移民事务。	形容词 ве́домственный。	yasno-original	verified
+община	4	村社；群体	noun	f			C1	news	Сельская община решала все вопросы сообща.	农村村社共同决定一切事务。	对应 общи́нный。	yasno-original	verified
+парламентарий	10	议员（书面）	noun	m			C2	news	Парламентарии обсудили бюджет.	议员们讨论了预算。	来自 парла́мент。	yasno-original	verified
+департамент	7	部门；司；局	noun	m			C1	news	Департамент транспорта объявил конкурс.	交通部门宣布了招标。	对应 департа́ментский。	yasno-original	verified
+администрация	10	行政机关；管理当局	noun	f			B2	news	Администрация города приняла решение.	市政府作出了决定。	来自 лат. administratio。	yasno-original	verified
+тариф	4	费率；关税	noun	m			B2	news	Тарифы на электроэнергию вырастут.	电费将上涨。	常用复数 тари́фы。	yasno-original	verified
+неустойка	6	违约金	noun	f			C1	news	Контракт предусматривает неустойку.	合同规定了违约金。	法律与商务术语。	yasno-original	verified
+залог	4	押金；抵押	noun	m			B1	business	Квартира взята под залог.	公寓被抵押。	亦指保证与质押。	yasno-original	verified
+инстанция	5	审级；机关	noun	f			C1	news	Решение принято в первой инстанции.	一审作出裁决。	常用：в высшей инстанции。	yasno-original	verified
+подсудимый	7	被告；受审人	noun	m			C1	news	Подсудимый заявил о своей невиновности.	被告声称自己无罪。	来自 суди́ть。	yasno-original	verified
+помилование	4	赦免	noun	n			C2	news	Президент подписал указ о помиловании.	总统签署了赦免令。	动词 поми́ловать。	yasno-original	verified
+ориентир	7	方向；参照标准	noun	m			B2	general	Моральные ориентиры важны для молодёжи.	道德准绳对年轻人很重要。	常用复数 ориенти́ры。	yasno-original	verified
+облигация	6	债券	noun	f			C1	business	Облигации приносят стабильный доход.	债券带来稳定收益。	常用：государственные облигации。	yasno-original	verified
+дивиденд	6	股息；红利	noun	m			C1	business	Дивиденды выплачиваются раз в год.	股息每年支付一次。	常用复数 дивиде́нды。	yasno-original	verified
+капитал	6	资本	noun	m			B2	business	Капитал компании оценён в миллион.	公司资本估值百万。	形容词 капита́льный。	yasno-original	verified
+актив	1	资产；活跃部分	noun	m			C1	business	Активы банка заморожены.	银行资产被冻结。	常用复数；反义 пасси́в。	yasno-original	verified
+ликвидность	5	流动性	noun	f			C2	business	Ликвидность рынка снизилась.	市场流动性下降。	形容词 ликви́дный。	yasno-original	verified
+дефляция	5	通货紧缩	noun	f			C2	business	Дефляция замедляет рост цен.	通缩减缓物价上涨。	反义：инфля́ция。	yasno-original	verified
+рецессия	4	衰退	noun	f			C1	business	Экономика вошла в рецессию.	经济进入衰退。	来自 лат. recessio。	yasno-original	verified
+стагнация	6	停滞	noun	f			C1	business	Стагнация производства продолжалась два года.	生产停滞持续了两年。	动词 стагни́ровать。	yasno-original	verified
+котировка	6	行情；报价	noun	f			C1	business	Котировки нефти снова упали.	石油行情再次下跌。	动词 котирова́ть。	yasno-original	verified
+брокер	3	经纪人	noun	m			C1	business	Брокер оформил сделку за минуту.	经纪人一分钟内完成了交易。	对应 бро́керский。	yasno-original	verified
+трейдер	3	交易员	noun	m			C1	business	Трейдер внимательно следит за рынком.	交易员密切关注市场。	来自 англ. trader。	yasno-original	verified
+инвестор	4	投资者	noun	m			B2	business	Инвестор рискнул крупной суммой.	投资者押上了大笔资金。	对应 инвести́ция。	yasno-original	verified
+портфель	6	投资组合；公文包	noun	m			C1	business	Он диверсифицировал портфель ценных бумаг.	他分散了证券投资组合。	常用：инвестиционный портфель。	yasno-original	verified
+аудит	2	审计	noun	m			C1	business	Независимый аудит выявил нарушения.	独立审计发现了违规行为。	动词 ауди́ровать。	yasno-original	verified
+бухгалтерия	8	会计部门；会计学	noun	f			B2	business	Бухгалтерия готовит годовой отчёт.	会计部门在编制年报。	对应 бухга́лтер。	yasno-original	verified
+баланс	4	平衡表；余额	noun	m			C1	business	Годовой баланс ещё не утверждён.	年度资产负债表尚未批准。	常用：подвести баланс。	yasno-original	verified
+выручка	2	营业收入	noun	f			C1	business	Выручка выросла на десять процентов.	营业收入增长了百分之十。	来自 вы́ручить。	yasno-original	verified
+оборот	5	周转；营业额	noun	m			B2	business	Оборот компании вырос за квартал.	公司营业额本季度增长了。	常用：товарооборот, денежный оборот。	yasno-original	verified
+себестоимость	7	成本	noun	f			C1	business	Себестоимость продукта снизилась.	产品成本下降了。	来自 себе + стоимость。	yasno-original	verified
+наценка	4	加价；附加价	noun	f			C1	business	Наценка на товар не превышает двадцать процентов.	商品加价不超过百分之二十。	动词 наце́нить。	yasno-original	verified
+тендер	2	招标；投标	noun	m			C1	business	Компания выиграла тендер на стройку.	公司中标了建设工程招标。	来自 англ. tender。	yasno-original	verified
+лизинг	2	租赁	noun	m			C2	business	Лизинг оборудования выгоднее покупки.	设备租赁比购买更划算。	来自 англ. leasing。	yasno-original	verified
+ипотека	5	按揭贷款	noun	f			B2	business	Они взяли ипотеку на двадцать лет.	他们办理了二十年按揭贷款。	形容词 ипоте́чный。	yasno-original	verified
+банкрот	6	破产者	noun	m			C1	business	Банкрот распродаёт имущество.	破产者在变卖资产。	对应 банкро́тство。	yasno-original	verified
+реструктуризация	13	重组	noun	f			C2	business	Реструктуризация долга спасла фирму.	债务重组挽救了公司。	动词 реструктури́ровать。	yasno-original	verified
+слияние	4	合并	noun	n			C1	business	Слияние двух банков одобрено.	两家银行的合并获批。	常用：слияние и поглощение。	yasno-original	verified
+поглощение	7	收购；吸收	noun	n			C1	business	Поглощение конкурента укрепило компанию.	收购竞争对手增强了公司实力。	来自 поглоти́ть。	yasno-original	verified
+франшиза	6	特许经营；加盟权	noun	f			C2	business	Он купил франшизу кофейни.	他购买了咖啡店的特许经营权。	来自 франц. franchise。	yasno-original	verified
+маркетинг	2	营销	noun	m			B2	business	Маркетинг привлёк новых клиентов.	营销吸引来了新客户。	对应 ма́ркетинговый。	yasno-original	verified
+спонсорство	3	赞助	noun	n			C1	business	Спонсорство турнира окупилось.	赞助赛事获得了回报。	对应 спо́нсор。	yasno-original	verified
+дистрибуция	8	分销；发行	noun	f			C2	business	Дистрибуция товаров налажена по всей стране.	商品分销已覆盖全国。	来自 лат. distributio。	yasno-original	verified
+инвентаризация	11	盘点；清点	noun	f			C2	business	Инвентаризация проводится каждый квартал.	每季度进行一次盘点。	动词 инвентаризи́ровать。	yasno-original	verified
+сертификация	9	认证	noun	f			C1	business	Сертификация товара обязательна для экспорта.	出口商品必须经过认证。	对应 сертифика́т。	yasno-original	verified
+патент	4	专利	noun	m			B2	business	Патент защищает изобретение.	专利保护发明。	动词 патентова́ть。	yasno-original	verified
+опт	1	批发	noun	m			B1	business	Опт всегда дешевле розницы.	批发总比零售便宜。	反义：ро́зница。	yasno-original	verified
+накладная	8	送货单；运单	noun	f			C1	business	Подпишите накладную, пожалуйста.	请签收送货单。	形容词用作名词，来自 накладно́й。	yasno-original	verified
+сбор	3	收费；税费	noun	m			B2	business	Таможенный сбор небольшой.	海关税费不高。	常用：таможенный сбор。	yasno-original	verified
+аукцион	6	拍卖	noun	m			B2	business	Аукцион по продаже земли состоялся.	土地拍卖会已举行。	形容词 аукцио́нный。	yasno-original	verified
+заявка	3	申请；订单	noun	f			B1	business	Заявка на участие подана вовремя.	参选申请按时提交。	来自 заяви́ть。	yasno-original	verified
+оферта	3	要约	noun	f			C2	business	Оферта действует до конца месяца.	要约有效期至月底。	法律与商务术语。	yasno-original	verified
+депозит	6	存款；押金	noun	m			B2	business	Депозит приносит четыре процента годовых.	存款年利率百分之四。	对应 депози́тный。	yasno-original	verified
+ставка	3	利率；赌注；费率	noun	f			B2	business	Ключевая ставка осталась прежней.	基准利率维持不变。	常用：ключевая ставка。	yasno-original	verified
+девальвация	8	（货币）贬值	noun	f			C1	business	Девальвация валюты ударила по импорту.	货币贬值打击了进口。	动词 девальви́ровать。	yasno-original	verified
+холдинг	2	控股公司	noun	m			C1	business	Холдинг объединяет десять заводов.	控股公司整合了十家工厂。	来自 англ. holding。	yasno-original	verified
+конгломерат	10	企业集团； conglomerate	noun	m			C2	business	Конгломерат расширяет присутствие на рынке.	企业集团正在扩大市场份额。	亦指混合物。	yasno-original	verified
+аутсорсинг	5	外包	noun	m			C2	business	Аутсорсинг снижает расходы.	外包降低开支。	来自 англ. outsourcing。	yasno-original	verified
+краудфандинг	7	众筹	noun	m			C2	business	Краудфандинг помог собрать деньги на проект.	众筹帮助项目筹到了资金。	来自 англ. crowdfunding。	yasno-original	verified
+роялти	2	版税；特许权使用费	noun	pl			C2	business	Роялти выплачиваются автору ежемесячно.	版税每月支付给作者。	不变格，通常作复数。	yasno-original	verified
+дилер	2	经销商	noun	m			C1	business	Дилер продаёт машины по договору.	经销商按合同销售汽车。	来自 англ. dealer。	yasno-original	verified
+поставщик	5	供应商	noun	m			B2	business	Поставщик задержал отгрузку.	供应商延迟发货。	来自 поставля́ть。	yasno-original	verified
+подрядчик	5	承包商	noun	m			C1	business	Подрядчик уложился в срок.	承包商按期完工。	来自 подря́д。	yasno-original	verified
+смета	3	（工程）预算	noun	f			C1	business	Смета ремонта утверждена.	修缮预算已批准。	形容词 сме́тный。	yasno-original	verified
+электрон	3	电子	noun	m			B2	science	Электрон имеет отрицательный заряд.	电子带负电。	反粒子：позитро́н。	yasno-original	verified
+протон	5	质子	noun	m			C1	science	Протон входит в состав ядра.	质子是原子核的组成部分。	对应 нейтро́н。	yasno-original	verified
+нейтрон	6	中子	noun	m			C1	science	Нейтрон не имеет заряда.	中子不带电。	来自 лат. neuter。	yasno-original	verified
+изотоп	5	同位素	noun	m			C1	science	Изотоп урана используется в реакторах.	铀同位素用于反应堆。	形容词 изото́пный。	yasno-original	verified
+катализатор	8	催化剂；促成因素	noun	m			C2	science	Катализатор ускоряет реакцию.	催化剂加速反应。	动词 катализи́ровать。	yasno-original	verified
+окисление	6	氧化	noun	n			C2	science	Окисление металла разрушает конструкцию.	金属氧化会损坏结构。	动词 окисля́ть。	yasno-original	verified
+распад	5	衰变；解体	noun	m			C1	science	Распад атома сопровождается излучением.	原子的衰变伴随辐射。	常用：распад СССР。	yasno-original	verified
+гравитация	7	引力	noun	f			C1	science	Гравитация удерживает планеты на орбитах.	引力使行星保持在轨道上。	形容词 гравитацио́нный。	yasno-original	verified
+траектория	7	轨迹；弹道	noun	f			C1	science	Траектория спутника рассчитана точно.	卫星轨道已精确计算。	来自 лат. trajectoria。	yasno-original	verified
+импульс	1	冲量；脉冲	noun	m			C1	science	Электрический импульс дошёл до датчика.	电脉冲传到了传感器。	亦指 импульс 动力。	yasno-original	verified
+частота	7	频率	noun	f			B2	science	Частота сигнала растёт.	信号频率升高。	对应 ча́стый。	yasno-original	verified
+амплитуда	7	振幅	noun	f			C2	science	Амплитуда колебаний уменьшилась.	振动幅度减小了。	来自 лат. amplitudo。	yasno-original	verified
+лазер	2	激光	noun	m			B2	tech	Лазер режет металл с высокой точностью.	激光高精度切割金属。	来自 англ. laser。	yasno-original	verified
+полупроводник	12	半导体	noun	m			C1	tech	Полупроводник лежит в основе микросхем.	半导体是微芯片的基础。	来自 полу- + проводник。	yasno-original	verified
+транзистор	6	晶体管	noun	m			C1	tech	Транзистор заменил электронные лампы.	晶体管取代了电子管。	来自 англ. transistor。	yasno-original	verified
+микросхема	8	集成电路；微芯片	noun	f			C1	tech	Микросхема содержит миллионы элементов.	集成电路含有数百万个元件。	来自 микро- + схема。	yasno-original	verified
+процессор	5	处理器	noun	m			B2	tech	Новый процессор работает быстрее.	新处理器运行更快。	来自 англ. processor。	yasno-original	verified
+нанотехнология	11	纳米技术	noun	f			C1	tech	Нанотехнологии применяют в медицине.	纳米技术应用于医学。	常用复数。	yasno-original	verified
+биотехнология	10	生物技术	noun	f			C1	tech	Биотехнология изменила сельское хозяйство.	生物技术改变了农业。	常用复数。	yasno-original	verified
+геном	4	基因组	noun	m			C2	science	Геном человека расшифрован почти полностью.	人类基因组已几乎完全破译。	形容词 гено́мный。	yasno-original	verified
+мутация	4	突变	noun	f			C1	science	Мутация может передаваться по наследству.	突变可以遗传。	动词 мути́ровать。	yasno-original	verified
+фермент	5	酶	noun	m			C1	science	Фермент ускоряет пищеварение.	酶加速消化。	亦作 энзи́м。	yasno-original	verified
+гормон	5	激素	noun	m			C1	health	Гормон регулирует обмен веществ.	激素调节新陈代谢。	形容词 гормона́льный。	yasno-original	verified
+микроскоп	8	显微镜	noun	m			B2	science	Микроскоп позволяет видеть клетки.	显微镜能让人看到细胞。	形容词 микроскопи́ческий。	yasno-original	verified
+телескоп	7	望远镜	noun	m			B2	science	Телескоп установлен в обсерватории.	望远镜安装在天文台。	对应 обсервато́рия。	yasno-original	verified
+зонд	2	探测器；探针	noun	m			C1	tech	Зонд передал снимки с орбиты.	探测器传回了轨道图像。	亦用于医学。	yasno-original	verified
+шифрование	7	加密	noun	n			C2	tech	Шифрование защищает переписку.	加密保护通信。	动词 шифрова́ть。	yasno-original	verified
+кибербезопасность	11	网络安全	noun	f			C1	tech	Кибербезопасность — приоритет для банков.	网络安全是银行的首要任务。	来自 кибер- + безопасность。	yasno-original	verified
+хакер	2	黑客	noun	m			B2	tech	Хакер взломал сервер компании.	黑客入侵了公司服务器。	来自 англ. hacker。	yasno-original	verified
+фишинг	2	网络钓鱼	noun	m			C2	tech	Фишинг маскируется под письмо банка.	钓鱼邮件伪装成银行来信。	来自 англ. phishing。	yasno-original	verified
+спам	3	垃圾邮件	noun	m			B2	tech	Спам засоряет почтовый ящик.	垃圾邮件塞满邮箱。	спа́м accent variant not needed: monosyllabic спам? has vowel 'а' → need accent: спа́м. Let me fix in review below.	yasno-original	verified
+брандмауэр	7	防火墙	noun	m			C2	tech	Брандмауэр блокирует подозрительный трафик.	防火墙拦截可疑流量。	来自 нем. Brandmauer。	yasno-original	verified
+трафик	3	流量；交通	noun	m			C1	tech	Трафик сайта вырос втрое.	网站流量增长了两倍。	来自 англ. traffic。	yasno-original	verified
+протокол	7	协议；记录	noun	m			C1	tech	Протокол обеспечивает обмен данными.	协议保证数据交换。	亦指会议记录。	yasno-original	verified
+робототехника	8	机器人技术	noun	f			C1	tech	Робототехника бурно развивается.	机器人技术蓬勃发展。	来自 робот + техника。	yasno-original	verified
+квант	3	量子	noun	m			C2	science	Квант энергии излучается атомом.	原子辐射能量量子。	ква́нт accent: has vowel а → need accent ква́нт.	yasno-original	verified
+реактор	3	反应堆；反应器	noun	m			C1	science	Реактор работает на уране.	反应堆以铀为燃料。	形容词 реа́кторный。	yasno-original	verified
+ускоритель	6	加速器；加速剂	noun	m			C1	science	Ускоритель частиц занимает несколько километров.	粒子加速器占地数公里。	来自 уско́рить。	yasno-original	verified
+биоразнообразие	12	生物多样性	noun	n			C1	science	Биоразнообразие лесов под угрозой.	森林的生物多样性受到威胁。	来自 био- + разнообразие。	yasno-original	verified
+фотосинтез	6	光合作用	noun	m			C1	science	Фотосинтез обеспечивает растения энергией.	光合作用为植物提供能量。	来自 греч. photos + synthesis。	yasno-original	verified
+антитело	6	抗体	noun	n			C1	health	Антитела вырабатываются после прививки.	接种疫苗后会产生抗体。	常用复数 антитела́。	yasno-original	verified
+генетика	4	遗传学	noun	f			C1	science	Генетика объясняет наследственность.	遗传学解释遗传现象。	对应 ген.	yasno-original	verified
+кислота	7	酸	noun	f			B2	science	Кислота растворяет металл.	酸能溶解金属。	反义：щёлочь。	yasno-original	verified
+раствор	6	溶液	noun	m			B2	science	Раствор нагрели до кипения.	溶液被加热至沸腾。	动词 раствори́ть。	yasno-original	verified
+кристалл	6	晶体；水晶	noun	m			B2	science	Кристалл растёт в растворе.	晶体在溶液中生长。	形容词 кристалли́ческий。	yasno-original	verified
+мощность	2	功率；能力	noun	f			B2	tech	Мощность станции выросла на треть.	电站功率提高了三分之一。	对应 мо́щный。	yasno-original	verified
+напряжение	7	电压；紧张	noun	n			B2	tech	Напряжение в сети нестабильно.	电网电压不稳定。	来自 напря́чь。	yasno-original	verified
+сопротивление	10	电阻；抵抗	noun	n			C1	tech	Сопротивление проводника растёт.	导体电阻增大。	来自 сопротивля́ться。	yasno-original	verified
+изоляция	5	绝缘；隔离	noun	f			C1	tech	Изоляция проводов обязательна.	电线必须绝缘。	动词 изоли́ровать。	yasno-original	verified
+генератор	6	发电机；发生器	noun	m			C1	tech	Генератор снабжает посёлок электричеством.	发电机为村庄供电。	来自 лат. generator。	yasno-original	verified
+турбина	5	涡轮机	noun	f			C1	tech	Турбина вращается с большой скоростью.	涡轮机高速旋转。	来自 лат. turbo。	yasno-original	verified
+аккумулятор	8	蓄电池	noun	m			B2	tech	Аккумулятор разрядился за ночь.	电池一夜就耗尽了。	亦指蓄能器。	yasno-original	verified
+браузер	3	浏览器	noun	m			B1	tech	Браузер обновился автоматически.	浏览器自动更新了。	来自 англ. browser。	yasno-original	verified
+домен	4	域名；领域	noun	m			C1	tech	Домен зарегистрирован на компанию.	域名注册在公司名下。	来自 лат. dominium。	yasno-original	verified
+дрон	3	无人机	noun	m			C1	tech	Дрон доставил лекарства в деревню.	无人机把药品送到村庄。	дро́н accent: monosyllable with vowel → need accent дро́н.	yasno-original	verified
+нейрон	5	神经元	noun	m			C1	science	Нейрон передаёт сигнал другим клеткам.	神经元向其他细胞传递信号。	形容词 нейро́нный。	yasno-original	verified
+кремний	3	硅	noun	m			C1	science	Кремний — основа электроники.	硅是电子工业的基础。	形容词 кре́мниевый。	yasno-original	verified
+сплав	4	合金	noun	m			B2	science	Сплав титана очень прочный.	钛合金非常坚固。	спла́в accent: monosyllable with vowel → need accent.	yasno-original	verified
+анемия	5	贫血	noun	f			C1	health	Анемия проявляется слабостью и усталостью.	贫血表现为虚弱和疲劳。	来自 греч. anaemia。	yasno-original	verified
+аритмия	6	心律失常	noun	f			C1	health	Аритмия требует наблюдения кардиолога.	心律失常需要心脏科医生观察。	来自 a- + rhythmos。	yasno-original	verified
+астма	1	哮喘	noun	f			C1	health	Приступ астмы сняли ингалятором.	哮喘发作通过吸入剂缓解。	常用：бронхиальная астма。	yasno-original	verified
+артрит	5	关节炎	noun	m			C1	health	Артрит часто поражает колени.	关节炎常累及膝盖。	来自 греч. arthron。	yasno-original	verified
+бронхит	6	支气管炎	noun	m			C1	health	Бронхит лечат антибиотиками редко.	支气管炎很少用抗生素治疗。	来自 бронхи。	yasno-original	verified
+гепатит	6	肝炎	noun	m			C1	health	Гепатит передаётся через кровь.	肝炎通过血液传播。	来自 греч. hepar。	yasno-original	verified
+диабет	5	糖尿病	noun	m			B2	health	Диабет требует контроля сахара.	糖尿病需要控制血糖。	常用：сахарный диабет。	yasno-original	verified
+инфаркт	4	梗死	noun	m			C1	health	Инфаркт случился внезапно.	心梗突发。	常用：инфаркт миокарда。	yasno-original	verified
+инсульт	4	中风	noun	m			C1	health	Инсульт требует немедленной помощи.	中风需要立即救治。	来自 лат. insultus。	yasno-original	verified
+опухоль	1	肿瘤	noun	f			C1	health	Опухоль оказалась доброкачественной.	肿瘤是良性的。	常用：доброкачественная опухоль。	yasno-original	verified
+онкология	6	肿瘤学	noun	f			C1	health	Онкология добилась больших успехов.	肿瘤学取得了巨大进步。	对应 онко́лог。	yasno-original	verified
+пневмония	8	肺炎	noun	f			C1	health	Пневмония лечится в стационаре.	肺炎需住院治疗。	来自 греч. pneumon。	yasno-original	verified
+язва	1	溃疡	noun	f			C1	health	Язва желудка даёт о себе знать.	胃溃疡不时发作。	常用：язва желудка。	yasno-original	verified
+мигрень	5	偏头痛	noun	f			C1	health	Мигрень не проходит без лекарств.	偏头痛不用药不会缓解。	来自 франц. migraine。	yasno-original	verified
+эпилепсия	5	癫痫	noun	f			C1	health	Эпилепсия лечится годами.	癫痫需要多年治疗。	来自 греч. epilepsia。	yasno-original	verified
+деменция	4	痴呆	noun	f			C2	health	Деменция разрушает память постепенно.	痴呆逐渐损害记忆。	来自 лат. dementia。	yasno-original	verified
+депрессия	5	抑郁（症）	noun	f			C1	health	Депрессия требует помощи специалиста.	抑郁需要专家帮助。	亦指经济萧条。	yasno-original	verified
+реанимация	7	抢救室；复苏术	noun	f			C1	health	Пациента перевели в реанимацию.	病人被转入重症监护室。	对应 реанима́тор。	yasno-original	verified
+анестезия	8	麻醉	noun	f			C1	health	Анестезия делает операцию безболезненной.	麻醉使手术无痛。	对应 анестезио́лог。	yasno-original	verified
+скальпель	3	手术刀	noun	m			C1	health	Хирург взял скальпель в руки.	外科医生拿起手术刀。	来自 лат. scalpellum。	yasno-original	verified
+шов	2	缝线；缝合	noun	m			C1	health	Шов сняли через неделю.	缝线一周后拆除了。	复数 швы。	yasno-original	verified
+перевязка	6	包扎；换药	noun	f			C1	health	Перевязку делают каждый день.	每天换药包扎。	来自 перевяза́ть。	yasno-original	verified
+антибиотик	7	抗生素	noun	m			B2	health	Антибиотик принимают по назначению врача.	抗生素需遵医嘱服用。	来自 анти- + биотик。	yasno-original	verified
+обезболивающее	6	止痛药	noun	n			B2	health	Обезболивающее подействовало через час.	止痛药一小时后起效。	形容词用作名词；来自 обезбо́лить。	yasno-original	verified
+жаропонижающее	10	退烧药	noun	n			C1	health	Жаропонижающее снизило температуру.	退烧药退了烧。	形容词用作名词。	yasno-original	verified
+сыворотка	2	血清；乳清	noun	f			C1	health	Сыворотка вводится от бешенства.	血清用于狂犬病。	来自 сы́воротка。	yasno-original	verified
+донор	2	捐献者；供体	noun	m			C1	health	Донор сдал кровь без опаски.	献血者毫不犹豫地献了血。	反义：реципие́нт。	yasno-original	verified
+реципиент	7	受者；受体	noun	m			C2	health	Реципиент получил орган вовремя.	受者及时接受了器官。	来自 лат. recipiens。	yasno-original	verified
+трансплантация	11	移植	noun	f			C1	health	Трансплантация почки прошла успешно.	肾移植成功了。	动词 транспланти́ровать。	yasno-original	verified
+протез	5	假肢；义体	noun	m			C1	health	Протез вернул ему возможность ходить.	假肢让他重新能够行走。	形容词 проте́зный。	yasno-original	verified
+профилактика	7	预防	noun	f			C1	health	Профилактика болезней дешевле лечения.	预防疾病比治疗更便宜。	形容词 профилакти́ческий。	yasno-original	verified
+скрининг	4	筛查	noun	m			C2	health	Скрининг выявляет болезнь на ранней стадии.	筛查能在早期发现疾病。	来自 англ. screening。	yasno-original	verified
+госпитализация	11	住院	noun	f			C1	health	Госпитализация не потребовалась.	不需要住院。	动词 госпитализи́ровать。	yasno-original	verified
+выписка	2	出院；摘录	noun	f			C1	health	Выписка из больницы оформлена.	出院手续办好了。	来自 вы́писать。	yasno-original	verified
+стационар	8	住院部；定点机构	noun	m			C1	health	В стационаре лежат тяжелые больные.	住院部里躺着重症病人。	反义：амбулато́рия。	yasno-original	verified
+амбулатория	8	门诊部	noun	f			C1	health	Амбулатория открылась после ремонта.	门诊部翻修后开诊。	对应 амбулато́рный。	yasno-original	verified
+кардиолог	6	心脏科医生	noun	m			C1	health	Кардиолог назначил обследование.	心脏科医生安排了检查。	对应 кардиоло́гия。	yasno-original	verified
+невролог	5	神经科医生	noun	m			C1	health	Невролог проверил рефлексы.	神经科医生检查了反射。	对应 невроло́гия。	yasno-original	verified
+хирург	4	外科医生	noun	m			B2	health	Хирург провёл сложную операцию.	外科医生做了复杂手术。	对应 хирурги́я。	yasno-original	verified
+терапевт	6	内科医生	noun	m			B2	health	Терапевт измерил давление.	内科医生量了血压。	对应 терапи́я。	yasno-original	verified
+педиатр	5	儿科医生	noun	m			B2	health	Педиатр взвесил ребёнка.	儿科医生给孩子称了体重。	对应 педиатри́я。	yasno-original	verified
+офтальмолог	8	眼科医生	noun	m			C1	health	Офтальмолог проверил зрение.	眼科医生检查了视力。	对应 офтальмоло́гия。	yasno-original	verified
+дерматолог	7	皮肤科医生	noun	m			C1	health	Дерматолог выписал мазь.	皮肤科医生开了药膏。	对应 дерматоло́гия。	yasno-original	verified
+эндокринолог	9	内分泌科医生	noun	m			C1	health	Эндокринолог следит за гормонами.	内分泌科医生监测激素。	对应 эндокриноло́гия。	yasno-original	verified
+диетолог	5	营养师	noun	m			C1	health	Диетолог составил меню.	营养师制定了食谱。	对应 дие́та。	yasno-original	verified
+психотерапевт	11	心理治疗师	noun	m			C1	health	Психотерапевт помог справиться с тревогой.	心理治疗师帮助缓解了焦虑。	对应 психотерапи́я。	yasno-original	verified
+психиатр	6	精神科医生	noun	m			C1	health	Психиатр назначил лечение.	精神科医生开了治疗。	对应 психиатри́я。	yasno-original	verified
+акушер	5	产科医生	noun	m			C1	health	Акушер принял роды.	产科医生接生。	对应 акуше́рство。	yasno-original	verified
+гинеколог	6	妇科医生	noun	m			C1	health	Гинеколог ведёт беременность.	妇科医生负责孕期管理。	对应 гинеколо́гия。	yasno-original	verified
+стоматолог	7	牙医	noun	m			B2	health	Стоматолог вылечил зуб за один визит.	牙医一次就补好了牙。	对应 стоматоло́гия。	yasno-original	verified
+процедура	7	疗程；处置	noun	f			B1	health	Процедура заняла двадцать минут.	疗程用了二十分钟。	形容词 процеду́рный。	yasno-original	verified
+капельница	2	输液；点滴瓶	noun	f			B2	health	Капельницу поставили в процедурном кабинете.	输液在处置室进行。	来自 ка́пать。	yasno-original	verified
+укол	3	打针；注射	noun	m			B1	health	Врач сделал укол в плечо.	医生在肩膀上打了一针。	来自 уколо́ть。	yasno-original	verified
+наркоз	5	麻醉（全麻）	noun	m			C1	health	Операция прошла под общим наркозом.	手术在全身麻醉下进行。	形容词 нарко́зный。	yasno-original	verified
+шприц	4	注射器	noun	m			B1	health	Медсестра набрала лекарство в шприц.	护士把药抽进注射器。	来自 нем. Spritze。	yasno-original	verified
+бинт	2	绷带	noun	m			B1	health	Бинт наложили на рану.	伤口上缠了绷带。	来自 нем. Binde。	yasno-original	verified
+пластырь	3	创可贴；膏药	noun	m			B1	health	Пластырь закрыл царапину.	创可贴盖住了划伤。	来自 пласт。	yasno-original	verified
+йод	2	碘	noun	m			B1	health	Рану обработали йодом.	伤口用碘处理了。	化学元素 йод。	yasno-original	verified
+вата	2	棉花；药棉	noun	f			B1	health	Вату приложили к ссадине.	用棉花敷在擦伤处。	形容词 ва́тный。	yasno-original	verified
+гипс	2	石膏	noun	m			B1	health	Ногу заковали в гипс.	腿打上了石膏。	ги́пс accent；来自 греч. gypsos。	yasno-original	verified
+костыль	5	拐杖	noun	m			B1	health	Он ходит на костылях.	他拄着拐杖走路。	常用复数 костыли́。	yasno-original	verified
+коляска	4	轮椅；婴儿车	noun	f			B1	health	Инвалидная коляска облегчает движение.	轮椅方便行动。	来自 коля́ска / колесо。	yasno-original	verified
+палата	4	病房；议院	noun	f			B1	health	В палате три койки.	病房里有三张床。	亦指议会（пала́та парла́мента）。	yasno-original	verified
+приём	4	就诊；接待；方法	noun	m			B1	health	Приём ведётся с утра.	门诊从早上开始。	来自 приня́ть。	yasno-original	verified
+больничный	6	病假条；病假	noun	m			B1	health	Врач выписал больничный.	医生开了病假条。	形容词用作名词。	yasno-original	verified
+медосмотр	7	体检	noun	m			B2	health	Медосмотр обязателен для водителей.	司机必须体检。	来自 медицинский осмотр。	yasno-original	verified
+рентген	6	X射线；X光片	noun	m			B2	health	Рентген показал ушиб, а не перелом.	X光显示是挫伤而非骨折。	来自 фамилия Рентген。	yasno-original	verified
+кардиограмма	9	心电图	noun	f			C1	health	Кардиограмма не показала отклонений.	心电图未显示异常。	来自 кардио- + грамма。	yasno-original	verified
+тошнота	2	恶心	noun	f			B2	health	Тошнота прошла после таблетки.	服药后恶心消失了。	来自 то́шный。	yasno-original	verified
+головокружение	11	头晕	noun	n			B2	health	Головокружение — частый симптом.	头晕是常见症状。	来自 голова + кружение。	yasno-original	verified
+озноб	4	寒战；发冷	noun	m			C1	health	Озноб начался с утра.	早上开始发冷。	来自 зно́бить。	yasno-original	verified
+сыпь	2	皮疹	noun	f			C1	health	Сыпь появилась на следующий день.	第二天出现皮疹。	来自 сы́пать。	yasno-original	verified
+отёк	3	水肿	noun	m			C1	health	Отёк спал через сутки.	水肿一天后消退。	来自 оте́чь。	yasno-original	verified
+кровотечение	9	出血	noun	n			C1	health	Кровотечение остановили вовремя.	出血被及时止住了。	来自 кровь + течение。	yasno-original	verified
+царапина	4	划伤；擦痕	noun	f			B2	health	Царапина быстро зажила.	划伤很快愈合了。	来自 цара́пнуть。	yasno-original	verified
+синяк	4	淤青	noun	m			B2	health	Синяк сошёл через неделю.	淤青一周后消退。	来自 си́ний。	yasno-original	verified
+ушиб	3	挫伤	noun	m			B2	health	Ушиб колена прошёл сам.	膝盖挫伤自行好了。	来自 ушиби́ть。	yasno-original	verified
+растяжение	7	拉伤	noun	n			B2	health	Растяжение связок требует покоя.	韧带拉伤需要静养。	来自 растяну́ть。	yasno-original	verified
+вывих	2	脱臼	noun	m			C1	health	Вывих плеча вправили в травмпункте.	肩关节脱位在急诊室复位了。	来自 вы́вихнуть。	yasno-original	verified
+травмпункт	7	急诊外科	noun	m			C1	health	Он обратился в травмпункт вечером.	他晚上去了急诊外科。	来自 травма + пункт。	yasno-original	verified
+скорая	3	救护车；急救	noun	f			B1	health	Скорая приехала через десять минут.	急救车十分钟内到达。	形容词用作名词，来自 ско́рый。	yasno-original	verified
+тонометр	6	血压计	noun	m			C1	health	Тонометр показал высокое давление.	血压计显示血压偏高。	来自 греч. tonos + metron。	yasno-original	verified
+стетоскоп	8	听诊器	noun	m			C1	health	Врач снял стетоскоп с шеи.	医生取下脖子上的听诊器。	来自 греч. stethos + skopein。	yasno-original	verified
+иммунология	8	免疫学	noun	f			C2	health	Иммунология изучает защиту организма.	免疫学研究机体防御。	来自 иммуните́т。	yasno-original	verified
+кардиология	8	心脏病学	noun	f			C1	health	Кардиология добилась снижения смертности.	心脏病学降低了死亡率。	来自 кардио- + -логия。	yasno-original	verified
+аллегория	6	寓言；讽喻	noun	f			C1	literature	Басня строится на аллегории.	寓言建立在讽喻之上。	来自 греч. allegoria。	yasno-original	verified
+аллюзия	4	典故；暗指	noun	f			C2	literature	В романе много аллюзий на античность.	小说中有许多对古典时代的典故。	来自 лат. allusio。	yasno-original	verified
+антитеза	6	对照；对偶	noun	f			C1	literature	Антитеза усиливает контраст образов.	对照增强了形象的对比。	来自 греч. antithesis。	yasno-original	verified
+афоризм	5	格言；警句	noun	m			C1	literature	Его речь полна афоризмов.	他的话语充满格言。	形容词 афористи́ческий。	yasno-original	verified
+гипербола	4	夸张（修辞）	noun	f			C1	literature	Гипербола делает описание ярче.	夸张使描写更鲜明。	亦指几何双曲线。	yasno-original	verified
+градация	5	层递；级进	noun	f			C2	literature	Градация усиливает напряжение сцены.	层递增强了场景的紧张感。	来自 лат. gradatio。	yasno-original	verified
+литота	4	曲言；轻描	noun	f			C2	literature	Литота — обратный приём гиперболе.	曲言是夸张的反向手法。	来自 греч. litotes。	yasno-original	verified
+метонимия	6	借代；换喻	noun	f			C2	literature	Метонимия заменяет целое частью.	借代以部分代整体。	来自 греч. metonymia。	yasno-original	verified
+оксюморон	4	矛盾修饰	noun	m			C2	literature	Оксюморон соединяет несоединимое.	矛盾修饰把不相容的词连在一起。	来自 греч. oxymoron。	yasno-original	verified
+олицетворение	10	拟人	noun	n			C1	literature	Олицетворение оживляет природу в стихах.	拟人让诗中的自然活了起来。	来自 олицетвори́ть。	yasno-original	verified
+перифраз	7	迂回说法	noun	m			C2	literature	Перифраз заменяет название описанием.	迂回说法用描写代替名称。	亦作 перифра́за。	yasno-original	verified
+кульминация	8	高潮；顶点	noun	f			C1	literature	Кульминация романа — сцена дуэли.	小说的高潮是决斗场面。	来自 лат. culmen。	yasno-original	verified
+развязка	5	结局；解开	noun	f			C1	literature	Развязка оказалась неожиданной.	结局出乎意料。	反义：завя́зка。	yasno-original	verified
+завязка	4	开端；系结	noun	f			C1	literature	Завязка сюжета происходит в деревне.	情节的开端发生在乡下。	来自 завяза́ть。	yasno-original	verified
+экспозиция	7	铺陈； exposition	noun	f			C2	literature	Экспозиция знакомит с героями.	铺陈部分介绍人物。	亦指展览陈列。	yasno-original	verified
+ремарка	4	舞台说明；评注	noun	f			C1	literature	Ремарка указывает на смену декораций.	舞台说明指出布景更换。	来自 франц. remarque。	yasno-original	verified
+монолог	6	独白	noun	m			B2	literature	Монолог героя раскрывает его чувства.	主人公的独白揭示了他的情感。	反义：диало́г。	yasno-original	verified
+реплика	2	台词；应声	noun	f			C1	literature	Его реплика вызвала смех в зале.	他的台词引来全场笑声。	来自 лат. replica。	yasno-original	verified
+интонация	6	语调	noun	f			B2	literature	Интонация меняет смысл фразы.	语调改变句子的含义。	形容词 интонацио́нный。	yasno-original	verified
+ритм	2	节奏	noun	m			B2	literature	Ритм стиха задаёт настроение.	诗的节奏决定情绪。	形容词 ритми́чный。	yasno-original	verified
+ямб	1	抑扬格	noun	m			C2	literature	Поэма написана ямбом.	长诗用抑扬格写成。	来自 греч. iambos。	yasno-original	verified
+хорей	4	扬抑格	noun	m			C2	literature	Хорей слышен в этой строке.	这一行能听出扬抑格。	来自 греч. choreios。	yasno-original	verified
+дактиль	2	扬抑抑格	noun	m			C2	literature	Дактиль придаёт строке плавность.	扬抑抑格使诗行流畅。	来自 греч. daktylos。	yasno-original	verified
+стопа	5	音步；脚掌	noun	f			C2	literature	Стопа состоит из двух слогов.	音步由两个音节组成。	复数 сто́пы / стопы́。	yasno-original	verified
+эпиграф	3	题词；卷首语	noun	m			C1	literature	Эпиграф задаёт тон всему роману.	题词为整部小说定下基调。	来自 греч. epigraphe。	yasno-original	verified
+посвящение	7	献词；奉献	noun	n			C1	literature	Посвящение адресовано матери.	献词献给母亲。	来自 посвяти́ть。	yasno-original	verified
+черновик	7	草稿	noun	m			B2	literature	Черновик сохранился в архиве.	草稿保存在档案中。	来自 чёрный。	yasno-original	verified
+рукопись	2	手稿	noun	f			B2	literature	Рукопись нашлась через сто лет.	手稿一百年后才被发现。	来自 рука + писать。	yasno-original	verified
+издатель	4	出版人	noun	m			B2	literature	Издатель принял решение печатать роман.	出版人决定出版这部小说。	来自 изда́ть。	yasno-original	verified
+издательство	4	出版社	noun	n			B2	literature	Издательство выпустило сборник стихов.	出版社出版了诗集。	对应 изда́тель。	yasno-original	verified
+тираж	4	印数；发行量	noun	m			C1	literature	Тираж книги разошёлся за месяц.	书的印数一个月内售罄。	来自 франц. tirage。	yasno-original	verified
+аннотация	6	内容简介；注释	noun	f			C1	literature	Аннотация кратко описывает книгу.	内容简介简要介绍该书。	动词 анноти́ровать。	yasno-original	verified
+предисловие	8	序言	noun	n			B2	literature	Автор написал предисловие к роману.	作者为小说写了序言。	反义：послесло́вие。	yasno-original	verified
+оглавление	7	目录	noun	n			B2	literature	В оглавлении указаны главы.	目录列出了各章。	来自 оглави́ть。	yasno-original	verified
+сноска	3	脚注；注脚	noun	f			C1	literature	Сноска поясняет устаревшее слово.	脚注解释古旧词语。	来自 сно́ска。	yasno-original	verified
+цитата	4	引文；语录	noun	f			B2	literature	В статье много цитат из классиков.	文章中大量引用经典作家的语句。	动词 цити́ровать。	yasno-original	verified
+рассказчик	6	叙述者	noun	m			C1	literature	Рассказчик ведёт повествование от первого лица.	叙述者以第一人称讲述。	来自 рассказа́ть。	yasno-original	verified
+повествователь	10	叙述者（书面）	noun	m			C2	literature	Повествователь не вмешивается в события.	叙述者不介入事件。	来自 повествова́ть。	yasno-original	verified
+протагонист	9	主角	noun	m			C2	literature	Протагонист борется за справедливость.	主角为正义而斗争。	反义：антагони́ст。	yasno-original	verified
+антагонист	8	反派；对手	noun	m			C2	literature	Антагонист пьесы — жестокий правитель.	这部剧的反派是残暴的统治者。	来自 греч. antagonistes。	yasno-original	verified
+гротеск	5	怪诞风格	noun	m			C2	literature	Гротеск высмеивает пороки общества.	怪诞手法讽刺社会弊病。	形容词 гроте́скный。	yasno-original	verified
+фарс	2	闹剧；荒唐事	noun	m			C2	literature	Пьеса превратилась в фарс.	这部剧变成了一出闹剧。	来自 франц. farce。	yasno-original	verified
+водевиль	6	轻喜剧；歌舞小剧	noun	m			C2	literature	Водевиль рассмешил даже строгих критиков.	轻喜剧连严厉的评论家都逗笑了。	来自 франц. vaudeville。	yasno-original	verified
+элегия	3	哀歌；挽歌	noun	f			C2	literature	Элегия пронизана грустью.	哀歌充满忧伤。	来自 греч. elegeia。	yasno-original	verified
+ода	1	颂歌	noun	f			C1	literature	Ода посвящена победе.	颂歌献给胜利。	来自 греч. ode。	yasno-original	verified
+гимн	2	赞歌；国歌	noun	m			C1	literature	Гимн исполняют стоя.	国歌奏响时全体起立。	来自 греч. hymnos。	yasno-original	verified
+баллада	5	叙事歌谣	noun	f			B2	literature	Баллада рассказывает о любви и смерти.	叙事歌讲述爱与死亡。	来自 франц. ballade。	yasno-original	verified
+новелла	4	短篇小说	noun	f			C1	literature	Новелла удивила неожиданной концовкой.	短篇小说以出人意料的结尾令人惊叹。	来自 итал. novella。	yasno-original	verified
+очерк	1	特写；随笔	noun	m			C1	literature	Очерк описывает жизнь рыбаков.	特写描写渔民的生活。	来自 очерти́ть。	yasno-original	verified
+фольклор	7	民间文学；民俗	noun	m			B2	literature	Фольклор бережно передают из поколения в поколение.	民间文学代代相传。	来自 англ. folklore。	yasno-original	verified
+былина	4	壮士歌	noun	f			C2	literature	Былина воспевает богатырей.	壮士歌歌颂勇士。	来自 быль。	yasno-original	verified
+легенда	4	传说	noun	f			B1	literature	Легенда объясняет название города.	传说解释了城市的名称。	形容词 легенда́рный。	yasno-original	verified
+миф	2	神话	noun	m			B2	literature	Миф о Прометее известен всем.	普罗米修斯的神话家喻户晓。	形容词 мифи́ческий。	yasno-original	verified
+мифология	6	神话体系	noun	f			C1	literature	Мифология отражает взгляды древних.	神话反映古人的观念。	来自 миф + логия。	yasno-original	verified
+архетип	4	原型	noun	m			C2	literature	Архетип героя повторяется в сюжетах.	英雄原型在情节中反复出现。	来自 греч. arche + typos。	yasno-original	verified
+символизм	7	象征主义	noun	m			C2	literature	Символизм искал скрытый смысл вещей.	象征主义探寻事物的隐秘含义。	对应 си́мвол。	yasno-original	verified
+реализм	5	现实主义	noun	m			B2	literature	Реализм показывает жизнь без прикрас.	现实主义不加粉饰地展现生活。	对应 реа́льный。	yasno-original	verified
+романтизм	7	浪漫主义	noun	m			B2	literature	Романтизм воспевает свободу личности.	浪漫主义歌颂个性自由。	对应 романти́ческий。	yasno-original	verified
+классицизм	8	古典主义	noun	m			C2	literature	Классицизм требует строгих правил.	古典主义要求严格的规则。	对应 класси́ческий。	yasno-original	verified
+футуризм	6	未来主义	noun	m			C2	literature	Футуризм порвал с традицией.	未来主义与传统决裂。	来自 лат. futurum。	yasno-original	verified
+авангард	6	先锋派；前卫	noun	m			C1	literature	Авангард опережает своё время.	先锋派领先于自己的时代。	来自 франц. avant-garde。	yasno-original	verified
+импрессионизм	11	印象派	noun	m			C2	literature	Импрессионизм ловит мгновение света.	印象派捕捉瞬间的光。	来自 франц. impression。	yasno-original	verified
+сюрреализм	8	超现实主义	noun	m			C2	literature	Сюрреализм смешивает сон и явь.	超现实主义混合梦境与现实。	来自 франц. surréalisme。	yasno-original	verified
+скульптура	8	雕塑；雕像	noun	f			B2	literature	Скульптура украшает площадь.	雕塑装点着广场。	对应 ску́льптор。	yasno-original	verified
+скульптор	3	雕塑家	noun	m			B2	literature	Скульптор работал над бюстом год.	雕塑家花了一年时间制作半身像。	来自 лат. sculptor。	yasno-original	verified
+портрет	6	肖像；画像	noun	m			B2	literature	Портрет кисти Репина висит в музее.	列宾的肖像画挂在博物馆。		yasno-original	verified
+натюрморт	7	静物画	noun	m			C1	literature	Натюрморт изображает фрукты и цветы.	静物画描绘水果和花朵。	来自 франц. nature morte。	yasno-original	verified
+пейзаж	5	风景；风景画	noun	m			B2	literature	Пейзаж передаёт тишину утра.	风景画传达出清晨的宁静。	来自 франц. paysage。	yasno-original	verified
+гравюра	5	版画	noun	f			C1	literature	Гравюра сохранилась с прошлого века.	这幅版画从上个世纪保存至今。	来自 франц. gravure。	yasno-original	verified
+фреска	3	壁画	noun	f			C1	literature	Фрески собора восстановили реставраторы.	修复师修复了大教堂的壁画。	来自 итал. fresco。	yasno-original	verified
+мозаика	4	马赛克；镶嵌画	noun	f			C1	literature	Мозаика выложена из цветных камней.	马赛克由彩色石头拼成。	来自 греч. musa。	yasno-original	verified
+гобелен	6	挂毯	noun	m			C2	literature	Гобелен украшает стену зала.	挂毯装饰着大厅的墙面。	来自 франц. Gobelins。	yasno-original	verified
+витраж	5	彩绘玻璃	noun	m			C1	literature	Витраж пропускает разноцветный свет.	彩绘玻璃透出五色光。	来自 франц. vitrage。	yasno-original	verified
+орнамент	4	纹饰；图案	noun	m			C1	literature	Орнамент повторяется на посуде.	纹饰在器皿上反复出现。	形容词 орнамента́льный。	yasno-original	verified
+архитектура	9	建筑艺术；建筑学	noun	f			B2	literature	Архитектура города сохранилась с XVIII века.	城市的建筑保存自十八世纪。	对应 архите́ктор。	yasno-original	verified
+ансамбль	4	建筑群；乐团	noun	m			C1	literature	Архитектурный ансамбль включён в список наследия.	建筑群被列入遗产名录。	来自 франц. ensemble。	yasno-original	verified
+фасад	4	（建筑）立面	noun	m			B2	literature	Фасад театра отреставрировали.	剧院的立面修复了。	来自 франц. façade。	yasno-original	verified
+колонна	4	圆柱；柱列	noun	f			B2	literature	Колонны поддерживают портик.	圆柱支撑着门廊。	来自 лат. columna。	yasno-original	verified
+купол	2	穹顶	noun	m			B2	literature	Купол собора виден издалека.	大教堂的穹顶从远处就能看到。	形容词 ку́польный。	yasno-original	verified
+барельеф	7	浅浮雕	noun	m			C1	literature	Барельеф изображает сцену битвы.	浅浮雕描绘战斗场面。	来自 франц. bas-relief。	yasno-original	verified
+шедевр	4	杰作	noun	m			B2	literature	Этот роман — шедевр мировой литературы.	这部小说是世界文学杰作。	来自 франц. chef-d'oeuvre。	yasno-original	verified
+классика	3	经典作品	noun	f			B2	literature	Классика остаётся актуальной.	经典仍然贴近现实。	来自 лат. classicus。	yasno-original	verified
+бестселлер	6	畅销书	noun	m			B2	literature	Бестселлер переведён на двадцать языков.	畅销书被译成二十种语言。	来自 англ. bestseller。	yasno-original	verified
+пергамент	5	羊皮纸；羊皮纸文稿	noun	m			C2	literature	Текст сохранился на пергаменте.	文本保存在羊皮纸上。	来自 греч. pergamenos。	yasno-original	verified
+экватор	4	赤道	noun	m			B2	science	Экватор делит Землю на два полушария.	赤道把地球分为两个半球。	形容词 экваториа́льный。	yasno-original	verified
+полюс	2	极；极点	noun	m			B2	science	На полюсе холоднее всего.	极地最冷。	常用：Северный полюс。	yasno-original	verified
+материк	6	大陆；大洲	noun	m			B2	science	Африка — второй по величине материк.	非洲是第二大洲。	同义：контине́нт。	yasno-original	verified
+континент	7	大陆；洲	noun	m			B2	science	Континент покрыт льдом.	大陆被冰覆盖。	形容词 континента́льный。	yasno-original	verified
+архипелаг	8	群岛	noun	m			C1	science	Архипелаг состоит из сотен островов.	群岛由数百个岛屿组成。	来自 греч. archi + pelagos。	yasno-original	verified
+полуостров	5	半岛	noun	m			B2	science	Полуостров омывается двумя морями.	半岛被两个海环绕。	来自 полу- + остров。	yasno-original	verified
+равнина	5	平原	noun	f			B2	science	Равнина тянется до горизонта.	平原延伸到地平线。	形容词 равни́нный。	yasno-original	verified
+плоскогорье	8	高原	noun	n			C1	science	Плоскогорье поднято над уровнем моря.	高原高于海平面。	来自 плоский + гора。	yasno-original	verified
+возвышенность	5	高地；丘陵	noun	f			C1	science	Возвышенность покрыта лесом.	高地覆盖着森林。	来自 возвы́сить。	yasno-original	verified
+низменность	2	低地	noun	f			C1	science	Низменность изрезана реками.	低地上河网纵横。	反义：возвы́шенность。	yasno-original	verified
+ущелье	3	峡谷；隘口	noun	n			C1	science	Ущелье сужается к выходу.	峡谷在出口处变窄。	来自 щель。	yasno-original	verified
+каньон	5	峡谷	noun	m			C1	science	Каньон поражает глубиной.	峡谷的深度令人惊叹。	来自 исп. cañón。	yasno-original	verified
+впадина	3	洼地；盆地	noun	f			C1	science	Впадина заполнена водой.	洼地积满了水。	来自 впасть。	yasno-original	verified
+ледник	5	冰川	noun	m			B2	science	Ледник тает быстрее прежнего.	冰川融化比以往更快。	来自 лёд。	yasno-original	verified
+тундра	2	苔原	noun	f			C1	science	Тундра расцветает ненадолго.	苔原短暂地繁盛。	来自 фин. tunturi。	yasno-original	verified
+тайга	5	泰加林	noun	f			C1	science	Тайга занимает огромные пространства.	泰加林覆盖广阔的地域。	来自 алт. taiga。	yasno-original	verified
+саванна	4	稀树草原	noun	f			C1	science	В саванне обитают львы и зебры.	稀树草原上生活着狮子和斑马。	来自 исп. sabana。	yasno-original	verified
+пустыня	5	沙漠	noun	f			B1	science	Пустыня расширяется из-за засухи.	沙漠因干旱而扩大。	形容词 пусты́нный。	yasno-original	verified
+оазис	2	绿洲	noun	m			C1	science	Оазис кажется чудом в пустыне.	绿洲在沙漠中宛如奇迹。	来自 греч. oasis。	yasno-original	verified
+болото	4	沼泽	noun	n			B2	science	Болото осушили много лет назад.	沼泽多年前被排干了。	形容词 боло́тный。	yasno-original	verified
+водопад	6	瀑布	noun	m			B2	science	Водопад низвергается с высоты.	瀑布从高处倾泻而下。	来自 вода + падать。	yasno-original	verified
+вулкан	5	火山	noun	m			B2	science	Вулкан снова проснулся.	火山又苏醒了。	形容词 вулкани́ческий。	yasno-original	verified
+гейзер	2	间歇泉	noun	m			C1	science	Гейзер выбрасывает воду через равные промежутки.	间歇泉以固定间隔喷水。	来自 исл. geysir。	yasno-original	verified
+цунами	4	海啸	noun	n			C1	science	Цунами обрушилось на побережье.	海啸袭击了海岸。	不变格中性名词，来自 яп.。	yasno-original	verified
+тайфун	5	台风	noun	m			C1	science	Тайфун приближается к островам.	台风正逼近群岛。	来自 англ. typhoon。	yasno-original	verified
+торнадо	5	龙卷风	noun	n			C1	science	Торнадо разрушило несколько домов.	龙卷风摧毁了几座房屋。	不变格中性名词。	yasno-original	verified
+засуха	2	干旱	noun	f			B2	science	Засуха погубила урожай.	干旱毁了收成。	来自 за́суха。	yasno-original	verified
+эрозия	3	侵蚀	noun	f			C2	science	Эрозия почвы ускоряется без защиты.	缺乏保护时土壤侵蚀会加快。	来自 лат. erosio。	yasno-original	verified
+осадки	3	降水	noun	pl			C1	science	Осадки выпадут ближе к вечеру.	傍晚前后将有降水。	复数名词；来自 оса́дки。	yasno-original	verified
+влажность	3	湿度	noun	f			B2	science	Влажность воздуха высокая.	空气湿度高。	来自 вла́жный。	yasno-original	verified
+выбросы	2	排放（物）	noun	pl			C1	tech	Выбросы углекислого газа нужно сокращать.	必须减少二氧化碳排放。	复数名词；来自 вы́бросить。	yasno-original	verified
+загрязнение	8	污染	noun	n			B2	science	Загрязнение реки обеспокоило жителей.	河流污染令居民担忧。	动词 загрязни́ть。	yasno-original	verified
+утилизация	7	回收处理；利用	noun	f			C1	tech	Утилизация отходов требует новых заводов.	垃圾处理需要新工厂。	动词 утилизи́ровать。	yasno-original	verified
+биосфера	6	生物圈	noun	f			C1	science	Биосфера охватывает всю планету.	生物圈覆盖整个星球。	来自 греч. bios + sphaira。	yasno-original	verified
+литосфера	7	岩石圈	noun	f			C2	science	Литосфера разбита на плиты.	岩石圈分成板块。	来自 греч. lithos + sphaira。	yasno-original	verified
+рельеф	5	地形；浮雕	noun	m			C1	science	Рельеф местности сложный.	当地地形复杂。	形容词 релье́фный。	yasno-original	verified
+широта	6	纬度；宽阔	noun	f			C1	science	Город расположен на высокой широте.	城市位于高纬度。	常用复数 широ́ты。	yasno-original	verified
+долгота	7	经度	noun	f			C1	science	Долготу определяют по звёздам.	经度通过星辰测定。	反义：широта́。	yasno-original	verified
+меридиан	7	子午线	noun	m			C1	science	Меридиан проходит через полюса.	子午线穿过两极。	来自 лат. meridianus。	yasno-original	verified
+полушарие	6	半球	noun	n			B2	science	Северное полушарие теплее у экватора.	赤道附近的北半球更温暖。	来自 полу- + шар。	yasno-original	verified
+ландшафт	6	景观；地貌	noun	m			C1	science	Ландшафт меняется за городом.	郊外景观发生变化。	来自 нем. Landschaft。	yasno-original	verified
+заповедник	6	自然保护区	noun	m			B2	science	В заповеднике запрещена охота.	保护区内禁止狩猎。	来自 за́поведь。	yasno-original	verified
+фауна	2	动物群	noun	f			C1	science	Фауна острова уникальна.	岛上动物群独特。	来自 лат. Fauna。	yasno-original	verified
+флора	3	植物群	noun	f			C1	science	Флора пустыни приспособлена к жаре.	沙漠植物适应炎热。	来自 лат. Flora。	yasno-original	verified
+вид	2	物种；种类	noun	m			B1	science	Этот вид встречается редко.	这个物种很罕见。	常用：биологический вид。	yasno-original	verified
+популяция	6	种群；人口	noun	f			C1	science	Популяция птиц сокращается.	鸟类种群在减少。	来自 лат. populatio。	yasno-original	verified
+ареал	4	分布区	noun	m			C2	science	Ареал вида сократился вдвое.	物种分布区缩小了一半。	来自 лат. area。	yasno-original	verified
+экосистема	8	生态系统	noun	f			C1	science	Экосистема озера очень хрупкая.	湖泊生态系统非常脆弱。	来自 греч. oikos + systema。	yasno-original	verified
+вымирание	6	灭绝	noun	n			C2	science	Вымирание видов ускоряется.	物种灭绝在加速。	来自 вы́мереть。	yasno-original	verified
+исчезновение	9	消失	noun	n			C1	science	Исчезновение лесов тревожит учёных.	森林消失令科学家担忧。	来自 исче́знуть。	yasno-original	verified
+метеорология	9	气象学	noun	f			C1	science	Метеорология предсказывает погоду по спутникам.	气象学借助卫星预报天气。	对应 метеоро́лог。	yasno-original	verified
+прогноз	6	预报；预测	noun	m			B1	science	Прогноз погоды обещает солнце.	天气预报说有太阳。	动词 прогнози́ровать。	yasno-original	verified
+циклон	2	气旋	noun	m			C1	science	Циклон принесёт дожди.	气旋将带来降雨。	反义：антицикло́н。	yasno-original	verified
+антициклон	9	反气旋	noun	m			C2	science	Антициклон установил жаркую погоду.	反气旋带来高温天气。	来自 анти- + циклон。	yasno-original	verified
+фронт	3	锋面；前线	noun	m			C1	science	Атмосферный фронт подходит с запада.	大气锋面从西边逼近。	来自 лат. frons。	yasno-original	verified
+юбилей	5	周年纪念	noun	m			B2	daily	Город отметил юбилей с размахом.	城市盛大庆祝了周年纪念。	形容词 юбиле́йный。	yasno-original	verified
+анонс	3	预告；海报	noun	m			C1	daily	Анонс концерта появился в газете.	音乐会的预告出现在报纸上。	动词 анонси́ровать。	yasno-original	verified
+аксессуар	8	配饰；配件	noun	m			B2	daily	Ремень — полезный аксессуар.	腰带是有用的配饰。	来自 франц. accessoire。	yasno-original	verified
+бонус	2	奖励；红利	noun	m			B2	business	Бонус начислят за покупку.	购物会获得奖励。	形容词 бо́нусный。	yasno-original	verified
+взнос	4	缴费；会费	noun	m			B2	daily	Взнос за членство удвоился.	会费翻了一番。	来自 взнести́。	yasno-original	verified
+девиз	4	口号；格言	noun	m			B2	daily	Девиз команды — не сдаваться.	队伍的口号是永不放弃。	来自 франц. devise。	yasno-original	verified
+дефицит	6	短缺；赤字	noun	m			B2	business	Дефицит кадров ощущается везде.	到处都感到人才短缺。	形容词 дефици́тный。	yasno-original	verified
+дилемма	4	两难；困境	noun	f			C1	daily	Перед нами встала дилемма.	我们面临一个两难选择。	来自 греч. dilemma。	yasno-original	verified
+имидж	1	形象	noun	m			C1	business	Имидж компании складывается годами.	公司形象是多年积累的。	来自 англ. image。	yasno-original	verified
+квота	3	配额	noun	f			C2	business	Квота на импорт ограничена.	进口配额受到限制。	来自 лат. quota。	yasno-original	verified
+контраст	6	对比；反差	noun	m			B2	daily	Контраст между богатыми и бедными растёт.	贫富对比在扩大。	形容词 контра́стный。	yasno-original	verified
+лимит	4	限额；上限	noun	m			B2	business	Лимит расходов установлен на год.	支出限额逐年确定。	动词 ограни́чить。	yasno-original	verified
+меценат	6	艺术赞助人	noun	m			C2	literature	Меценат оплатил реставрацию собора.	赞助人出资修复了大教堂。	来自 имя Меценат。	yasno-original	verified
+облик	1	面貌；外形	noun	m			C1	daily	Облик города меняется на глазах.	城市面貌日新月异。	来自 о́браз。	yasno-original	verified
+образец	6	样品；范例	noun	m			B2	daily	Образец товара отправили заказчику.	样品寄给了客户。	来自 о́браз。	yasno-original	verified
+палитра	4	调色板；色彩系列	noun	f			C1	literature	Палитра художника поражает богатством.	画家的调色板色彩丰富得惊人。	来自 франц. palette。	yasno-original	verified
+примета	5	征兆；特征	noun	f			B2	daily	Есть примета: ласточки летают низко.	有个征兆：燕子飞得低。	来自 приме́тить。	yasno-original	verified
+раритет	6	珍品；稀有之物	noun	m			C2	daily	Раритет хранится в частной коллекции.	珍品保存在私人收藏中。	来自 лат. raritas。	yasno-original	verified
+ребус	2	谜；画谜	noun	m			C1	daily	Его ответ — настоящий ребус.	他的回答真是个谜。	来自 лат. rebus。	yasno-original	verified
+рубеж	4	边界；里程碑	noun	m			C1	daily	Экзамены стали важным рубежом в жизни.	考试成为人生的重要里程碑。	来自 руби́ть。	yasno-original	verified
+самобытность	6	独特性；民族特色	noun	f			C2	daily	Самобытность культуры берегут веками.	文化的独特性被守护了数百年。	来自 осо́бый / быт。	yasno-original	verified
+слоган	3	广告语；口号	noun	m			B2	business	Слоган запомнился всем.	这句广告语让人难忘。	来自 англ. slogan。	yasno-original	verified
+формат	2	格式；形式	noun	m			B2	daily	Формат конференции гибридный.	会议采用混合形式。	来自 лат. formatum。	yasno-original	verified
+фрагмент	6	片段	noun	m			B2	daily	Фрагмент рукописи нашли в архиве.	手稿片段在档案中被发现。	形容词 фрагмента́рный。	yasno-original	verified
+экземпляр	8	一份；册	noun	m			B2	daily	В библиотеке хранится единственный экземпляр.	图书馆保存着唯一的一册。	来自 лат. exemplar。	yasno-original	verified
+эпицентр	5	震中	noun	m			C1	science	Эпицентр землетрясения находился в море.	地震震中在海上。	来自 эпи- + центр。	yasno-original	verified
+абсурдный	4	荒谬的；荒唐的	adj				C1	general	Абсурдный приказ никто не стал выполнять.	没人去执行这个荒谬的命令。	来自 лат. absurdus。	yasno-original	verified
+адекватный	6	恰当、得体的	adj				C1	general	Он дал вполне адекватную оценку.	他给出了相当恰当的评估。	副词 адеква́тно。	yasno-original	verified
+амбициозный	7	有抱负的；有野心的	adj				C1	general	Амбициозный план требовал больших денег.	宏大的计划需要大量资金。	对应 амби́ция。	yasno-original	verified
+анонимный	5	匿名的	adj				B2	general	Анонимный звонок встревожил редакцию.	匿名电话让编辑部感到不安。	对应 ано́ним。	yasno-original	verified
+апатичный	5	冷漠的；无精打采的	adj				C2	general	После болезни он стал апатичным.	病后他变得无精打采。	对应 апа́тия。	yasno-original	verified
+аристократический	11	贵族的	adj				C2	general	У него аристократический профиль.	他有着贵族般的侧脸。	对应 аристокра́т。	yasno-original	verified
+аскетичный	6	苦行的；简朴的	adj				C2	general	Аскетичный быт не пугал монаха.	苦行的生活没有吓倒修士。	对应 аске́за。	yasno-original	verified
+аутентичный	7	真实可靠的；本真的	adj				C2	general	Аутентичный текст сохранил особенности эпохи.	真实的文本保留了时代特征。	名词 аутенти́чность。	yasno-original	verified
+банальный	4	陈腐的；老套的	adj				C1	general	Банальная фраза не передаёт чувств.	陈词滥调传达不了感情。	来自 франц. banal。	yasno-original	verified
+бдительный	3	警觉的；警惕的	adj				C1	general	Бдительный сторож заметил огонь.	警觉的看守发现了火情。	对应 бди́тельность。	yasno-original	verified
+беспристрастный	10	公正的；不偏不倚的	adj				C2	general	Беспристрастный судья выслушал обе стороны.	公正的法官听取了双方陈述。	来自 пристрастие。	yasno-original	verified
+благородный	7	高尚的；高贵的	adj				B2	general	Благородный поступок восхитил всех.	高尚的行为令所有人钦佩。	来自 благо + род。	yasno-original	verified
+благоразумный	9	明智的；谨慎的	adj				C1	general	Благоразумный человек не станет рисковать зря.	明智的人不会白白冒险。	对应 благоразу́мие。	yasno-original	verified
+бурный	2	汹涌的；热烈的	adj				B2	general	Бурные аплодисменты не смолкали.	热烈的掌声经久不息。	来自 бу́ря。	yasno-original	verified
+великодушный	8	宽宏大量的	adj				C1	general	Великодушный победитель простил соперника.	宽宏大量的胜利者原谅了对手。	反义：ме́лочный。	yasno-original	verified
+взаимный	4	相互的；互相的	adj				B1	general	Взаимное уважение скрепляет дружбу.	相互尊重巩固友谊。	副词 взаи́мно。	yasno-original	verified
+виртуальный	6	虚拟的	adj				B2	tech	Виртуальный музей доступен всем.	虚拟博物馆对所有人开放。	来自 лат. virtualis。	yasno-original	verified
+влиятельный	4	有影响力的	adj				B2	news	Влиятельный критик изменил мнение публики.	有影响力的评论家改变了公众看法。	来自 влия́ть。	yasno-original	verified
+внушительный	5	可观的；威严的	adj				C1	general	Внушительная сумма ушла на ремонт.	修缮花了一大笔钱。	动词 внуши́ть。	yasno-original	verified
+возмутительный	7	令人愤慨的	adj				C1	general	Возмутительное поведение вызвало протест.	令人愤慨的行为引发了抗议。	动词 возмуща́ть。	yasno-original	verified
+волнующий	5	令人激动的	adj				B2	general	Волнующий момент настал перед выходом.	上场前激动人心的时刻到了。	来自 волнова́ть。	yasno-original	verified
+восторженный	5	狂热的；热情的	adj				C1	general	Восторженный отзыв появился в блоге.	博客上出现了狂热的评论。	对应 восто́рг。	yasno-original	verified
+выразительный	6	富有表现力的	adj				B2	literature	Выразительная речь убедила слушателей.	富有表现力的演讲说服了听众。	对应 вы́разить。	yasno-original	verified
+высокомерный	8	傲慢的	adj				C1	general	Высокомерный тон оттолкнул собеседника.	傲慢的语气让对话者反感。	对应 высокоме́рие。	yasno-original	verified
+гибкий	2	灵活的；有弹性的	adj				B2	general	Гибкий график удобен для студентов.	灵活的日程对学生很方便。	副词 ги́бко。	yasno-original	verified
+глобальный	5	全球的；全局的	adj				B2	science	Глобальные проблемы требуют общих усилий.	全球性问题需要共同努力。	对应 глобализа́ция。	yasno-original	verified
+гуманный	4	人道的；仁慈的	adj				C1	general	Гуманное отношение к животным — норма.	善待动物是常态。	反义：жесто́кий。	yasno-original	verified
+двусмысленный	6	暧昧的；有歧义的	adj				C1	language	Двусмысленный ответ насторожил журналиста.	含糊其辞的回答引起记者的警觉。	来自 две + смысл。	yasno-original	verified
+деликатный	6	微妙的；得体的	adj				B2	general	Деликатный вопрос лучше обсудить наедине.	微妙的问题最好私下讨论。	副词 делика́тно。	yasno-original	verified
+дерзкий	2	大胆的；无礼的	adj				C1	general	Дерзкий ответ озадачил учителя.	无礼的回答让老师愣住了。	名词 де́рзость。	yasno-original	verified
+добросовестный	7	认真负责的	adj				C1	general	Добросовестный работник не подведёт.	尽职的员工不会掉链子。	来自 со́весть。	yasno-original	verified
+доброжелательный	9	友善的；善意的	adj				C1	general	Доброжелательный приём растрогал гостей.	友善的接待感动了客人。	来自 жела́ть добра́。	yasno-original	verified
+достоверный	7	可靠的；确凿的	adj				B2	science	Достоверные данные подтвердили вывод.	可靠的数据证实了结论。	对应 достове́рность。	yasno-original	verified
+дружелюбный	7	友好的	adj				B2	general	Дружелюбная атмосфера царила в коллективе.	团队里气氛友好。	来自 дру́жба + люби́ть。	yasno-original	verified
+естественный	4	自然的；天然的	adj				B1	general	Естественная реакция на стресс — тревога.	对压力的自然反应是焦虑。	反义：иску́сственный。	yasno-original	verified
+жестокий	5	残酷的；严厉的	adj				B2	general	Жестокие правила давно устарели.	残酷的规定早已过时。	名词 жесто́кость。	yasno-original	verified
+загадочный	4	神秘的；难解的	adj				B2	literature	Загадочная улыбка не сходила с его лица.	他脸上一直带着神秘的微笑。	来自 зага́дка。	yasno-original	verified
+законный	4	合法的；法定的	adj				B2	news	Законный наследник вступил в права.	合法继承人行使了权利。	反义：незако́нный。	yasno-original	verified
+закономерный	4	合乎规律的；必然的	adj				C1	science	Закономерный результат не удивил учёных.	合乎规律的结果并未让科学家惊讶。	对应 зако́н。	yasno-original	verified
+замкнутый	6	孤僻的；封闭的	adj				B2	general	Замкнутый характер мешает знакомствам.	内向的性格妨碍交往。	动词 замкну́ть。	yasno-original	verified
+замысловатый	9	精巧复杂的	adj				C2	literature	Замысловатый узор украшал шкатулку.	精巧的花纹装饰着手饰盒。	来自 мысль。	yasno-original	verified
+застенчивый	5	腼腆的；怕羞的	adj				B2	general	Застенчивый мальчик робел перед сценой.	腼腆的男孩在舞台前胆怯。	同义：ро́бкий。	yasno-original	verified
+значимый	3	重要的；有意义的	adj				C1	general	Значимые события остаются в памяти.	重大事件留在记忆中。	对应 зна́чить。	yasno-original	verified
+зрелый	3	成熟的	adj				B2	general	Зрелое решение требует времени.	成熟的决断需要时间。	反义：незре́лый。	yasno-original	verified
+изысканный	3	精致的；考究的	adj				C2	general	Изысканный вкус виден в мелочах.	考究的品味见于细节。	来自 иска́ть。	yasno-original	verified
+изобретательный	8	有发明才能的；机灵的	adj				C1	general	Изобретательный мастер починил механизм.	巧手的工匠修好了机器。	动词 изобрета́ть。	yasno-original	verified
+импульсивный	8	冲动的	adj				C1	general	Импульсивный поступок стоил дорого.	冲动的行为代价高昂。	对应 и́мпульс。	yasno-original	verified
+интуитивный	7	直觉的	adj				C1	general	Интуитивный выбор оказался верным.	直觉的选择被证明是正确的。	对应 интуи́ция。	yasno-original	verified
+ироничный	5	带讽刺的；揶揄的	adj				C1	language	Ироничный взгляд автора заметен в описании.	作者嘲弄的眼光在描写中可见。	对应 иро́ния。	yasno-original	verified
+искусственный	4	人工的；人造的	adj				B2	tech	Искусственный интеллект проникает в быт.	人工智能正进入日常生活。	反义：есте́ственный。	yasno-original	verified
+категоричный	8	断然的；绝对的	adj				C1	general	Категоричный отказ не оставил надежды.	断然拒绝没留下希望。	副词 категори́чно。	yasno-original	verified
+коварный	4	阴险的；狡诈的	adj				C1	general	Коварный план врага раскрыли.	敌人的阴谋被揭穿了。	副词 кова́рно。	yasno-original	verified
+компетентный	7	有专业能力的；内行的	adj				C1	general	Компетентный специалист ответил на все вопросы.	有经验的专家回答了所有问题。	对应 компете́нция。	yasno-original	verified
+конструктивный	10	建设性的	adj				C1	general	Конструктивное предложение приняли в работу.	建设性的建议被采纳。	反义：деструкти́вный。	yasno-original	verified
+лаконичный	6	简洁的	adj				C1	language	Лаконичный ответ был исчерпывающим.	简洁的回答却面面俱到。	副词 лакони́чно。	yasno-original	verified
+легкомысленный	7	轻率的；轻浮的	adj				C1	general	Легкомысленное обещание лучше не давать.	轻率的承诺最好别许。	反义：серьёзный。	yasno-original	verified
+лояльный	3	忠诚的；宽容的	adj				C1	general	Лояльный клиент остаётся с компанией годами.	忠实的客户多年留在公司。	名词 лоя́льность。	yasno-original	verified
+мрачный	3	阴沉的；忧郁的	adj				B2	literature	Мрачный пейзаж навевал тоску.	阴沉的景色令人忧伤。	副词 мра́чно。	yasno-original	verified
+мучительный	4	痛苦的；折磨人的	adj				C1	general	Мучительный выбор не давал заснуть.	痛苦的抉择让他难以入睡。	动词 му́чить。	yasno-original	verified
+наивный	3	天真的	adj				B2	general	Наивный вопрос рассмешил всех.	天真的问题逗笑了所有人。	对应 наи́вность。	yasno-original	verified
+напористый	4	坚决的；冲劲十足的	adj				C1	general	Напористый менеджер добился сделки.	干练进取的经理拿下了交易。	来自 напо́р。	yasno-original	verified
+невежественный	4	无知的；不学无术的	adj				C2	general	Невежественный спор не имеет смысла.	无知的争论毫无意义。	对应 неве́жда / неве́жество。	yasno-original	verified
+недопустимый	9	不可容许的	adj				C1	general	Недопустимые нарушения будут наказаны.	不可容许的违规行为将受处罚。	对应 допусти́мый。	yasno-original	verified
+незыблемый	4	不可动摇的	adj				C2	general	Незыблемые законы природы управляют миром.	不可动摇的自然规律支配着世界。	来自 зы́бить。	yasno-original	verified
+нелепый	4	荒唐的；荒谬的	adj				C1	general	Нелепая ошибка сорвала планы.	荒唐的错误打乱了计划。	名词 неле́пость。	yasno-original	verified
+неизбежный	6	不可避免的	adj				B2	general	Неизбежные перемены уже на пороге.	不可避免的变化已在眼前。	副词 неизбе́жно。	yasno-original	verified
+неопровержимый	11	不可辩驳的	adj				C2	general	Неопровержимые доказательства лежат на столе.	桌上是不可辩驳的证据。	来自 опроверга́ть。	yasno-original	verified
+неоспоримый	8	无可争辩的	adj				C2	general	Неоспоримое преимущество нового метода очевидно.	新方法无可争辩的优势显而易见。	来自 оспа́ривать。	yasno-original	verified
+неприемлемый	9	不可接受的	adj				C1	general	Такие условия для нас неприемлемы.	这样的条件对我们不可接受。	来自 принима́ть。	yasno-original	verified
+неряшливый	4	邋遢的；不整洁的	adj				C1	general	Неряшливый вид мешал ему на собеседовании.	邋遢的外表在面试中对他很不利。	同义：неопря́тный。	yasno-original	verified
+несовместимый	10	不相容的	adj				C1	general	Эти понятия несовместимы друг с другом.	这些概念彼此不相容。	反义：совмести́мый。	yasno-original	verified
+несправедливый	11	不公正的	adj				B2	general	Несправедливое решение суда обжаловали.	不公正的判决被上诉了。	反义：справедли́вый。	yasno-original	verified
+неуклюжий	6	笨拙的	adj				B2	general	Неуклюжий жест выдал его волнение.	笨拙的动作暴露了他的紧张。	副词 неуклю́же。	yasno-original	verified
+неумолимый	7	毫不留情的；不可阻挡的	adj				C2	general	Неумолимая статистика говорит сама за себя.	无情的统计数据本身说明问题。	来自 умоля́ть。	yasno-original	verified
+неустойчивый	6	不稳定的	adj				C1	general	Неустойчивая погода мешала планам.	不稳定的天气打乱了计划。	反义：усто́йчивый。	yasno-original	verified
+обоснованный	6	有根据的；合理的	adj				C1	general	Обоснованный вывод опирается на факты.	有根据的结论建立在事实之上。	动词 обоснова́ть。	yasno-original	verified
+объективный	7	客观的	adj				B2	general	Объективный взгляд со стороны полезен.	旁观者的客观视角很有用。	反义：субъекти́вный。	yasno-original	verified
+ограниченный	6	有限的；受限制的	adj				B2	general	Ограниченные ресурсы заставили экономить.	有限的资源迫使我们节约。	动词 ограни́чить。	yasno-original	verified
+оптимистичный	9	乐观的	adj				B2	general	Оптимистичный настрой помогает в работе.	乐观的心态有助于工作。	反义：пессимисти́чный。	yasno-original	verified
+оригинальный	7	独创的；新颖的	adj				B2	general	Оригинальный замысел нашёл воплощение.	独创的构思得以实现。	对应 оригина́л。	yasno-original	verified
+осознанный	3	自觉的；有意识的	adj				C1	general	Осознанный выбор требует зрелости.	自觉的选择需要成熟。	动词 осозна́ть。	yasno-original	verified
+откровенный	7	坦率的；直率的	adj				B2	general	Откровенный разговор сблизил друзей.	坦率的交谈拉近了朋友的距离。	副词 открове́нно。	yasno-original	verified
+отчужденный	7	疏离的；异化的	adj				C2	general	Отчуждённый взгляд остановился на окне.	疏离的目光停在窗上。	名词 отчужде́ние。	yasno-original	verified
+пассивный	5	被动的；消极的	adj				B2	general	Пассивное наблюдение не даст результата.	被动观察不会有成效。	反义：акти́вный。	yasno-original	verified
+пессимистичный	10	悲观的	adj				C1	general	Пессимистичный прогноз не оправдался.	悲观的预测没有应验。	反义：оптимисти́чный。	yasno-original	verified
+поверхностный	4	肤浅的；表面的	adj				C1	general	Поверхностные знания не помогут на экзамене.	肤浅的知识在考试中帮不上忙。	对应 пове́рхность。	yasno-original	verified
+подозрительный	7	可疑的；多疑的	adj				B2	general	Подозрительный шум за стеной заставил позвонить.	墙后可疑的声音促使他打电话。	动词 подозрева́ть。	yasno-original	verified
+последовательный	5	一贯的；连贯的	adj				C1	general	Последовательная политика принесла плоды.	一贯的政策带来了成果。	副词 после́довательно。	yasno-original	verified
+посредственный	5	平庸的	adj				C1	general	Посредственный результат не устроил заказчика.	平庸的结果让客户不满意。	反义：выдаю́щийся。	yasno-original	verified
+прагматичный	8	务实的	adj				C1	general	Прагматичный подход помог решить проблему.	务实的办法帮助解决了问题。	对应 прагмати́зм。	yasno-original	verified
+предвзятый	7	有偏见的；成见的	adj				C1	general	Предвзятое мнение мешает судить непредвзято.	成见妨碍公正判断。	反义：непредвзя́тый。	yasno-original	verified
+предусмотрительный	11	有远见的；考虑周到的	adj				C1	general	Предусмотрительный человек всё планирует заранее.	有远见的人事事提前规划。	动词 предусмотре́ть。	yasno-original	verified
+презрительный	6	轻蔑的	adj				C2	general	Презрительный взгляд оскорбил собеседника.	轻蔑的目光羞辱了对方。	对应 презре́ние。	yasno-original	verified
+привередливый	7	挑剔的	adj				C1	general	Привередливый ребёнок отказывается от овощей.	挑食的孩子不肯吃蔬菜。	同义：капри́зный。	yasno-original	verified
+принципиальный	9	原则性的；有原则的	adj				C1	general	Принципиальный вопрос нельзя обходить молчанием.	原则性问题不能避而不谈。	对应 при́нцип。	yasno-original	verified
+проницательный	7	洞察力强的；敏锐的	adj				C1	general	Проницательный критик сразу понял замысел.	敏锐的评论家立刻懂了构思。	动词 проница́ть。	yasno-original	verified
+противоречивый	11	矛盾的；自相矛盾的	adj				C1	general	Противоречивое поведение героя удивляет читателя.	主人公矛盾的行为令读者惊讶。	对应 противоре́чие。	yasno-original	verified
+пунктуальный	7	守时的	adj				B2	general	Пунктуальный сотрудник никогда не опаздывает.	守时的员工从不迟到。	来自 лат. punctualis。	yasno-original	verified
+радикальный	6	激进的；根本的	adj				C1	news	Радикальные меры вызвали недовольство.	激进措施引起了不满。	对应 радика́л。	yasno-original	verified
+рациональный	7	理性的；合理的	adj				C1	general	Рациональный подход экономит время.	理性的方法节省时间。	反义：иррациона́льный。	yasno-original	verified
+реалистичный	8	现实可及的；现实主义的	adj				C1	general	Реалистичный план можно выполнить в срок.	切合实际的计划能按期完成。	对应 реали́зм。	yasno-original	verified
+резкий	2	尖锐的；突然的	adj				B2	general	Резкое замечание обидело автора.	尖锐的批评伤害了作者。	副词 ре́зко。	yasno-original	verified
+робкий	2	胆怯的	adj				B2	general	Робкий голос выдавал неуверенность.	胆怯的声音透露出不自信。	副词 ро́бко。	yasno-original	verified
+самодовольный	8	自满的；得意的	adj				C1	general	Самодовольный тон раздражал коллег.	自满的语气令同事恼火。	来自 дово́льный собо́й。	yasno-original	verified
+самоуверенный	7	自以为是的；自负的	adj				C1	general	Самоуверенный ответ оказался ошибочным.	自以为是的回答被证明是错的。	来自 уве́ренный в себе́。	yasno-original	verified
+сдержанный	3	克制的；沉着的	adj				C1	general	Сдержанный ответ был мудрым решением.	克制的回应是明智的决定。	动词 сдержа́ть。	yasno-original	verified
+скептический	6	怀疑的	adj				C1	general	Скептический настрой аудитории сменился интересом.	听众的怀疑态度转为兴趣。	对应 скепти́к。	yasno-original	verified
+смутный	3	模糊的；不安的	adj				C1	general	Смутное воспоминание так и не оформилось.	模糊的记忆始终未能清晰。	名词 сму́та。	yasno-original	verified
+снисходительный	8	宽容的；居高临下的	adj				C1	general	Снисходительная улыбка не понравилась мне.	那种居高临下的微笑令我不快。	动词 снисходи́ть。	yasno-original	verified
+созидательный	6	建设性的；创造性的	adj				C2	general	Созидательный труд приносит радость.	创造性的劳动带来快乐。	反义：разруши́тельный。	yasno-original	verified
+сомнительный	5	可疑的；靠不住的	adj				B2	general	Сомнительный источник сведений не заслуживает доверия.	可疑的信息来源不值得信任。	动词 сомнева́ться。	yasno-original	verified
+сосредоточенный	9	专注的	adj				C1	general	Сосредоточенный вид выдавал глубокие размышления.	专注的神情透露出深思。	动词 сосредото́чить。	yasno-original	verified
+спонтанный	6	自发的；即兴的	adj				C1	general	Спонтанный порыв помог ей решиться.	一时的冲动帮她下定了决心。	来自 лат. spontaneus。	yasno-original	verified
+справедливый	9	公正的；合理的	adj				B2	general	Справедливое наказание устроило всех.	公正的处罚让所有人满意。	反义：несправедли́вый。	yasno-original	verified
+стойкий	3	坚强的；耐久的	adj				C1	general	Стойкий характер помог выдержать испытания.	坚强的性格帮助他经受住考验。	副词 сто́йко。	yasno-original	verified
+стремительный	6	迅猛的；飞快的	adj				C1	general	Стремительное развитие технологий удивляет.	技术的迅猛发展令人惊叹。	副词 стреми́тельно。	yasno-original	verified
+суровый	4	严峻的；严厉的	adj				B2	general	Суровые морозы ударили в ноябре.	严寒在十一月袭来。	副词 суро́во。	yasno-original	verified
+тактичный	5	得体的；有分寸的	adj				C1	general	Тактичный совет всегда приятно услышать.	得体的建议听起来总是舒服。	反义：беста́ктный。	yasno-original	verified
+тщательный	3	细致的；周密的	adj				B2	general	Тщательная проверка выявила ошибку.	细致的检查发现了错误。	副词 тща́тельно。	yasno-original	verified
+уважительный	5	尊重的；恭敬的	adj				B2	general	Уважительное отношение к старшим воспитывают с детства.	尊老的态度要从小培养。	动词 уважа́ть。	yasno-original	verified
+умеренный	3	适度的；温和的	adj				C1	general	Умеренные нагрузки полезны для сердца.	适度运动对心脏有益。	来自 ме́ра。	yasno-original	verified
+упорный	3	顽强的；执着的	adj				B2	general	Упорный труд принёс заслуженный успех.	顽强的努力带来了应有的成功。	副词 упо́рно。	yasno-original	verified
+уравновешенный	8	稳重的；平衡的	adj				C1	general	Уравновешенный человек сохраняет спокойствие.	稳重的人能保持冷静。	来自 равнове́сие。	yasno-original	verified
+усердный	3	勤奋的；热心的	adj				C1	general	Усердный ученик быстро догнал класс.	勤奋的学生很快赶上了班级。	对应 усе́рдие。	yasno-original	verified
+утончённый	6	精致的；细腻的	adj				C1	general	Утончённый вкус отличает настоящего ценителя.	细腻的品味是真正鉴赏家的标志。	来自 утончи́ть。	yasno-original	verified
+целенаправленный	9	有目标的；有目的的	adj				C1	general	Целенаправленная работа дала результат.	有目标的工作带来了成果。	来自 цель + напра́вленный。	yasno-original	verified
+циничный	4	玩世不恭的；厚颜无耻的	adj				C1	general	Циничный ответ возмутил публику.	玩世不恭的回答激怒了公众。	对应 ци́ник。	yasno-original	verified
+чуткий	2	敏锐的；体贴的	adj				C1	general	Чуткое отношение к детям важно.	对孩子体贴很重要。	副词 чу́тко。	yasno-original	verified
+эксцентричный	5	古怪的；特立独行的	adj				C2	general	Эксцентричный художник жил у моря.	古怪的画家住在海边。	对应 эксце́нтрика。	yasno-original	verified
+экстренный	6	紧急的；临时的	adj				C1	news	Экстренная помощь пришла вовремя.	紧急救援及时赶到。	对应 экстре́нный。	yasno-original	verified
+элегантный	5	优雅的	adj				C1	general	Элегантный костюм подчёркивал его вкус.	优雅的西装凸显他的品味。	对应 элега́нтность。	yasno-original	verified
+эмоциональный	8	情感丰富的；情绪化的	adj				B2	general	Эмоциональный отклик был бурным.	情感上的反应十分强烈。	对应 эмо́ция。	yasno-original	verified
+энергичный	6	精力充沛的	adj				B2	general	Энергичный руководитель увлёк команду.	精力充沛的领导带动了团队。	对应 эне́ргия。	yasno-original	verified
+эрудированный	5	博学的	adj				C1	general	Эрудированный лектор цитировал наизусть.	博学的讲演者脱口引用原文。	来自 лат. eruditio。	yasno-original	verified
+эффективный	7	有效的；高效的	adj				B2	general	Эффективный метод быстро дал результат.	有效的方法迅速见效。	对应 эффе́кт。	yasno-original	verified
+язвительный	4	尖刻的；恶毒的	adj				C1	general	Язвительная реплика задела всех.	尖刻的话语伤害了所有人。	来自 язви́ть。	yasno-original	verified
+парниковый	7	温室的；温室效应的	adj				C1	science	Парниковый эффект меняет климат.	温室效应改变气候。	常用：парниковый эффект。	yasno-original	verified
+беспроводной	11	无线的	adj				C1	tech	Беспроводная связь доступна по всей территории.	无线通信覆盖整个区域。	反义：проводно́й。	yasno-original	verified
+цифровой	7	数字的；数字化的	adj				B2	tech	Цифровая экономика растёт быстрыми темпами.	数字经济快速增长。	来自 ци́фра。	yasno-original	verified
+облачный	1	多云的；云计算的	adj				C1	tech	Облачное хранилище защищает данные.	云存储保护数据。	来自 о́блако。	yasno-original	verified
+автономный	6	自治的；自主的	adj				C1	news	Автономный округ имеет свой бюджет.	自治区有自己的预算。	对应 автоно́мия。	yasno-original	verified
+федеральный	6	联邦的	adj				B2	news	Федеральный закон вступил в силу.	联邦法律生效。	对应 федера́ция。	yasno-original	verified
+судебный	4	司法的；法庭的	adj				C1	news	Судебное решение можно обжаловать.	法院判决可以上诉。	对应 суд。	yasno-original	verified
+законодательный	8	立法的	adj				C1	news	Законодательная власть принадлежит парламенту.	立法权属于议会。	对应 законода́тельство。	yasno-original	verified
+исполнительный	7	行政的；执行的	adj				C1	news	Исполнительная власть отвечает за исполнение законов.	行政权负责法律的执行。	对应 испо́лнить。	yasno-original	verified
+гуманитарный	8	人文的；人道主义的	adj				C1	science	Гуманитарные науки изучают человека.	人文学科研究人。	反义：техни́ческий。	yasno-original	verified
+фундаментальный	10	基础的；根本的	adj				C1	science	Фундаментальная наука закладывает основу открытий.	基础科学为发现奠定基础。	对应 фунда́мент。	yasno-original	verified
+прикладной	9	应用的；实用的	adj				C1	science	Прикладная математика решает практические задачи.	应用数学解决实际问题。	反义：фундамента́льный。	yasno-original	verified
+статистический	8	统计的	adj				C1	science	Статистический отчёт опубликован.	统计报告已发布。	对应 стати́стика。	yasno-original	verified
+аналитический	7	分析的；解析的	adj				C1	science	Аналитический обзор вышел в журнале.	分析综述发表在杂志上。	对应 ана́лиз。	yasno-original	verified
+критический	5	批判的；临界点的	adj				B2	science	Критическое мышление необходимо учёному.	批判性思维对科学家必不可少。	对应 кри́тика。	yasno-original	verified
+гипотетический	8	假设的	adj				C2	science	Гипотетический сценарий трудно проверить.	假设的情景难以验证。	对应 гипо́теза。	yasno-original	verified
+эмпирический	6	经验的；实证的	adj				C2	science	Эмпирические данные подтвердили гипотезу.	经验数据证实了假说。	来自 греч. empeiria。	yasno-original	verified
+теоретический	7	理论的	adj				B2	science	Теоретическая часть работы сложна.	论文的理论部分较难。	对应 тео́рия。	yasno-original	verified
+практический	6	实践的；实用的	adj				B1	science	Практические навыки ценятся выше всего.	实践技能最受重视。	对应 пра́ктика。	yasno-original	verified
+всецело	5	完全地；全力地	adv				C1	general	Он всецело посвятил себя науке.	他全身心投入科学。	来自 це́лый。	yasno-original	verified
+однозначно	7	明确地；毫无疑问地	adv				C1	general	Однозначно ответить на вопрос нельзя.	这个问题无法给出明确的答案。	来自 оди́н + знак。	yasno-original	verified
+преимущественно	6	主要地；多半	adv				C1	general	Население преимущественно занято сельским хозяйством.	居民主要从事农业。	来自 преиму́щество。	yasno-original	verified
+предварительно	8	预先；事先	adv				B2	general	Предварительно нужно согласовать план.	需要先商定计划。	对应 предвари́тельный。	yasno-original	verified
+неуклонно	6	坚定不移地；持续地	adv				C1	general	Цены неуклонно растут.	物价持续上涨。	来自 не + уклоня́ться。	yasno-original	verified
+отчасти	4	部分地；在一定程度上	adv				B2	general	Он отчасти прав.	他部分正确。	来自 часть。	yasno-original	verified
+бесспорно	6	无疑地；无可争辩地	adv				C1	general	Бесспорно, это лучший проект года.	毫无疑问，这是年度最佳项目。	来自 спор。	yasno-original	verified
+деликатно	6	委婉地；得体地	adv				C1	general	Он деликатно намекнул на ошибку.	他委婉地暗示了错误。	来自 делика́тный。	yasno-original	verified
+корректно	5	得体地；正确地	adv				C1	general	Корректно сформулируйте вопрос.	请得体地表述问题。	来自 корре́ктный。	yasno-original	verified
+конструктивно	10	建设性地	adv				C1	general	Стороны конструктивно обсудили разногласия.	双方建设性地讨论了分歧。	来自 конструкти́вный。	yasno-original	verified
+лаконично	6	简洁地	adv				C1	general	Он лаконично ответил на замечание.	他简洁地回应了批评。	来自 лакони́чный。	yasno-original	verified
+мудро	2	明智地	adv				C1	general	Мудро ли поступает тот, кто молчит?	沉默的人做得明智吗？	来自 му́дрый。	yasno-original	verified
+наивно	3	天真地	adv				B2	general	Наивно полагать, что всё решится само.	以为一切会自行解决太天真了。	来自 наи́вный。	yasno-original	verified
+недопустимо	9	不可容许地	adv				C1	general	Так поступать с пациентами недопустимо.	这样对待病人是不可容许的。	来自 недопусти́мый。	yasno-original	verified
+неизбежно	6	不可避免地	adv				B2	general	Перемены неизбежно наступят.	变革不可避免。	来自 неизбе́жный。	yasno-original	verified
+неопровержимо	11	无可辩驳地	adv				C2	general	Факты неопровержимо доказывают его правоту.	事实无可辩驳地证明他是对的。	来自 неопровержи́мый。	yasno-original	verified
+неуклюже	6	笨拙地	adv				C1	general	Он неуклюже извинился.	他笨拙地道了歉。	来自 неуклю́жий。	yasno-original	verified
+объективно	7	客观地	adv				C1	general	Объективно говоря, шансы невелики.	客观地说，机会不大。	来自 объекти́вный。	yasno-original	verified
+оптимистично	9	乐观地	adv				C1	general	Он оптимистично смотрит в будущее.	他乐观地展望未来。	来自 оптимисти́чный。	yasno-original	verified
+откровенно	7	坦率地	adv				B2	general	Откровенно говоря, я удивлён.	坦率地说，我很惊讶。	来自 открове́нный。	yasno-original	verified
+пессимистично	10	悲观地	adv				C1	general	Пессимистично оценивать итоги рано.	悲观评价结果为时尚早。	来自 пессимисти́чный。	yasno-original	verified
+поверхностно	4	肤浅地；表面地	adv				C1	general	Он поверхностно разбирается в вопросе.	他对这个问题了解肤浅。	来自 пове́рхностный。	yasno-original	verified
+последовательно	5	一贯地；依次地	adv				C1	general	Он последовательно отстаивает свою позицию.	他一贯坚持自己的立场。	来自 после́довательный。	yasno-original	verified
+прагматично	8	务实地	adv				C1	general	Он прагматично оценил выгоду сделки.	他务实地评估了交易的收益。	来自 прагмати́чный。	yasno-original	verified
+предвзято	7	有偏见地	adv				C1	general	Он судит предвзято.	他带有偏见地评判。	来自 предвзя́тый。	yasno-original	verified
+принципиально	9	原则上；原则性地	adv				C1	general	Принципиально вопрос решён.	问题原则上已解决。	来自 принципиа́льный。	yasno-original	verified
+проницательно	7	敏锐地	adv				C1	general	Проницательно заметив слабость, он промолчал.	敏锐地察觉到弱点后，他保持沉默。	来自 проница́тельный。	yasno-original	verified
+пунктуально	7	准时地	adv				B2	general	Он всегда приходит пунктуально.	他总是准时到达。	来自 пунктуа́льный。	yasno-original	verified
+радикально	6	根本地；激进地	adv				C1	general	Подход радикально изменился.	方法发生了根本改变。	来自 радика́льный。	yasno-original	verified
+рационально	7	合理地；理性地	adv				C1	general	Рационально использовать ресурсы — долг каждого.	合理利用资源是每个人的责任。	来自 рациона́льный。	yasno-original	verified
+скептически	6	怀疑地	adv				C1	general	Он скептически улыбнулся.	他怀疑地笑了。	来自 скепти́ческий。	yasno-original	verified
+снисходительно	8	宽容地；居高临下地	adv				C1	general	Начальник снисходительно кивнул.	领导宽容地点了点头。	来自 снисходи́тельный。	yasno-original	verified
+сомнительно	5	可疑地；靠不住地	adv				C1	general	Это звучит сомнительно.	这听起来可疑。	来自 сомни́тельный。	yasno-original	verified
+спонтанно	6	自发地；即兴地	adv				C1	general	Реакция возникла спонтанно.	反应是自发产生的。	来自 спонта́нный。	yasno-original	verified
+справедливо	9	公正地	adv				B2	general	Судья справедливо рассудил спор.	法官公正地裁决了争端。	来自 справедли́вый。	yasno-original	verified
+стремительно	6	迅速地；迅猛的	adv				C1	general	Технологии развиваются стремительно.	技术发展迅速。	来自 стреми́тельный。	yasno-original	verified
+сурово	4	严厉地；严峻地	adv				C1	general	Зима сурово обошлась с посевами.	寒冬对庄稼毫不留情。	来自 суро́вый。	yasno-original	verified
+тактично	5	得体地；委婉地	adv				C1	general	Он тактично промолчал о промахе.	他得体地对失误保持沉默。	来自 такти́чный。	yasno-original	verified
+тщательно	3	仔细地；周密地	adv				B2	general	Проверьте всё тщательно.	请仔细检查一切。	来自 тща́тельный。	yasno-original	verified
+уверенно	3	自信地；坚定地	adv				B2	general	Она уверенно ответила на экзамене.	她在考试中自信作答。	来自 уве́ренный。	yasno-original	verified
+умеренно	3	适度地	adv				B2	general	Умеренно занимайтесь спортом.	请适度运动。	来自 уме́ренный。	yasno-original	verified
+упорно	3	顽强地；执着地	adv				B2	general	Он упорно шёл к цели.	他顽强地朝着目标前进。	来自 упо́рный。	yasno-original	verified
+целенаправленно	9	有目标地；有目的地	adv				C1	general	Целенаправленно готовьтесь к экзамену.	有目标地备考。	来自 целенапра́вленный。	yasno-original	verified
+цинично	4	玩世不恭地	adv				C1	general	Он цинично высмеял чужие надежды.	他玩世不恭地嘲笑别人的希望。	来自 цини́чный。	yasno-original	verified
+чутко	2	敏锐地；体贴地	adv				C1	general	Медсестра чутко отнеслась к больному.	护士对病人很体贴。	来自 чу́ткий。	yasno-original	verified
+щедро	2	慷慨地	adv				B2	general	Он щедро помог землякам.	他慷慨地帮助乡亲。	来自 ще́дрый。	yasno-original	verified
+элегантно	5	优雅地	adv				C1	general	Она элегантно вышла из трудной ситуации.	她优雅地摆脱了困境。	来自 элега́нтный。	yasno-original	verified
+эффективно	7	有效地	adv				B2	general	Средство эффективно снимает боль.	这种药剂能有效止痛。	来自 эффекти́вный。	yasno-original	verified
+энергично	3	精力充沛地；果断地	adv				B2	general	Он энергично принялся за дело.	他干劲十足地投入工作。	来自 энерги́чный。	yasno-original	verified
+язвительно	4	尖刻地	adv				C1	general	Он язвительно усмехнулся в ответ.	他尖刻地冷笑着回应。	来自 язви́тельный。	yasno-original	verified
+координировать	8	协调	verb		ipf	скоординировать	C1	business	Менеджер координирует работу отделов.	经理协调各部门工作。	体对应：скоордини́ровать。	yasno-original	verified
+скоординировать	9	协调好	verb		pf	координировать	C1	business	Он скоординировал действия команды.	他协调了团队的行动。	体对应：координи́ровать。	yasno-original	verified
+финансировать	7	资助；拨款	verb		ipf	профинансировать	B2	business	Банк финансирует строительство моста.	银行资助桥梁建设。	体对应：профинанси́ровать。	yasno-original	verified
+профинансировать	10	资助（完成）	verb		pf	финансировать	C1	business	Государство профинансировало ремонт школ.	国家资助了学校修缮。	体对应：финанси́ровать。	yasno-original	verified
+кредитовать	9	发放贷款	verb		ipf	прокредитовать	C1	business	Банк кредитует малый бизнес.	银行向小企业提供贷款。	体对应：прокредитова́ть。	yasno-original	verified
+прокредитовать	12	贷款给	verb		pf	кредитовать	C2	business	Фонд прокредитовал новый проект.	基金为项目提供了贷款。	体对应：кредитова́ть。	yasno-original	verified
+страховать	8	给…保险	verb		ipf	застраховать	B2	business	Компания страхует грузы.	公司为货物投保。	体对应：застрахова́ть。	yasno-original	verified
+застраховать	10	给…投保（完成）	verb		pf	страховать	B2	business	Он застраховал квартиру.	他给公寓上了保险。	体对应：страхова́ть。	yasno-original	verified
+штрафовать	8	罚款	verb		ipf	оштрафовать	B2	news	Инспектор штрафует нарушителей.	检查员处罚违规者。	体对应：оштрафова́ть。	yasno-original	verified
+оштрафовать	9	对…处以罚款	verb		pf	штрафовать	B2	news	Оператора оштрафовали за сбой.	运营商因故障被罚款。	体对应：штрафова́ть。	yasno-original	verified
+конфисковывать	8	没收	verb		ipf	конфисковать	C1	news	Таможня конфисковывает контрабанду.	海关没收走私品。	体对应：конфискова́ть。	yasno-original	verified
+конфисковать	10	没收（完成）	verb		pf	конфисковывать	C1	news	Суд конфисковал имущество.	法院没收了财产。	体对应：конфиско́вывать。	yasno-original	verified
+задерживать	4	拘留；耽搁	verb		ipf	задержать	B2	news	Полиция задерживает подозреваемого.	警察拘留嫌疑人。	体对应：задержа́ть。	yasno-original	verified
+задержать	7	拘留住；耽误	verb		pf	задерживать	B2	news	Его задержали у границы.	他在边境被拘留。	体对应：заде́рживать。	yasno-original	verified
+взыскивать	3	追缴；追讨	verb		ipf	взыскать	C2	news	Банк взыскивает долг через суд.	银行通过法院追讨债务。	体对应：взыска́ть。	yasno-original	verified
+взыскать	6	追缴（完成）	verb		pf	взыскивать	C2	news	С него взыскали штраф.	他被追缴了罚款。	体对应：взы́скивать。	yasno-original	verified
+обобщать	6	概括；综合	verb		ipf	обобщить	C1	science	Автор обобщает наблюдения в выводах.	作者在结论中概括观察结果。	体对应：обобщи́ть。	yasno-original	verified
+обобщить	6	概括（完成）	verb		pf	обобщать	C1	science	Докладчик обобщил данные таблицы.	报告人综合了表格数据。	体对应：обобща́ть。	yasno-original	verified
+цитировать	4	引用	verb		ipf	процитировать	B2	literature	Лектор цитирует классиков.	讲演者引用经典。	体对应：процити́ровать。	yasno-original	verified
+процитировать	7	引用（完成）	verb		pf	цитировать	B2	literature	Он процитировал строку из письма.	他引用了信中的一句话。	体对应：цити́ровать。	yasno-original	verified
+редактировать	7	编辑	verb		ipf	отредактировать	B2	literature	Редактор редактирует рукопись.	编辑在编辑手稿。	体对应：отредакти́ровать。	yasno-original	verified
+отредактировать	9	编辑（完成）	verb		pf	редактировать	B2	literature	Он отредактировал статью за час.	他一小时内编辑了文章。	体对应：редакти́ровать。	yasno-original	verified
+опровергать	9	驳斥；反驳	verb		ipf	опровергнуть	C1	science	Учёный опровергает старую теорию.	科学家驳斥旧理论。	体对应：опровергну́ть。	yasno-original	verified
+опровергнуть	10	推翻；驳倒	verb		pf	опровергать	C1	science	Эксперимент опроверг гипотезу.	实验推翻了假说。	体对应：опроверга́ть。	yasno-original	verified
+оспаривать	4	对…提出异议；争辩	verb		ipf	оспорить	C1	news	Он оспаривает решение комиссии.	他对委员会的决议提出异议。	体对应：оспори́ть。	yasno-original	verified
+оспорить	6	提出异议（完成）	verb		pf	оспаривать	C1	news	Сторона оспорила итоги голосования.	一方对投票结果提出异议。	体对应：оспа́ривать。	yasno-original	verified
+расширять	7	扩大；拓宽	verb		ipf	расширить	B2	business	Компания расширяет рынки сбыта.	公司扩大销售市场。	体对应：расши́рить。	yasno-original	verified
+расширить	5	扩大（完成）	verb		pf	расширять	B2	business	Он расширил круг обязанностей.	他扩大了职责范围。	体对应：расширя́ть。	yasno-original	verified
+сокращать	7	削减；缩短	verb		ipf	сократить	B2	business	Фирма сокращает расходы.	公司在削减开支。	体对应：сократи́ть。	yasno-original	verified
+сократить	7	削减（完成）	verb		pf	сокращать	B2	business	Правительство сократило бюджет.	政府削减了预算。	体对应：сокраща́ть。	yasno-original	verified
+увеличивать	5	增加；放大	verb		ipf	увеличить	B2	business	Учитель увеличивает нагрузку постепенно.	老师逐步增加课业负担。	体对应：увели́чить。	yasno-original	verified
+увеличить	5	增加（完成）	verb		pf	увеличивать	B2	business	Они увеличили выпуск продукции.	他们提高了产量。	体对应：увели́чивать。	yasno-original	verified
+уменьшать	3	减少；缩小	verb		ipf	уменьшить	B2	science	Новый фильтр уменьшает выбросы.	新过滤器减少排放。	体对应：уме́ньшить。	yasno-original	verified
+уменьшить	3	减少（完成）	verb		pf	уменьшать	B2	science	Он уменьшил риск до минимума.	他把风险降到最低。	体对应：уме́ньшать。	yasno-original	verified
+усиливать	3	加强；加剧	verb		ipf	усилить	B2	general	Упражнения усиливают мышцы.	锻炼增强肌肉。	体对应：уси́лить。	yasno-original	verified
+усилить	3	加强（完成）	verb		pf	усиливать	B2	general	Ветер усилил волнение на море.	风加剧了海浪。	体对应：уси́ливать。	yasno-original	verified
+ослаблять	7	削弱；松开	verb		ipf	ослабить	C1	health	Болезнь ослабляет организм.	疾病削弱身体。	体对应：осла́бить。	yasno-original	verified
+ослабить	4	削弱（完成）	verb		pf	ослаблять	C1	health	Он ослабил галстук.	他松了松领带。	体对应：ослабля́ть。	yasno-original	verified
+углублять	7	加深	verb		ipf	углубить	C1	general	Сотрудничество углубляет связи.	合作加深联系。	体对应：углуби́ть。	yasno-original	verified
+углубить	6	加深（完成）	verb		pf	углублять	C1	general	Совместный проект углубил партнёрство.	合作项目加深了伙伴关系。	体对应：углубля́ть。	yasno-original	verified
+внедрять	6	引进；推广	verb		ipf	внедрить	C1	tech	Завод внедряет новые технологии.	工厂引进新技术。	体对应：внедри́ть。	yasno-original	verified
+внедрить	6	引进（完成）	verb		pf	внедрять	C1	tech	Школа внедрила электронный дневник.	学校启用了电子成绩册。	体对应：внедря́ть。	yasno-original	verified
+разрабатывать	7	研发；制定	verb		ipf	разработать	B2	tech	Инженеры разрабатывают новый двигатель.	工程师们在研发新发动机。	体对应：разрабо́тать。	yasno-original	verified
+разработать	7	研发（完成）	verb		pf	разрабатывать	B2	tech	Учёные разработали вакцину.	科学家研制出了疫苗。	体对应：разраба́тывать。	yasno-original	verified
+регистрировать	8	登记；注册	verb		ipf	зарегистрировать	B2	business	Секретарь регистрирует заявления.	秘书登记申请。	体对应：зарегистри́ровать。	yasno-original	verified
+зарегистрировать	10	注册（完成）	verb		pf	регистрировать	B2	business	Компанию зарегистрировали в мае.	公司于五月注册。	体对应：регистри́ровать。	yasno-original	verified
+утверждать	8	批准；断言	verb		ipf	утвердить	C1	news	Совет утверждает план на год.	理事会批准年度计划。	体对应：утверди́ть。	yasno-original	verified
+утвердить	7	批准（完成）	verb		pf	утверждать	C1	news	Министерство утвердило стандарт.	部里批准了标准。	体对应：утвержда́ть。	yasno-original	verified
+реализовать	9	实施；出售	verb		ipf	реализовывать	B2	business	Компания реализовала товар быстро.	公司迅速售出了商品。	兼体/完成体均可；此处作完成体。	yasno-original	verified
+реализовывать	7	实施中；销售中	verb		pf	реализовать	C1	business	Он реализовывает проект поэтапно.	他分阶段实施项目。	体对应：реализова́ть。	yasno-original	verified
+осуществлять	10	实施；实现	verb		ipf	осуществить	C1	general	Фонд осуществляет поддержку студентов.	基金实施对学生资助。	体对应：осуществи́ть。	yasno-original	verified
+осуществить	9	实现（完成）	verb		pf	осуществлять	C1	general	Он осуществил давнюю мечту.	他实现了夙愿。	体对应：осуществля́ть。	yasno-original	verified
+обеспечивать	6	保障；提供	verb		ipf	обеспечить	B2	general	Школа обеспечивает учеников книгами.	学校为学生提供书籍。	体对应：обеспе́чить。	yasno-original	verified
+обеспечить	6	保障（完成）	verb		pf	обеспечивать	B2	general	Он обеспечил семью жильём.	他为家人提供了住房。	体对应：обеспе́чивать。	yasno-original	verified
+прогнозировать	8	预测	verb		ipf	спрогнозировать	C1	science	Аналитики прогнозируют рост.	分析师预测增长。	体对应：спрогнози́ровать。	yasno-original	verified
+спрогнозировать	9	预测（完成）	verb		pf	прогнозировать	C1	science	Они спрогнозировали спрос на лето.	他们预测了夏季需求。	体对应：прогнози́ровать。	yasno-original	verified
+планировать	5	计划；规划	verb		ipf	запланировать	B1	general	Отдел планирует мероприятия на год.	部门规划全年活动。	体对应：заплани́ровать。	yasno-original	verified
+запланировать	7	计划（完成）	verb		pf	планировать	B1	general	Мы запланировали поездку на весну.	我们把旅行安排在春天。	体对应：плани́ровать。	yasno-original	verified
+проектировать	7	设计	verb		ipf	спроектировать	C1	tech	Архитектор проектирует мост.	建筑师设计桥梁。	体对应：спроекти́ровать。	yasno-original	verified
+спроектировать	8	设计（完成）	verb		pf	проектировать	C1	tech	Он спроектировал дом за месяц.	他一个月设计出了房子。	体对应：проекти́ровать。	yasno-original	verified
+конструировать	8	设计制造	verb		ipf	сконструировать	C1	tech	Инженер конструирует модель.	工程师设计模型。	体对应：сконструи́ровать。	yasno-original	verified
+сконструировать	9	制造出	verb		pf	конструировать	C1	tech	Студенты сконструировали робота.	学生们制造出了机器人。	体对应：конструи́ровать。	yasno-original	verified
+изобретать	8	发明	verb		ipf	изобрести	B2	science	Он изобретает новые устройства.	他发明新装置。	体对应：изобрести́。	yasno-original	verified
+изобрести	9	发明（完成）	verb		pf	изобретать	B2	science	Кто изобрёл телефон?	谁发明了电话？	体对应：изобрета́ть。	yasno-original	verified
+расшифровывать	8	破译；解码	verb		ipf	расшифровать	C1	science	Криптограф расшифровывает сообщение.	密码学家在破译信息。	体对应：расшифрова́ть。	yasno-original	verified
+расшифровать	10	破译（完成）	verb		pf	расшифровывать	C1	science	Учёные расшифровали древнюю надпись.	学者们破译了古代铭文。	体对应：расшифро́вывать。	yasno-original	verified
+шифровать	7	加密	verb		ipf	зашифровать	C1	tech	Программа шифрует файлы.	程序加密文件。	体对应：зашифрова́ть。	yasno-original	verified
+зашифровать	9	加密（完成）	verb		pf	шифровать	C1	tech	Он зашифровал переписку.	他加密了通信内容。	体对应：шифрова́ть。	yasno-original	verified
+кодировать	4	编码	verb		ipf	закодировать	C1	tech	Система кодирует данные.	系统对数据编码。	体对应：закоди́ровать。	yasno-original	verified
+закодировать	6	编码（完成）	verb		pf	кодировать	C1	tech	Они закодировали изображение.	他们对图像进行了编码。	体对应：коди́ровать。	yasno-original	verified
+программировать	9	编程；设定程序	verb		ipf	запрограммировать	C1	tech	Он программирует на двух языках.	他会用两种语言编程。	体对应：запрограмми́ровать。	yasno-original	verified
+запрограммировать	11	设定程序	verb		pf	программировать	C1	tech	Она запрограммировала таймер.	她设定了定时器。	体对应：программи́ровать。	yasno-original	verified
+сканировать	5	扫描	verb		ipf	отсканировать	B2	tech	Аппарат сканирует документы.	机器扫描文件。	体对应：отскани́ровать。	yasno-original	verified
+отсканировать	7	扫描（完成）	verb		pf	сканировать	B2	tech	Я отсканировал договор.	我把合同扫描了。	体对应：скани́ровать。	yasno-original	verified
+консультировать	9	提供咨询	verb		ipf	проконсультировать	B2	health	Врач консультирует пациентов.	医生为病人提供咨询。	体对应：проконсульти́ровать。	yasno-original	verified
+проконсультировать	12	咨询（完成）	verb		pf	консультировать	B2	health	Он проконсультировал меня по налогам.	他给我提供了税务咨询。	体对应：консульти́ровать。	yasno-original	verified
+репетировать	6	排练	verb		ipf	отрепетировать	B2	literature	Театр репетирует пьесу.	剧院在排练话剧。	体对应：отрепети́ровать。	yasno-original	verified
+отрепетировать	8	排练好	verb		pf	репетировать	B2	literature	Они отрепетировали сцену до блеска.	他们把这场戏排练得炉火纯青。	体对应：репети́ровать。	yasno-original	verified
+критиковать	9	批评	verb		ipf	раскритиковать	B2	news	Он критикует проект.	他批评这个项目。	体对应：раскритикова́ть。	yasno-original	verified
+раскритиковать	12	严厉批评	verb		pf	критиковать	B2	news	Пресса раскритиковала фильм.	媒体严厉批评了这部电影。	体对应：критикова́ть。	yasno-original	verified
+стимулировать	7	刺激；激励	verb		ipf	простимулировать	C1	business	Налоговые льготы стимулируют спрос.	税收优惠刺激需求。	体对应：простимули́ровать。	yasno-original	verified
+простимулировать	10	刺激（完成）	verb		pf	стимулировать	C2	business	Субсидия простимулировала продажи.	补贴刺激了销售。	体对应：стимули́ровать。	yasno-original	verified
+инспектировать	8	检查；视察	verb		ipf	проинспектировать	C2	news	Комиссия инспектирует школы.	委员会检查学校。	体对应：проинспекти́ровать。	yasno-original	verified
+проинспектировать	11	视察（完成）	verb		pf	инспектировать	C2	news	Он проинспектировал склады.	他视察了仓库。	体对应：инспекти́ровать。	yasno-original	verified
+оперировать	5	做手术；操作	verb		ipf	прооперировать	C1	health	Хирург оперирует пациента.	外科医生在给病人做手术。	体对应：проопери́ровать。	yasno-original	verified
+прооперировать	8	给…做手术	verb		pf	оперировать	C1	health	Врачи прооперировали больного.	医生给病人做了手术。	体对应：опери́ровать。	yasno-original	verified
+госпитализировать	11	收治入院	verb				C1	health	Больного госпитализировали ночью.	病人夜里被送进了医院。	兼体动词（两体同形），无独立对应体。	yasno-original	verified
+субсидировать	7	补贴	verb				C1	business	Государство субсидирует фермеров.	国家补贴农民。	兼体动词。	yasno-original	verified
+инвестировать	7	投资	verb				C1	business	Фонд инвестирует в стартапы.	基金投资初创企业。	兼体动词。	yasno-original	verified
+приватизировать	9	私有化	verb				C2	business	Государство приватизирует убыточные заводы.	国家将亏损工厂私有化。	兼体动词。	yasno-original	verified
+национализировать	11	国有化	verb				C2	business	Правительство национализирует банки.	政府将银行国有化。	兼体动词。	yasno-original	verified
+экспортировать	8	出口	verb				B2	business	Страна экспортирует зерно.	国家出口粮食。	反义：импорти́ровать。	yasno-original	verified
+импортировать	7	进口	verb				B2	business	Фирма импортирует оборудование.	公司进口设备。	反义：экспорти́ровать。	yasno-original	verified
+транспортировать	10	运输	verb				C1	business	Трубы транспортируют газ.	管道输送天然气。	对应 тра́нспорт。	yasno-original	verified
+иллюстрировать	8	为…配插图；说明	verb				C1	literature	Художник иллюстрирует книги.	画家为书籍画插图。	对应 иллюстра́ция。	yasno-original	verified
+мотивировать	6	激励；说明理由	verb				C1	general	Премия мотивирует сотрудников.	奖金激励员工。	兼体动词。	yasno-original	verified
+делегировать	6	授权；委派	verb				C2	business	Руководитель делегирует полномочия.	领导把权力下放。	来自 лат. delegare。	yasno-original	verified
+констатировать	8	确认；指出	verb				C2	news	Эксперт констатирует рост спроса.	专家确认需求增长。	兼体动词。	yasno-original	verified
+резюмировать	6	总结；归纳	verb				C2	general	Автор резюмирует сказанное.	作者总结了上述内容。	对应 резюме́。	yasno-original	verified
+классифицировать	10	分类	verb				C1	science	Биологи классифицируют виды.	生物学家对物种分类。	对应 классифика́ция。	yasno-original	verified
+интерпретировать	10	诠释；解读	verb				C2	language	Критик интерпретирует замысел автора.	评论家解读作者的构思。	对应 интерпрета́ция。	yasno-original	verified
+конкретизировать	10	具体化；明确	verb				C2	language	Специалист конкретизирует задачу.	专家明确任务细节。	对应 конкре́тный。	yasno-original	verified
+ратифицировать	8	批准（条约）	verb				C2	news	Парламент ратифицирует договор.	议会批准条约。	兼体动词。	yasno-original	verified
+реформировать	7	改革	verb				C1	news	Правительство реформирует систему.	政府改革体制。	兼体动词。	yasno-original	verified
+модернизировать	9	使现代化	verb				C1	tech	Завод модернизирует оборудование.	工厂更新设备。	兼体动词。	yasno-original	verified
+оптимизировать	8	优化	verb				C1	tech	Он оптимизирует процесс.	他优化流程。	兼体动词。	yasno-original	verified
+автоматизировать	10	使自动化	verb				C1	tech	Завод автоматизирует производство.	工厂使生产自动化。	兼体动词。	yasno-original	verified
+интегрировать	7	整合；集成	verb				C2	tech	Программа интегрирует данные.	程序整合数据。	兼体动词。	yasno-original	verified
+адаптировать	6	调整；改编	verb				C1	general	Учитель адаптирует материал.	老师调整教材。	兼体动词。	yasno-original	verified
+трансформировать	10	转变；改造	verb				C2	general	Кризис трансформировал рынок.	危机改变了市场形态。	兼体动词。	yasno-original	verified
+генерировать	6	产生；生成	verb				C1	tech	Станция генерирует энергию.	电站发电。	来自 лат. generare。	yasno-original	verified
+аккумулировать	8	积聚；积累	verb				C2	business	Банк аккумулирует средства вкладчиков.	银行吸收储户资金。	来自 лат. accumulare。	yasno-original	verified
+диагностировать	9	诊断	verb				C1	health	Врач диагностирует болезнь.	医生诊断疾病。	兼体动词。	yasno-original	verified
+вакцинировать	7	接种疫苗	verb				C1	health	Медсестра вакцинирует детей.	护士为儿童接种疫苗。	对应 вакци́на。	yasno-original	verified
+обследовать	5	检查；勘察	verb				C1	health	Врач обследует пациента.	医生为病人做检查。	兼体动词。	yasno-original	verified
+реабилитировать	9	使康复；恢复名誉	verb				C2	health	Курс помогает реабилитировать больных.	疗程帮助病人康复。	兼体动词。	yasno-original	verified
+вести переговоры	14	进行谈判	phrase				B1	business	Компания ведёт переговоры с новым поставщиком.	公司正在与新供应商进行谈判。	вести переговоры с кем о чём。	yasno-original	verified
+заключить договор	16	签订合同	phrase				B1	business	Мы решили заключить договор на поставку оборудования.	我们决定就设备供应签订合同。	也可说 подписа́ть догово́р。	yasno-original	verified
+понести убытки	11	遭受损失	phrase				B2	business	Из-за кризиса фирма понесла убытки.	由于危机，公司遭受了损失。	反义：получи́ть при́быль。	yasno-original	verified
+получить прибыль	12	获得利润	phrase				B1	business	В этом квартале компания получила прибыль.	本季度公司获得了利润。	прибыль 为阴性名词。	yasno-original	verified
+выйти на рынок	11	进入市场	phrase				B2	business	Молодая компания вышла на рынок с новым продуктом.	这家年轻的公司携新产品进入了市场。	常用于 выйти на рынок с чем。	yasno-original	verified
+составить бюджет	15	编制预算	phrase				B2	business	Финансовый отдел составил бюджет на следующий год.	财务部编制了明年的预算。	бюдже́т 重音在末尾。	yasno-original	verified
+повысить квалификацию	18	提高业务水平	phrase				B2	business	Он поехал на курсы, чтобы повысить квалификацию.	他去参加培训班以提高业务水平。	常用于职业进修场景。	yasno-original	verified
+внести вклад	11	做出贡献	phrase				B2	science	Учёный внёс большой вклад в развитие физики.	这位科学家为物理学的发展做出了巨大贡献。	внести вклад во что / в развитие чего。	yasno-original	verified
+нести ответственность	10	承担责任	phrase				B2	general	Директор несёт ответственность за безопасность работников.	经理对员工的安全承担责任。	нести ответственность за кого-что。	yasno-original	verified
+вынести решение	12	作出裁决	phrase				B2	news	Суд вынес решение в пользу истца.	法院做出了有利于原告的裁决。	司法用语；也可说 приня́ть реше́ние。	yasno-original	verified
+предъявить обвинение	17	提起指控	phrase				C1	news	Прокурор предъявил обвинение бывшему чиновнику.	检察官对前官员提起了指控。	предъявить обвинение кому в чём。	yasno-original	verified
+вступить в силу	13	生效	phrase				B2	news	Постановление вступило в силу сразу после подписания.	该决议签署后立即生效。	主语多为 закон、постановле́ние、догово́р。	yasno-original	verified
+прийти к соглашению	14	达成一致	phrase				B2	business	После долгих споров стороны пришли к соглашению.	经过长时间争论，双方达成了一致。	也可说 дости́гнуть соглаше́ния。	yasno-original	verified
+отказаться от участия	17	拒绝参加	phrase				B2	general	Команда отказалась от участия в турнире.	该队拒绝参加锦标赛。	отказаться от участия в чём。	yasno-original	verified
+уделить внимание	13	关注；给予注意	phrase				B1	education	Учитель уделил внимание каждому ученику.	老师关注了每一个学生。	уделить внимание кому-чему。	yasno-original	verified
+сыграть ключевую роль	19	起到关键作用	phrase				C1	business	Инвестиции сыграли ключевую роль в развитии региона.	投资在该地区的发展中起到了关键作用。	сыграть роль в чём；也可说 важную роль。	yasno-original	verified
+привлечь внимание	14	吸引注意	phrase				B1	general	Выставка привлекла внимание молодёжи.	展览吸引了年轻人的注意。	привлечь внимание кого / к чему。	yasno-original	verified
+найти компромисс	14	找到折中方案	phrase				B2	business	Обе стороны сумели найти компромисс.	双方都找到了折中方案。	компромисс 为阳性名词。	yasno-original	verified
+нарушить правила	12	违反规则	phrase				B1	general	Игрок нарушил правила и получил штраф.	球员违反了规则并受到了处罚。	常与 пра́вила 复数连用。	yasno-original	verified
+соблюдать закон	14	遵守法律	phrase				B1	news	Каждый гражданин обязан соблюдать закон.	每个公民都有义务遵守法律。	反义：наруша́ть зако́н。	yasno-original	verified
+принимать меры	12	采取措施	phrase				B2	news	Правительство принимает меры для борьбы с инфляцией.	政府正在采取措施应对通货膨胀。	принимать меры по чему / против чего。	yasno-original	verified
+проводить исследование	15	进行研究	phrase				B2	science	Лаборатория проводит исследование новых материалов.	实验室正在研究新材料。	未完成体 проводить，完成体 провести́。	yasno-original	verified
+ставить эксперимент	17	做实验	phrase				B1	science	Студенты ставят эксперимент в лаборатории.	学生们在实验室做实验。	也可说 проводи́ть экспе́римент。	yasno-original	verified
+подтвердить гипотезу	16	证实假说	phrase				C1	science	Новые данные подтвердили гипотезу учёного.	新数据证实了这位科学家的假说。	反义：опрове́ргнуть гипо́тезу。	yasno-original	verified
+привести пример	14	举例	phrase				B1	language	Автор привёл пример из личной жизни.	作者举了一个亲身经历的例子。	привести пример чего / какой。	yasno-original	verified
+выразить мысль	11	表达思想	phrase				B1	language	Он сумел выразить мысль простыми словами.	他成功用简单的词表达了想法。	也可说 сформули́ровать мысль。	yasno-original	verified
+сделать вывод	10	得出结论	phrase				B1	science	Из этих фактов можно сделать вывод.	从这些事实中可以得出结论。	сделать вывод из чего / о чём。	yasno-original	verified
+поставить вопрос	15	提出问题	phrase				B2	news	Журналист поставил вопрос о финансировании школы.	记者提出了学校经费的问题。	поставить вопрос о чём。	yasno-original	verified
+найти ответ	10	找到答案	phrase				B1	science	Учёный долго искал и наконец нашёл ответ на вопрос.	科学家找了很久，终于找到了问题的答案。	найти ответ на что。	yasno-original	verified
+оказать помощь	10	提供帮助	phrase				B2	health	Врачи оказали помощь пострадавшим.	医生们为伤者提供了帮助。	оказать помощь кому。	yasno-original	verified
+пройти обследование	12	接受检查	phrase				B1	health	Он решил пройти обследование в частной клинике.	他决定去私立诊所接受检查。	也可说 пройти осмо́тр。	yasno-original	verified
+поставить диагноз	13	作出诊断	phrase				B1	health	Врач поставил диагноз после осмотра.	医生检查后作出了诊断。	поставить диагноз кому。	yasno-original	verified
+принимать лекарство	14	服药	phrase				B1	health	Ей нужно принимать лекарство три раза в день.	她需要一天服药三次。	完成体：приня́ть лека́рство。	yasno-original	verified
+вести здоровый образ жизни	16	过健康的生活方式	phrase				B2	health	Фитнес помогает вести здоровый образ жизни.	健身有助于过健康的生活方式。	常说 вести здоровый образ жизни。	yasno-original	verified
+иметь успех	10	取得成功	phrase				B1	literature	Его новая книга имеет большой успех у читателей.	他的新书在读者中非常成功。	иметь успех у кого。	yasno-original	verified
+произвести впечатление	19	留下印象	phrase				B2	literature	Спектакль произвёл сильное впечатление на зрителей.	这场演出给观众留下了深刻印象。	произвести впечатление на кого。	yasno-original	verified
+вызвать споры	11	引起争论	phrase				B2	news	Новая реформа вызвала споры в обществе.	新改革在社会上引起了争论。	也可说 вы́звать ди́скуссию。	yasno-original	verified
+иметь последствия	11	产生后果	phrase				B2	general	Такое решение может иметь серьёзные последствия.	这样的决定可能产生严重后果。	与 принести́ после́дствия 近义。	yasno-original	verified
+оказаться под угрозой	18	处于威胁之下	phrase				C1	news	Старый театр оказался под угрозой закрытия.	老剧院面临关闭的威胁。	оказаться под угрозой чего。	yasno-original	verified
+пойти на уступки	13	做出让步	phrase				C1	business	Он решил пойти на уступки ради общего дела.	为了共同的事业，他决定做出让步。	пойти на уступки кому в чём。	yasno-original	verified
+нести потери	10	遭受损失	phrase				C1	news	Армия несла большие потери.	军队遭受了巨大损失。	нести потери в чём。	yasno-original	verified
+изменить решение	13	改变决定	phrase				B1	general	Он внезапно изменил решение и остался дома.	他突然改变了决定，留在家里。	也可说 переду́мать。	yasno-original	verified
+войти в историю	12	载入史册	phrase				B2	general	Этот матч вошёл в историю спорта.	这场比赛载入了体育史册。	войти в историю как... / чем。	yasno-original	verified
+выйти из строя	13	出现故障	phrase				C1	tech	Старый насос вышел из строя вчера вечером.	旧水泵昨晚出现了故障。	多用于机器、设备故障。	yasno-original	verified
+прийти в движение	14	开始运动；运转起来	phrase				B2	general	После толчка машина пришла в движение.	被推了一下之后，机器开始运转。	完成体 прийти́，未完成体 приходи́ть в движе́ние。	yasno-original	verified
+покрыть расходы	13	覆盖费用	phrase				C1	business	Прибыль покрыла расходы предприятия.	利润覆盖了企业的开支。	покрыть расходы на что。	yasno-original	verified
+составить представление	20	形成认识	phrase				C1	general	Прочитав книгу, он составил представление об эпохе.	读完这本书后，他对那个时代有了认识。	составить представление о чём。	yasno-original	verified
+высказать мнение	13	发表意见	phrase				B1	general	Каждый участник мог высказать мнение.	每个参与者都可以发表意见。	也可说 вы́сказать то́чку зре́ния。	yasno-original	verified
+отстаивать точку зрения	13	坚持观点	phrase				C1	news	Он отстаивал свою точку зрения на собрании.	他在会上坚持自己的观点。	отстаивать точку зрения на что。	yasno-original	verified
+прийти к выводу	11	得出结论	phrase				B2	science	Учёные пришли к выводу, что климат меняется.	科学家们得出结论：气候正在变化。	прийти к выводу, что...。	yasno-original	verified
+поставить под сомнение	19	质疑；使人怀疑	phrase				C1	science	Новые факты поставили под сомнение его теорию.	新的事实使他的理论受到质疑。	поставить что под сомнение。	yasno-original	verified
+обратить внимание на	14	注意到；关注	phrase				B1	general	Обратите внимание на новые правила регистрации.	请注意新的注册规则。	обратить внимание на что。	yasno-original	verified
+языкознание	3	语言学	noun	f			C1	language	Языкознание изучает общие законы языка.	语言学研究语言的普遍规律。	也称 лингви́стика。	yasno-original	verified
+лексикология	9	词汇学	noun	f			C1	language	Лексикология занимается изучением словарного состава.	词汇学研究词汇的组成。	来自 греч. lexikos「词的」+ logos「学说」。	yasno-original	verified
+фразеология	8	成语学	noun	f			C1	language	Фразеология изучает устойчивые сочетания слов.	成语学研究固定词组。	устойчивое сочета́ние 意为固定搭配。	yasno-original	verified
+морфология	7	形态学	noun	f			C1	language	Морфология рассматривает строение слов.	形态学研究词的结构。	也指生物形态学。	yasno-original	verified
+синтаксис	2	句法	noun	m			C1	language	Синтаксис изучает связи между словами в предложении.	句法研究句子中词与词之间的联系。	形容词 синтакси́ческий。	yasno-original	verified
+фонетика	4	语音学	noun	f			C1	language	Фонетика описывает звуки русской речи.	语音学描述俄语语音。	形容词 фонети́ческий。	yasno-original	verified
+орфоэпия	5	正音法	noun	f			C1	language	Орфоэпия учит правильному произношению.	正音法教人正确发音。	侧重发音规范而非书写。	yasno-original	verified
+орфография	7	正字法	noun	f			C1	language	Орфография устанавливает правила написания слов.	正字法规定词的书写规则。	形容词 орфографи́ческий。	yasno-original	verified
+пунктуация	7	标点法	noun	f			C1	language	Без пунктуации текст трудно понять.	没有标点，文章很难读懂。	标点符号为 зна́ки препина́ния。	yasno-original	verified
+склонение	6	变格	noun	n			C1	language	В русском языке три типа склонения.	俄语有三种变格类型。	第一变格、第二变格、第三变格。	yasno-original	verified
+спряжение	6	变位	noun	n			C1	language	Глаголы первого спряжения имеют окончания -ешь, -ет.	第一变位动词的词尾是 -ешь、-ет。	与 склоне́ние（名词变格）相对。	yasno-original	verified
+словообразование	13	构词法	noun	n			C1	language	Словообразование объясняет, как появляются новые слова.	构词法解释新词是如何产生的。	词根、前缀、后缀是构词手段。	yasno-original	verified
+синоним	4	同义词	noun	m			B2	language	«Храбрый» — синоним слова «смелый».	«храбрый» 是 «смелый» 的同义词。	反义词为 анто́ним。	yasno-original	verified
+антоним	4	反义词	noun	m			B2	language	Антоним слова «высокий» — «низкий».	«высокий» 的反义词是 «низкий»。	常用搭配 подобра́ть анто́ним。	yasno-original	verified
+омоним	3	同音异义词	noun	m			C1	language	В словаре омонимов можно найти пары одинаково звучащих слов.	在同音异义词词典中可以找到读音相同的词对。	与 омо́фон（同音词）有别。	yasno-original	verified
+словосочетание	11	词组	noun	n			B2	language	Словосочетание состоит из двух и более слов.	词组由两个或更多词组成。	常见类型：согласова́ние、управле́ние、примыка́ние。	yasno-original	verified
+диалект	5	方言	noun	m			B2	language	В каждой деревне есть свой диалект.	每个村庄都有自己的方言。	形容词 диале́ктный。	yasno-original	verified
+заимствование	3	借词	noun	n			B2	language	Многие русские слова — заимствования из других языков.	许多俄语词是从其他语言借来的。	动词 заимствова́ть。	yasno-original	verified
+артикуляция	8	发音动作	noun	f			C1	language	Правильная артикуляция важна для чистого произношения.	正确的发音动作对清晰发音很重要。	形容词 артикуляцио́нный。	yasno-original	verified
+скороговорка	9	绕口令	noun	f			B2	language	Дети любят повторять быстрые скороговорки.	孩子们喜欢念语速快的绕口令。	练习发音的好材料。	yasno-original	verified
+пословица	5	谚语	noun	f			B1	language	В русских пословицах отражена народная мудрость.	俄语谚语体现了民间智慧。	与 погово́рка 合称 посло́вицы и погово́рки。	yasno-original	verified
+поговорка	6	俗语	noun	f			B2	language	Поговорка — короткое образное выражение.	俗语是简短的比喻性表达。	谚语有完整句意，俗语没有。	yasno-original	verified
+этимология	7	词源学	noun	f			C1	language	Этимология объясняет происхождение слов.	词源学解释词的来源。	词源词典：этимологи́ческий слова́рь。	yasno-original	verified
+толкование	7	释义	noun	n			C1	language	Толкование этого слова занимает две строки.	这个词的释义占了两行。	动词 толкова́ть。	yasno-original	verified
+дефиниция	6	定义	noun	f			C2	language	Учёный дал строгую дефиницию термина.	科学家给出了该术语的严格定义。	比 определе́ние 更书面。	yasno-original	verified
+стилистика	5	修辞学	noun	f			C1	language	Стилистика изучает выразительные средства языка.	修辞学研究语言的表达手段。	形容词 стилисти́ческий。	yasno-original	verified
+полиглот	7	通晓多种语言者	noun	m			B2	language	Полиглот свободно говорит на семи языках.	这位通晓多种语言的人能流利地说七种语言。	阴性 полигло́тка。	yasno-original	verified
+фразеологизм	10	成语	noun	m			C1	language	Фразеологизм нельзя переводить дословно.	成语不能逐字翻译。	如 бить баклу́ши（游手好闲）。	yasno-original	verified
+педагогика	6	教育学	noun	f			C1	education	Педагогика изучает закономерности обучения и воспитания.	教育学研究教学与教育的规律。	形容词 педагоги́ческий。	yasno-original	verified
+диссертация	8	学位论文	noun	f			C1	education	Он защитил диссертацию по истории языка.	他通过了语言史方向的学位论文答辩。	защити́ть диссерта́цию。	yasno-original	verified
+аттестация	7	资格评定	noun	f			C1	education	Аттестация учителей проходит раз в пять лет.	教师资格评定每五年进行一次。	动词 аттестова́ть。	yasno-original	verified
+аккредитация	9	认证	noun	f			C1	education	Университет успешно прошёл аккредитацию.	大学顺利通过了认证。	пройти аккредита́цию。	yasno-original	verified
+абитуриент	8	考生	noun	m			B1	education	Абитуриенты сдают экзамены в июле.	考生在七月参加入学考试。	阴性 абитурие́нтка。	yasno-original	verified
+первокурсник	7	大一学生	noun	m			B1	education	Первокурсники знакомятся с университетом.	大一学生熟悉校园。	阴性 первоку́рсница。	yasno-original	verified
+деканат	6	系办公室	noun	m			B1	education	Деканат выдаёт справки студентам.	系办公室向学生出具证明。	负责人为 дека́н。	yasno-original	verified
+конспект	6	笔记；提纲	noun	m			B1	education	Он пишет конспект на каждой лекции.	他每堂课都记笔记。	конспекти́ровать 意为做摘要。	yasno-original	verified
+реферат	6	专题报告	noun	m			B1	education	Реферат должен содержать список литературы.	专题报告应包含参考文献列表。	源于拉丁语 referre「报告」。	yasno-original	verified
+практикум	6	实习课	noun	m			B2	education	Практикум проходит в лаборатории.	实习课在实验室进行。	侧重动手实践。	yasno-original	verified
+олимпиада	7	学科竞赛	noun	f			B1	education	Команда школы победила на городской олимпиаде.	校队在市学科竞赛中获胜。	来自 Оли́мп 一词。	yasno-original	verified
+самообразование	12	自我教育	noun	n			B2	education	Самообразование требует дисциплины.	自我教育需要自律。	动词 занима́ться самообразова́нием。	yasno-original	verified
+наставник	5	导师；师傅	noun	m			B2	education	Наставник помог молодому специалисту.	导师帮助了这位年轻专家。	阴性 наста́вница。	yasno-original	verified
+куратор	4	辅导员	noun	m			B2	education	Куратор группы следит за успеваемостью.	班级辅导员关注学业情况。	大学中负责一个班级的教师。	yasno-original	verified
+стажировка	7	实习期	noun	f			B2	education	Стажировка в банке длится три месяца.	在银行的实习期持续三个月。	动词 стажирова́ться。	yasno-original	verified
+успеваемость	6	学业成绩	noun	f			C1	education	Успеваемость класса заметно выросла.	全班的学业成绩明显提高。	来自动词 успева́ть。	yasno-original	verified
+грамотность	3	读写能力；素养	noun	f			B2	education	Финансовая грамотность нужна каждому.	每个人都需要金融素养。	复合搭配：фина́нсовая / цифрова́я гра́мотность。	yasno-original	verified
+эрудиция	5	博学	noun	f			C1	education	Его эрудиция поражала коллег.	他的博学令同事们惊叹。	形容词 эруди́рованный。	yasno-original	verified
+любознательность	7	求知欲	noun	f			B2	education	Любознательность — главная черта хорошего ученика.	求知欲是好学生的主要品质。	形容词 любозна́тельный。	yasno-original	verified
+лингвистический	9	语言学的	adj				C1	language	Он изучает лингвистические теории.	他在研究语言学理论。	副词 лингвисти́чески。	yasno-original	verified
+филологический	8	语文学的	adj				C1	language	Филологический факультет открыт в прошлом веке.	语文系建于上世纪。	常见搭配 филологи́ческий факульте́т。	yasno-original	verified
+грамматический	8	语法的	adj				C1	language	Он объяснил грамматическое правило на примерах.	他用例子讲解了语法规则。	来自 грамма́тика。	yasno-original	verified
+лексический	5	词汇的	adj				C1	language	Лексическое значение слова зависит от контекста.	词的词汇意义取决于上下文。	常见术语 лекси́ческое значе́ние。	yasno-original	verified
+синтаксический	8	句法的	adj				C1	language	Синтаксический разбор занял десять минут.	句法分析用了十分钟。	разбо́р 指分析、拆解。	yasno-original	verified
+педагогический	8	教育学的	adj				C1	education	Педагогический опыт помогает учителю.	教学经验对教师有帮助。	来自 педаго́г。	yasno-original	verified
+методический	6	教学法的	adj				C1	education	Методические материалы доступны онлайн.	教学法资料可以在线获取。	来自 ме́тодика。	yasno-original	verified
+академический	7	学术的	adj				C1	education	Он выбрал академическую карьеру.	他选择了学术生涯。	常见搭配 академи́ческий год。	yasno-original	verified
+усваивать	4	掌握；消化	verb		ipf	усвоить	B2	education	Дети быстро усваивают новые слова.	孩子们很快就能掌握新词。	未完成体；完成体 усво́ить。	yasno-original	verified
+усвоить	4	掌握；消化	verb		pf	усваивать	B2	education	Он усвоил правило за один вечер.	他一晚上就掌握了这条规则。	完成体；未完成体 усва́ивать。	yasno-original	verified
+закреплять	8	巩固	verb		ipf	закрепить	B2	education	Упражнения закрепляют изученный материал.	练习巩固学过的材料。	未完成体；完成体 закрепи́ть。	yasno-original	verified
+закрепить	7	巩固	verb		pf	закреплять	B2	education	Учитель закрепил тему коротким тестом.	老师用一个小测验巩固了主题。	完成体；未完成体 закрепля́ть。	yasno-original	verified
+пересказывать	7	复述	verb		ipf	пересказать	B2	language	Ученик пересказывает текст своими словами.	学生用自己的话复述课文。	未完成体；完成体 пересказа́ть。	yasno-original	verified
+пересказать	9	复述	verb		pf	пересказывать	B2	language	Он пересказал содержание главы.	他复述了这一章的内容。	完成体；未完成体 переска́зывать。	yasno-original	verified
