@@ -331,3 +331,33 @@ ru	zh	alt	domain	note	source	status
 привычка	习惯		general		manual	verified
 опыт	经验	实验	general	опыт = experience / experiment	manual	verified
 впечатление	印象		general		manual	verified
+обжаловать	提起上诉	申诉	legal		manual	verified
+судебный пристав	执达员		legal		manual	verified
+уставный капитал	注册资本		legal		manual	verified
+учредитель	发起人	创建人	legal		manual	verified
+срок исковой давности	诉讼时效		legal		manual	verified
+мировое соглашение	和解协议		legal		manual	verified
+третейский суд	仲裁法院		legal		manual	verified
+судебные расходы	诉讼费用		legal		manual	verified
+свидетельство о праве собственности	所有权证书	产权证	legal		manual	verified
+регистрация юридического лица	法人登记		legal		manual	verified
+пресс-секретарь	新闻秘书	发言人	news		manual	verified
+эфир	电视直播时段	播出	news	выходить в эфир = 播出	manual	verified
+повестка дня	议程		news		manual	verified
+заголовок	标题		news		manual	verified
+передовица	社论	редакционная статья	news	口语，指报纸头版社论	manual	verified
+опровержение	辟谣声明	否认	news		manual	verified
+корреспондент	记者	通讯员	news		manual	verified
+выпуск новостей	新闻节目		news		manual	verified
+обстоятельство	情况	情节	general		manual	verified
+преимущество	优势	优点	general		manual	verified
+недостаток	缺点	不足	general		manual	verified
+условие	条件		general		manual	verified
+возможность	可能性	机会	general		manual	verified
+причина	原因		general		manual	verified
+следствие	后果	侦查	general	следствие = consequence / investigation	manual	verified
+стипендия	奖学金	助学金	education		manual	verified
+курсовая работа	课程论文		education		manual	verified
+дипломная работа	毕业论文		education		manual	verified
+производственная практика	实习	生产实习	education		manual	verified
+учебный семестр	学期		education		manual	verified
