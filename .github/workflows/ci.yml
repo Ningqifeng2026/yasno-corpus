@@ -1,0 +1,25 @@
+name: corpus-ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install test deps
+        run: python -m pip install pytest
+      - name: Validate corpus data
+        run: python -m yasno_corpus.validate --strict
+      - name: Run tests
+        run: python -m pytest yasno_corpus/tests -q
+      - name: Build dist
+        run: python -m yasno_corpus.build

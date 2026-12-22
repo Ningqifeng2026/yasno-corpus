@@ -1,0 +1,158 @@
+# Yasno ru-zh corpus（ясно 俄汉语料库）
+
+[![License: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-brightgreen.svg)](LICENSE-CC-BY-4.0.txt)
+[![License: GPL v3](https://img.shields.io/badge/code-GPL%203.0-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/data-v1.1.0-orange.svg)](CHANGELOG.md)
+[![Python](https://img.shields.io/badge/python-%E2%89%A53.9-3776AB.svg)](pyproject.toml)
+
+> 一个开放、可机读、可复现的**俄汉双语共享语料资产**：平行句、专名/地名/机构名对照、术语表、不变格外来词表，以及带标签的翻译评测集。
+> 语料数据以 **CC-BY-4.0** 发布，代码以 **GPL-3.0** 发布。
+
+本仓库由 [yasnosub](https://github.com/Ningqifeng2026/yasnosub)（Yasno「ясно」俄语实时字幕 / 精读阅读器）拆分而来，现在是**独立维护的项目**：任何俄汉翻译、精读、字幕、词典、教学项目都可以直接使用或引用它。
+
+---
+
+## 数据一览（v1.1.0）
+
+| 文件 | 内容 | 条数 | 说明 |
+|---|---|---:|---|
+| `yasno_corpus/data/sentences.tsv` | 俄汉平行句（原创新写） | **300** | 覆盖 11 个领域、A1–C1 难度 |
+| `yasno_corpus/data/eval_benchmark_v1.tsv` | 翻译评测集 | **100** | 16 种难点标签全覆盖，每条可多标签 |
+| `yasno_corpus/data/names.tsv` | 专名 / 地名 / 机构名 | **636** | 俄中互译 + 英文/拉丁音译备选（`alt`） |
+| `yasno_corpus/data/terms.tsv` | 领域术语表 | **297** | 科技 / 商务 / 法律 / 语言 / 科学 / 医疗 / 旅游 / 教育 / 新闻 |
+| `yasno_corpus/data/loanwords.tsv` | 外来词与特殊变格词 | **150** | 不变格词（格 83 条）与只有复数的词（30 条） |
+
+**平行句领域分布**：日常 69、旅游 34、商务 30、科技 25、语言 24、教育 21、新闻 21、综合 21、科学 20、医疗 18、文学 17。
+**评测集标签分布**：格 19、数词 19、否定 19、介词 17、术语 16、语气词 16、口语 14、长句 13、语序 13、短句 10、体 10、地名 10、标点 9、成语 7、多义 7、人名 5。
+**专名状态**：`verified` 596 条（已校对）/ `review` 40 条（音译待校对，欢迎 PR 修正）。
+**外来词**：不变格 83（含 31 条缩略语，如 США / МГУ / СМИ / РЖД / ПВО）、变格 67（按性别：m 68、n 36、pl 30、f 14、mf 2）。
+**术语领域分布**：business 69、tech 67、language 59、travel 32、science 22、health 18、education 9、news 8、general 8、legal 5。
+
+> 外部来源（Tatoeba 等）不进仓库，也不计入上面的条数；用 `yasno_corpus.tools.fetch_tatoeba` 拉取到 `sources/`，构建时用 `--with-sources` 一起打包。
+
+---
+
+## 快速上手
+
+### 作为 Python 包
+
+```bash
+pip install git+https://github.com/Ningqifeng2026/yasno-corpus.git
+# 或者直接 clone 后把仓库根目录加进 sys.path
+```
+
+```python
+from yasno_corpus import Corpus, get_corpus
+
+c = get_corpus()            # 单例，默认读包内 data/*.tsv
+print(c.stats())            # {'names': 636, 'terms': 297, 'loanwords': 150, 'sentences': 300, 'eval': 100}
+
+c.lookup_name("Пушкин")     # -> {'ru': 'Пушкин', 'zh': '普希金', ...}
+c.lookup_term("инфляция")   # -> {'ru': 'инфляция', 'zh': '通货膨胀', 'domain': 'business', ...}
+c.lookup_loanword("какао")  # -> {'ru': 'какао', 'gender': 'n', 'declension': 'indecl', 'zh': '可可', ...}
+c.lookup_zh("海参崴")        # 反向查（中文 → 词条列表）
+c.search("Владивосток")     # 模糊查，跨所有名词/术语/外来词表
+
+c.names(); c.terms(); c.loanwords()   # 每张表的完整行（dict 列表）
+c.sentences()                         # 平行句
+c.eval_set()                          # 评测集
+c.table("names")                      # 按表名取
+
+from yasno_corpus import iter_pairs
+for row in iter_pairs():              # 统一遍历平行句 {"id","ru","zh","domain","level","license","source"}
+    ...
+```
+
+或者不装包，直接用 `data/*.tsv`：UTF-8、LF 换行、首行表头、`\t` 分隔、不加引号；多值字段（`alt`、`tags`）用 `|` 分隔；以 `#` 开头的行视为注释。
+
+### 命令行
+
+```bash
+# 校验（表头 / 枚举 / 主键重复 / 长度上限 / 俄中相同等）
+python -m yasno_corpus.validate
+python -m yasno_corpus.validate --strict --json
+
+# 构建分发文件 → dist/（JSONL + SQLite + manifest.json）
+python -m yasno_corpus.build                 # 只打仓库内数据
+python -m yasno_corpus.build --with-sources  # 把 sources/*.tsv 也打进去
+
+# 评测：字符级 BLEU + chrF（NFKC / 大小写 / 标点归一化）
+python -m yasno_corpus.evaluate --hyp hyp.jsonl --out report.json
+# hyp.jsonl 每行 {"id": "ev-0001", "text": "..."}；或 hyp.txt 按行与评测集顺序对齐
+python -m yasno_corpus.evaluate --hyp hyp.jsonl --tag place   # 只看某一类难点
+
+# 拉取外部 Tatoeba 俄汉句对 → sources/tatoeba_ru_zh.tsv
+python -m yasno_corpus.tools.fetch_tatoeba --limit 2000
+```
+
+### 分发产物（`dist/`，随 Release 提供）
+
+| 文件 | 内容 |
+|---|---|
+| `ru-zh-corpus-v1.jsonl` | 所有专名 / 术语 / 外来词 / 平行句，一行一条，带 `kind` 字段 |
+| `benchmark-v1.jsonl` | 评测集 |
+| `ru-zh-corpus-v1.sqlite` | 同样的内容，方便离线 SQL 查询 |
+| `manifest.json` | 条数、sha256、许可证、生成时间 |
+
+---
+
+## 表结构
+
+**`names.tsv`** — `ru, zh, alt, type, gender, note, source, status`
+`type ∈ {person, given_m, given_f, place, org, other}`；`gender ∈ {m, f, mf, ""}`；`status ∈ {verified, review}`；`alt` 为 `|` 分隔的备选译名（如英语/拉丁转写）。
+
+**`terms.tsv`** — `ru, zh, alt, domain, note, source, status`
+`domain ∈ {daily, tech, travel, business, news, literature, education, health, science, language, general, legal}`。
+
+**`loanwords.tsv`** — `ru, gender, declension, zh, example, note, source`
+`gender ∈ {m, f, mf, n, pl, ""}`；`declension ∈ {indecl, decl}`；`example` 为一条含该词的短例句。
+
+**`sentences.tsv`** — `id, ru, zh, domain, level, license, source`
+`id` 形如 `sn-0001`；`level ∈ {A1, A2, B1, B2, C1, C2}`。
+
+**`eval_benchmark_v1.tsv`** — `id, ru, zh, tags, license, source`
+`id` 形如 `ev-0001`；`tags` 用 `|` 分隔，取值来自
+`case, aspect, numeral, negation, preposition, word_order, particle, punct, name, place, term, idiom, colloquial, polysemy, short, long`。
+
+`license ∈ {CC-BY-4.0, CC-BY-SA-4.0, CC-BY-2.0-FR, CC0-1.0}`（外部句子保留其原始许可）。
+校验常量集中在 [`yasno_corpus/schema.py`](yasno_corpus/schema.py)。
+
+---
+
+## 数据来源与许可
+
+- 本仓库内 `sentences.tsv` / `eval_benchmark_v1.tsv` / `names.tsv` / `terms.tsv` / `loanwords.tsv` 均为**原创人工编写**（`source` 为 `manual` / `yasno-original`），以 **CC-BY-4.0** 授权，署名：`大连逍遥游咨询服务有限公司（Yasno）`。
+- `sources/` 下的外部数据（如 Tatoeba）**不进入本仓库**，每行自带 `license` 字段，使用时请遵守其原始许可（Tatoeba 句子为 CC-BY-2.0-FR）。
+- **代码**（`yasno_corpus/*.py`、工具与测试）以 **GPL-3.0** 授权，见 [`LICENSE`](LICENSE)；**数据**见 [`LICENSE-CC-BY-4.0.txt`](LICENSE-CC-BY-4.0.txt)。
+- 明确标注 `status=review` 的专名音译可能不够准确，使用前请复核。
+
+---
+
+## 贡献
+
+欢迎 PR 扩充或勘误，规则很简单：
+
+1. 改 `yasno_corpus/data/` 下对应的 TSV，保持列数、表头和枚举值不变；不要加引号，空字段留空即可。
+2. 新增专名请尽量给出 `source` 与 `status`（不确定的音译标 `review`，并在 `note` 写明「音译待校对」）。
+3. 新增平行句需原创或来自明确允许再分发的来源，并填写 `license`、`source`、`domain`、`level`。
+4. 本地跑 `python -m yasno_corpus.validate` 与 `python -m pytest yasno_corpus/tests -q`，通过后再提交。
+5. 若改动了 `schema.py` 的枚举或表结构，请同步更新测试和本 README。
+
+版本变化见 [`CHANGELOG.md`](CHANGELOG.md)。
+
+---
+
+## 引用
+
+见 [`CITATION.cff`](CITATION.cff)：
+
+```
+大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.1.0) [Data set]. CC-BY-4.0.
+https://github.com/Ningqifeng2026/yasno-corpus
+```
+
+---
+
+## 与 yasnosub 的关系
+
+Yasno 主项目（俄语实时字幕 / Yasno Reader 精读阅读器）在可选的情况下会读取本语料库做专名与术语查词；两者分开发布、各自独立演进。阅读器在未安装本语料库时会自动降级，不影响使用。
