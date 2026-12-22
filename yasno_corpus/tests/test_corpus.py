@@ -44,7 +44,7 @@ def test_tables_non_trivial(corpus):
     assert stats["loanwords"] >= 250
     assert stats["sentences"] >= 600
     assert stats["eval"] >= 180
-    assert stats["lexicon"] >= 1500
+    assert stats["lexicon"] >= 2500
 
 def test_eval_covers_all_tags(corpus):
     seen = set()
@@ -159,7 +159,7 @@ def test_build_manifest(tmp_path):
     assert len(lines) == sum(
         counts[k] for k in ("names", "terms", "loanwords", "sentences", "lexicon")
     )
-    assert counts["lexicon"] >= 1500
+    assert counts["lexicon"] >= 2500
     assert {r["kind"] for r in lines} == {"names", "terms", "loanwords", "sentences", "lexicon"}
     lex_recs = [r for r in lines if r["kind"] == "lexicon"]
     assert all("stress" in r and "pos" in r for r in lex_recs)
@@ -182,7 +182,7 @@ def test_build_sqlite_roundtrip(tmp_path):
         row = conn.execute("SELECT zh FROM terms WHERE ru = ?", ("сервер",)).fetchone()
         assert row and row[0] == "服务器"
         n_lex = conn.execute("SELECT COUNT(*) FROM lexicon").fetchone()[0]
-        assert n_lex >= 1500
+        assert n_lex >= 2500
         row = conn.execute("SELECT zh FROM lexicon WHERE ru = ?", ("молоко",)).fetchone()
         assert row and row[0] == "牛奶"
     finally:
@@ -496,7 +496,7 @@ def test_distributions_matches_stats(corpus):
     verb_rows = [r for r in corpus.lexicon() if r["pos"] == "verb"]
     assert sum(lex["aspects"].values()) == len(verb_rows)
     assert set(lex["aspects"]) <= set(schema.ASPECTS) | {"—"}
-    assert lex["with_examples"] >= 1500
+    assert lex["with_examples"] >= 2500
     assert lex["with_notes"] >= 800
     assert lex["pairs"] >= 200
     # 可直接 json.dumps / 可还原
@@ -680,7 +680,7 @@ def test_audit_cli_detects_problems_in_temp_dataset(tmp_path, capsys):
 
 def test_lexicon_rows_well_formed(corpus):
     lex = corpus.lexicon()
-    assert len(lex) >= 1500
+    assert len(lex) >= 2500
     seen = set()
     for r in lex:
         assert r["pos"] in schema.PARTS_OF_SPEECH, r
