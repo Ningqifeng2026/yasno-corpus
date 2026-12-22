@@ -733,3 +733,176 @@ ru	zh	alt	type	gender	note	source	status
 Дагестан	达吉斯坦		place		共和国	manual	verified
 Поволжье	伏尔加河流域		place		地区	manual	verified
 Алтай	阿尔泰		place		山脉与地区	manual	verified
+Дон	顿河		place		河名（流入亚速海）	manual	verified
+Обь	鄂毕河		place		俄罗斯河流	manual	verified
+Енисей	叶尼塞河		place		俄罗斯河流	manual	verified
+Лена	勒拿河		place		俄罗斯河流	manual	verified
+Амур	阿穆尔河（黑龙江）		place		界河，中国称黑龙江	manual	verified
+Иртыш	额尔齐斯河		place		河流	manual	verified
+Ладожское озеро	拉多加湖		place		欧洲最大淡水湖	manual	verified
+Загреб	萨格勒布		place		克罗地亚首都	manual	verified
+Ташкент	塔什干		place		乌兹别克斯坦首都	manual	verified
+Салехард	萨列哈尔德		place		亚马尔-涅涅茨自治区首府	manual	verified
+Анадырь	阿纳德尔		place		楚科奇自治区首府	manual	verified
+Нальчик	纳尔奇克		place		卡巴尔达-巴尔卡尔共和国首府	manual	verified
+Черкесск	切尔克斯克		place		卡拉恰伊-切尔克斯共和国首府	manual	verified
+Элиста	埃利斯塔		place		卡尔梅克共和国首府	manual	verified
+Кызыл	克孜勒		place		图瓦共和国首府	manual	verified
+Симферополь	辛菲罗波尔		place		克里米亚半岛城市	manual	verified
+Керчь	刻赤		place		克里米亚半岛港口城市	manual	verified
+Феодосия	费奥多西亚		place		克里米亚半岛城市	manual	verified
+Балаклава	巴拉克拉瓦		place		塞瓦斯托波尔辖区城镇	manual	verified
+Судак	苏达克		place		克里米亚半岛城市	manual	verified
+Евпатория	叶夫帕托里亚		place		克里米亚半岛城市	manual	verified
+Туркмения	土库曼斯坦		place		国家	manual	verified
+Словакия	斯洛伐克		place		国家	manual	verified
+Ирак	伊拉克		place		国家	manual	verified
+Рейкьявик	雷克雅未克		place		冰岛首都	manual	verified
+Эдинбург	爱丁堡		place		苏格兰首府	manual	verified
+Ливерпуль	利物浦		place		英国城市	manual	verified
+Валенсия	瓦伦西亚		place		西班牙城市	manual	verified
+Севилья	塞维利亚		place		西班牙城市	manual	verified
+Турин	都灵		place		意大利城市	manual	verified
+Лион	里昂		place		法国城市	manual	verified
+Ницца	尼斯		place		法国城市	manual	verified
+Бордо	波尔多		place		法国城市	manual	verified
+Страсбург	斯特拉斯堡		place		法国城市	manual	verified
+Базель	巴塞尔		place		瑞士城市	manual	verified
+Роттердам	鹿特丹		place		荷兰城市	manual	verified
+Гётеборг	哥德堡		place		瑞典城市	manual	verified
+Берген	卑尔根		place		挪威城市	manual	verified
+Краков	克拉科夫		place		波兰城市	manual	verified
+Вроцлав	弗罗茨瓦夫		place		波兰城市	manual	verified
+Гданьск	格但斯克		place		波兰城市	manual	verified
+Братислава	布拉迪斯拉发		place		斯洛伐克首都	manual	verified
+Любляна	卢布尔雅那		place		斯洛文尼亚首都	manual	verified
+Сараево	萨拉热窝		place		波黑首都	manual	verified
+Скопье	斯科普里		place		北马其顿首都	manual	verified
+Тирана	地拉那		place		阿尔巴尼亚首都	manual	verified
+Батуми	巴统		place		格鲁吉亚城市	manual	verified
+Самарканд	撒马尔罕		place		乌兹别克斯坦城市	manual	verified
+Бухара	布哈拉		place		乌兹别克斯坦城市	manual	verified
+Караганда	卡拉干达		place		哈萨克斯坦城市	manual	verified
+Актобе	阿克托别		place		哈萨克斯坦城市	manual	verified
+Шымкент	奇姆肯特		place		哈萨克斯坦城市	manual	verified
+Улан-Батор	乌兰巴托		place		蒙古国首都	manual	verified
+Дакка	达卡		place		孟加拉国首都	manual	verified
+Катманду	加德满都		place		尼泊尔首都	manual	verified
+Исламабад	伊斯兰堡		place		巴基斯坦首都	manual	verified
+Дубай	迪拜		place		阿联酋城市	manual	verified
+Абу-Даби	阿布扎比		place		阿联酋首都	manual	verified
+Доха	多哈		place		卡塔尔首都	manual	verified
+Тель-Авив	特拉维夫		place		以色列城市	manual	verified
+Иерусалим	耶路撒冷		place		城市	manual	verified
+Рабат	拉巴特		place		摩洛哥首都	manual	verified
+Хартум	喀土穆		place		苏丹首都	manual	verified
+Аккра	阿克拉		place		加纳首都	manual	verified
+Йоханнесбург	约翰内斯堡		place		南非城市	manual	verified
+Кито	基多		place		厄瓜多尔首都	manual	verified
+Монтевидео	蒙得维的亚		place		乌拉圭首都	manual	verified
+Асунсьон	亚松森		place		巴拉圭首都	manual	verified
+Васнецов	瓦斯涅佐夫		person	m	画家（《勇士》）	manual	verified
+Барышников	巴雷什尼科夫		person	m	芭蕾舞蹈家	manual	verified
+Бородин	鲍罗丁		person	m	作曲家、化学家	manual	verified
+Даргомыжский	达尔戈梅日斯基		person	m	作曲家	manual	verified
+Балакирев	巴拉基列夫		person	m	作曲家	manual	verified
+Кюи	居伊		person	m	作曲家	manual	verified
+Рубинштейн	鲁宾斯坦		person	m	钢琴家、作曲家	manual	verified
+Скрябин	斯克里亚宾		person	m	作曲家	manual	verified
+Танеев	塔涅耶夫		person	m	作曲家	manual	verified
+Глазунов	格拉祖诺夫		person	m	作曲家	manual	verified
+Лядов	利亚多夫		person	m	作曲家	manual	verified
+Крамской	克拉姆斯科伊		person	m	画家	manual	verified
+Перов	彼罗夫		person	m	画家	manual	verified
+Поленов	波列诺夫		person	m	画家	manual	verified
+Саврасов	萨夫拉索夫		person	m	画家	manual	verified
+Врубель	弗鲁别利		person	m	画家	manual	verified
+Рерих	列里赫		person	m	画家	manual	verified
+Петров-Водкин	彼得罗夫-沃德金		person	m	画家	manual	verified
+Грабарь	格拉巴里		person	m	画家、美术史家	manual	verified
+Кустодиев	库斯托季耶夫		person	m	画家	manual	verified
+Бенуа	伯努瓦		person	m	画家、艺术评论家	manual	verified
+Дягилев	佳吉列夫		person	m	艺术活动家（俄罗斯芭蕾舞团）	manual	verified
+Лихачёв	利哈乔夫		person	m	语文学家	manual	verified
+Ландау	朗道		person	m	物理学家（诺贝尔奖）	manual	verified
+Тамм	塔姆		person	m	物理学家（诺贝尔奖）	manual	verified
+Семёнов	谢苗诺夫		person	m	化学家（诺贝尔奖）	manual	verified
+Харитон	哈里顿		person	m	物理学家	manual	verified
+Зельдович	泽尔多维奇		person	m	物理学家	manual	verified
+Гинзбург	金兹堡		person	m	物理学家（诺贝尔奖）	manual	verified
+Абрикосов	阿布里科索夫		person	m	物理学家（诺贝尔奖）	manual	verified
+Прохоров	普罗霍罗夫		person	m	物理学家（诺贝尔奖）	manual	verified
+Басов	巴索夫		person	m	物理学家（诺贝尔奖）	manual	verified
+Вавилова	瓦维洛娃		person	f	物理学家（留德米拉·瓦维洛娃）	manual	verified
+Тимофеев-Ресовский	季莫费耶夫-列索夫斯基		person	m	生物学家	manual	verified
+Мичурин	米丘林		person	m	植物育种学家	manual	verified
+Гамалея	加马列亚		person	m	微生物学家	manual	verified
+Чумаков	丘马科夫		person	m	病毒学家	manual	verified
+Рубцов	鲁布佐夫		person	m	诗人	manual	verified
+Симонов	西蒙诺夫		person	m	作家、诗人	manual	verified
+Хлебников	赫列布尼科夫		person	m	诗人（未来派）	manual	verified
+Северянин	谢韦里亚宁		person	m	诗人	manual	verified
+Кручёных	克鲁乔内赫		person	m	诗人（未来派）	manual	verified
+Введенский	韦坚斯基		person	m	诗人（奥贝里乌）	manual	verified
+Кушнер	库什纳		person	m	诗人	manual	verified
+Сорокин	索罗金		person	m	作家	manual	verified
+Быков	贝科夫		person	m	作家	manual	verified
+Водолазкин	沃多拉兹金		person	m	作家	manual	verified
+Яхина	亚西娜		person	f	作家（《祖列伊哈睁开眼》）	manual	verified
+Глуховский	格卢霍夫斯基		person	m	作家	manual	verified
+Прилепин	普里列平		person	m	作家	manual	verified
+Шаргунов	沙尔古诺夫		person	m	作家	manual	verified
+Совет Безопасности	安全理事会		org		联合国安理会；亦指俄联邦安全会议，视语境	manual	verified
+Всемирная торговая организация	世界贸易组织		org			manual	verified
+Международный валютный фонд	国际货币基金组织		org			manual	verified
+Первый канал	第一频道		org		俄罗斯电视一台	manual	verified
+Конституционный суд	宪法法院		org			manual	verified
+Верховный суд	最高法院		org			manual	verified
+Центральный банк	中央银行		org			manual	verified
+Пенсионный фонд	养老基金		org			manual	verified
+Федеральная налоговая служба	联邦税务局		org			manual	verified
+Министерство иностранных дел	外交部		org			manual	verified
+Министерство обороны	国防部		org			manual	verified
+Пятёрочка	五分超市		org		俄罗斯连锁超市	manual	verified
+Тинькофф	Tinkoff（京科夫银行）		org			manual	verified
+ВКонтакте	VK（俄罗斯社交网络）		org			manual	verified
+Одноклассники	同班同学网（OK.ru）		org			manual	verified
+Госуслуги	国家服务门户		org		俄罗斯公共服务网站	manual	verified
+РАНХиГС	俄罗斯联邦总统直属国民经济与国家行政学院		org			manual	verified
+МИФИ	莫斯科工程物理学院		org			manual	verified
+Новатэк	诺瓦泰克		org		俄罗斯天然气公司	manual	verified
+Богдан	波格丹		given_m	m		manual	verified
+Герман	格尔曼		given_m	m		manual	verified
+Ефим	叶菲姆		given_m	m		manual	verified
+Захар	扎哈尔		given_m	m		manual	verified
+Иосиф	约瑟夫		given_m	m		manual	verified
+Макар	马卡尔		given_m	m		manual	verified
+Назар	纳扎尔		given_m	m		manual	verified
+Платон	柏拉图		given_m	m		manual	verified
+Родион	罗季昂		given_m	m		manual	verified
+Савелий	萨韦利		given_m	m		manual	verified
+Святослав	斯维亚托斯拉夫		given_m	m		manual	verified
+Тарас	塔拉斯		given_m	m		manual	verified
+Тимур	铁木尔		given_m	m		manual	verified
+Трофим	特罗菲姆		given_m	m		manual	verified
+Эмиль	埃米尔		given_m	m		manual	verified
+Лука	卢卡		given_m	m		manual	verified
+Александра	亚历山德拉		given_f	f		manual	verified
+Алёна	阿廖娜		given_f	f		manual	verified
+Варвара	瓦尔瓦拉		given_f	f		manual	verified
+Софья	索菲娅		given_f	f		manual	verified
+Ульяна	乌里扬娜		given_f	f		manual	verified
+Василиса	瓦西里萨		given_f	f		manual	verified
+Диана	季阿娜		given_f	f		manual	verified
+Жанна	让娜		given_f	f		manual	verified
+Карина	卡琳娜		given_f	f		manual	verified
+Лилия	莉莉娅		given_f	f		manual	verified
+Майя	玛雅		given_f	f		manual	verified
+Таисия	塔伊西娅		given_f	f		manual	verified
+Ангелина	安吉丽娜		given_f	f		manual	verified
+Клавдия	克拉夫季娅		given_f	f		manual	verified
+Роза	罗莎		given_f	f		manual	verified
+Римма	里玛		given_f	f		manual	verified
+Инга	英加		given_f	f		manual	verified
+Эльвира	埃尔薇拉		given_f	f		manual	verified
+Элина	埃莉娜		given_f	f		manual	verified

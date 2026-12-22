@@ -7,7 +7,7 @@
 
 from __future__ import annotations
 
-VERSION = "1.4.0"
+VERSION = "1.5.0"
 CORPUS_NAME = "Yasno ru-zh corpus"
 CORPUS_URL = "https://github.com/Ningqifeng2026/yasno-corpus"
 DATA_LICENSE = "CC-BY-4.0"
@@ -76,6 +76,8 @@ DOMAINS = {
     "daily", "tech", "travel", "business", "news", "literature",
     "education", "health", "science", "language", "general",
 }
+#: 术语表允许的领域：在句子领域之外多一个 legal（法律）
+TERM_DOMAINS = DOMAINS | {"legal"}
 
 #: 评测集标签（tags 列用 | 分隔）
 EVAL_TAGS = {

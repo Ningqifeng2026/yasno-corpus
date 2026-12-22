@@ -361,3 +361,85 @@ ru	zh	alt	domain	note	source	status
 дипломная работа	毕业论文		education		manual	verified
 производственная практика	实习	生产实习	education		manual	verified
 учебный семестр	学期		education		manual	verified
+диабет	糖尿病		health	医学术语	manual	verified
+инсульт	中风		health	医学术语	manual	verified
+инфаркт	心肌梗死		health	医学术语	manual	verified
+анемия	贫血		health	医学术语	manual	verified
+мигрень	偏头痛		health	医学术语	manual	verified
+антибиотик	抗生素		health	医学术语	manual	verified
+анестезия	麻醉		health	医学术语	manual	verified
+реабилитация	康复		health	医学术语	manual	verified
+профилактика	预防		health	医学术语	manual	verified
+компромисс	妥协		general	通用词汇	manual	verified
+приоритет	优先事项		general	通用词汇	manual	verified
+эффективность	效率		general	通用词汇	manual	verified
+перспектива	前景		general	通用词汇	manual	verified
+инициатива	倡议		general	通用词汇	manual	verified
+альтернатива	替代方案		general	通用词汇	manual	verified
+консенсус	共识		general	通用词汇	manual	verified
+риск	风险		general	通用词汇	manual	verified
+ресурс	资源		general	通用词汇	manual	verified
+критерий	标准		general	通用词汇	manual	verified
+фактор	因素		general	通用词汇	manual	verified
+тенденция	趋势		general	通用词汇	manual	verified
+гравитация	引力		science	科学	manual	verified
+изотоп	同位素		science	科学	manual	verified
+фермент	酶		science	科学	manual	verified
+геном	基因组		science	科学	manual	verified
+спектр	光谱		science	科学	manual	verified
+магнитное поле	磁场		science	科学	manual	verified
+эволюция	进化		science	科学	manual	verified
+нейрон	神经元		science	科学	manual	verified
+фотосинтез	光合作用		science	科学	manual	verified
+реферат	课程论文		education	教育	manual	verified
+выпускник	毕业生		education	教育	manual	verified
+перемена	课间休息		education	教育	manual	verified
+обозреватель	评论员		news	新闻	manual	verified
+интервью	采访		news	新闻	manual	verified
+огласка	公开披露		news	新闻	manual	verified
+чрезвычайное положение	紧急状态		news	新闻	manual	verified
+присяжный заседатель	陪审员		legal	法律	manual	verified
+исковая давность	诉讼时效		legal	法律	manual	verified
+договор купли-продажи	买卖合同		legal	法律	manual	verified
+эпос	史诗		literature	文学	manual	verified
+лирика	抒情诗		literature	文学	manual	verified
+метафора	隐喻		literature	文学	manual	verified
+гипербола	夸张		literature	文学	manual	verified
+сюжет	情节		literature	文学	manual	verified
+персонаж	人物		literature	文学	manual	verified
+эпилог	尾声		literature	文学	manual	verified
+пролог	序幕		literature	文学	manual	verified
+будильник	闹钟		daily	日常	manual	verified
+посудомоечная машина	洗碗机		daily	日常	manual	verified
+микроволновая печь	微波炉		daily	日常	manual	verified
+стиральный порошок	洗衣粉		daily	日常	manual	verified
+стартап	初创公司		business	商务	manual	verified
+аллерголог	过敏科医生		health	医学术语	manual	verified
+кардиолог	心脏病医生		health	医学术语	manual	verified
+хирург	外科医生		health	医学术语	manual	verified
+таблетка	药片		health	医学术语	manual	verified
+кашель	咳嗽		health	医学术语	manual	verified
+вероятность	概率		general	通用词汇	manual	verified
+противоречие	矛盾		general	通用词汇	manual	verified
+обоснование	论证		general	通用词汇	manual	verified
+последствие	后果		general	通用词汇	manual	verified
+вещество	物质		science	科学	manual	verified
+электрон	电子		science	科学	manual	verified
+галактика	星系		science	科学	manual	verified
+экзопланета	系外行星		science	科学	manual	verified
+катализатор	催化剂		science	科学	manual	verified
+мутация	突变		science	科学	manual	verified
+диссертация	学位论文		education	教育	manual	verified
+пересдача	补考		education	教育	manual	verified
+пресс-служба	新闻处		news	新闻	manual	verified
+эссе	随笔		literature	文学	manual	verified
+басня	寓言		literature	文学	manual	verified
+трагедия	悲剧		literature	文学	manual	verified
+эпитет	修饰语		literature	文学	manual	verified
+кульминация	高潮		literature	文学	manual	verified
+пылесос	吸尘器		daily	日常	manual	verified
+утюг	熨斗		daily	日常	manual	verified
+кастрюля	锅		daily	日常	manual	verified
+аукцион	拍卖		business	商务	manual	verified
+сафари	游猎		travel	旅游	manual	verified
+круиз	邮轮旅行		travel	旅游	manual	verified

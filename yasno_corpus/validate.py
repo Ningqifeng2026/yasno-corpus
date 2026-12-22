@@ -78,6 +78,9 @@ def _check_enums(kind: str, row: Dict[str, str], where: str, rep: Report) -> Non
             rep.errors.append("%s: level=%r 不在 A1..C2 内" % (where, row["level"]))
         if row["domain"] not in schema.DOMAINS:
             rep.errors.append("%s: domain=%r 不在词表内" % (where, row["domain"]))
+    if kind == "terms":
+        if row["domain"] not in schema.TERM_DOMAINS:
+            rep.errors.append("%s: domain=%r 不在术语领域词表内" % (where, row["domain"]))
     if kind == "eval":
         for tag in filter(None, row["tags"].split("|")):
             if tag not in schema.EVAL_TAGS:

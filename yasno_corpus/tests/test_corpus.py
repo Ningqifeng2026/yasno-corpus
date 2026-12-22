@@ -39,11 +39,11 @@ def test_validate_data_ok():
 
 def test_tables_non_trivial(corpus):
     stats = corpus.stats()
-    assert stats["names"] >= 730
-    assert stats["terms"] >= 360
-    assert stats["loanwords"] >= 165
-    assert stats["sentences"] >= 380
-    assert stats["eval"] >= 140
+    assert stats["names"] >= 900
+    assert stats["terms"] >= 440
+    assert stats["loanwords"] >= 210
+    assert stats["sentences"] >= 500
+    assert stats["eval"] >= 160
 
 def test_eval_covers_all_tags(corpus):
     seen = set()
@@ -172,7 +172,7 @@ def test_build_sqlite_roundtrip(tmp_path):
     conn = sqlite3.connect(str(tmp_path / "ru-zh-corpus-v1.sqlite"))
     try:
         n = conn.execute("SELECT COUNT(*) FROM names").fetchone()[0]
-        assert n >= 730
+        assert n >= 900
         row = conn.execute("SELECT zh FROM terms WHERE ru = ?", ("сервер",)).fetchone()
         assert row and row[0] == "服务器"
     finally:
@@ -440,3 +440,93 @@ def test_lookup_cli_sentences_only():
     assert res["sentences"], "应至少有包含 Москва 的例句"
     assert all(s["kind"] == "sentence" for s in res["sentences"])
     assert all("Москва" in s["ru"] for s in res["sentences"])
+
+
+# ---------------------------------------------------------------- 分布统计（stats）
+
+def test_distributions_matches_stats(corpus):
+    d = corpus.distributions()
+    st = corpus.stats()
+    assert d["version"] == schema.VERSION
+    assert d["totals"] == st
+    # 句子：难度 / 领域 / 难度×领域矩阵 三者的总数都应等于句子总数
+    sent = d["sentences"]
+    assert sum(sent["levels"].values()) == st["sentences"]
+    assert sum(sent["domains"].values()) == st["sentences"]
+    assert list(sent["levels"]) == ["A1", "A2", "B1", "B2", "C1", "C2"]
+    matrix = sent["matrix"]
+    assert list(matrix) == ["A1", "A2", "B1", "B2", "C1", "C2"]
+    assert sum(sum(row.values()) for row in matrix.values()) == st["sentences"]
+    for lv, row in matrix.items():
+        assert sum(row.values()) == sent["levels"][lv], lv
+    # 评测集：16 个标签全部有覆盖
+    tags = d["eval"]["tags"]
+    assert set(schema.EVAL_TAGS) <= set(tags)
+    assert all(v > 0 for v in tags.values())
+    # 专名 / 术语 / 外来词
+    assert sum(d["names"]["types"].values()) == st["names"]
+    assert sum(d["names"]["statuses"].values()) == st["names"]
+    assert set(d["names"]["types"]) <= set(schema.NAME_TYPES)
+    assert sum(d["terms"]["domains"].values()) == st["terms"]
+    assert set(d["terms"]["domains"]) <= set(schema.TERM_DOMAINS)
+    loans = d["loanwords"]
+    assert sum(loans["declensions"].values()) == st["loanwords"]
+    assert sum(loans["genders"].values()) == st["loanwords"]
+    assert set(loans["declensions"]) <= set(schema.LOAN_DECLENSIONS)
+    assert set(loans["genders"]) <= set(schema.LOAN_GENDERS) | {"—"}
+    # 可直接 json.dumps / 可还原
+    assert json.loads(json.dumps(d, ensure_ascii=False)) == d
+
+
+def test_terms_domains_include_legal(corpus):
+    domains = {r["domain"] for r in corpus.terms()}
+    assert "legal" in domains
+    assert domains <= set(schema.TERM_DOMAINS)
+    assert "legal" not in schema.DOMAINS  # 句子表不使用 legal
+
+
+def test_stats_cli_text(capsys):
+    from yasno_corpus import stats as st
+
+    rc = st.main([])
+    out = capsys.readouterr().out
+    assert rc == 0
+    assert schema.CORPUS_NAME in out
+    assert "难度 × 领域" in out
+    n_tags = len(schema.EVAL_TAGS)
+    assert "标签覆盖 %d/%d" % (n_tags, n_tags) in out
+    # 中文渲染：难度顺序 A1..C2、外来词变格/性别
+    assert "A1" in out and "C2" in out
+    assert "不变格" in out and "阳性" in out
+
+
+def test_stats_cli_json(capsys):
+    from yasno_corpus import stats as st
+
+    rc = st.main(["--json"])
+    out = capsys.readouterr().out
+    assert rc == 0
+    data = json.loads(out)
+    assert data["version"] == schema.VERSION
+    assert data["totals"]["sentences"] >= 500
+    assert data["totals"]["eval"] >= 160
+    assert sum(data["sentences"]["domains"].values()) == data["totals"]["sentences"]
+    assert len(data["eval"]["tags"]) >= len(schema.EVAL_TAGS)
+
+
+def test_stats_cli_data_dir(tmp_path, capsys):
+    """--data-dir 指向临时目录：只有表头也能正常输出（全 0）。"""
+    from yasno_corpus import stats as st
+
+    for name, spec in schema.TABLES.items():
+        header = "\t".join(spec["columns"]) + "\n"
+        (tmp_path / spec["file"]).write_text(header, encoding="utf-8", newline="\n")
+    rc = st.main(["--data-dir", str(tmp_path), "--json"])
+    out = capsys.readouterr().out
+    assert rc == 0
+    data = json.loads(out)
+    assert data["totals"]["sentences"] == 0
+    assert data["totals"]["names"] == 0
+    assert data["sentences"]["levels"] == {}
+    assert data["sentences"]["domains"] == {}
+    assert data["eval"]["tags"] == {}

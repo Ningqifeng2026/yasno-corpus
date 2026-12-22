@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-brightgreen.svg)](LICENSE-CC-BY-4.0.txt)
 [![License: GPL v3](https://img.shields.io/badge/code-GPL%203.0-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/data-v1.4.0-orange.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/data-v1.5.0-orange.svg)](CHANGELOG.md)
 [![Python](https://img.shields.io/badge/python-%E2%89%A53.10-3776AB.svg)](pyproject.toml)
 
 > 一个开放、可机读、可复现的**俄汉双语共享语料资产**：平行句、专名/地名/机构名对照、术语表、不变格外来词表，以及带标签的翻译评测集。
@@ -12,22 +12,23 @@
 
 ---
 
-## 数据一览（v1.4.0）
+## 数据一览（v1.5.0）
 
 | 文件 | 内容 | 条数 | 说明 |
 |---|---|---:|---|
-| `yasno_corpus/data/sentences.tsv` | 俄汉平行句（原创新写） | **380** | 覆盖 11 个领域、A1–C2 难度 |
-| `yasno_corpus/data/eval_benchmark_v1.tsv` | 翻译评测集 | **144** | 16 种难点标签全覆盖，每条可多标签 |
-| `yasno_corpus/data/names.tsv` | 专名 / 地名 / 机构名 | **734** | 俄中互译 + 英文/拉丁音译备选（`alt`） |
-| `yasno_corpus/data/terms.tsv` | 领域术语表 | **362** | 科技 / 商务 / 法律 / 语言 / 科学 / 医疗 / 旅游 / 教育 / 新闻 / 综合 |
-| `yasno_corpus/data/loanwords.tsv` | 外来词与特殊变格词 | **170** | 不变格 87（含 31 条缩略语）与只有复数的词 40 |
+| `yasno_corpus/data/sentences.tsv` | 俄汉平行句（原创新写） | **500** | 覆盖 11 个领域、A1–C2 难度 |
+| `yasno_corpus/data/eval_benchmark_v1.tsv` | 翻译评测集 | **160** | 16 种难点标签全覆盖，每条可多标签 |
+| `yasno_corpus/data/names.tsv` | 专名 / 地名 / 机构名 | **907** | 俄中互译 + 英文/拉丁音译备选（`alt`） |
+| `yasno_corpus/data/terms.tsv` | 领域术语表 | **444** | 商务 / 科技 / 语言 / 科学 / 旅游 / 法律 / 医疗 / 教育 / 新闻 / 综合 / 文学 / 日常 |
+| `yasno_corpus/data/loanwords.tsv` | 外来词与特殊变格词 | **215** | 不变格 105（含 28 条缩略语）与可变格 110（含只有复数的词 40） |
 
-**平行句领域分布**：日常 69、旅游 39、商务 38、科技 33、文学 31、新闻 31、综合 30、语言 29、科学 28、教育 27、医疗 25。
-**平行句难度分布**：A1 16、A2 108、B1 119、B2 69、C1 34、C2 34。
-**评测集标签分布**：短句 24、否定 21、数词 19、格 19、介词 17、语气词 17、长句 17、标点 17、人名 16、术语 16、语序 16、成语 16、多义 16、口语 14、地名 14、体 14。
-**专名类型分布**：地名 353、人物 208、机构 77、男名 55、女名 41；状态全部为 `verified`（已校对）。
-**外来词**：不变格 87（含 31 条缩略语，如 США / МГУ / СМИ / РЖД / ПВО）、变格 83（按性别：m 75、pl 40、n 39、f 14、mf 2）。
-**术语领域分布**：business 69、tech 67、language 59、travel 32、legal 30、news 23、education 23、science 22、general 19、health 18。
+**平行句领域分布**：日常 82、商务 52、旅游 50、科技 43、语言 41、新闻 41、教育 39、综合 39、文学 39、科学 38、医疗 36。
+**平行句难度分布**：A1 36、A2 128、B1 139、B2 89、C1 54、C2 54。
+**评测集标签分布**：短句 27、格 24、否定 23、长句 19、数词 19、语气词 19、介词 19、成语 18、人名 18、多义 18、术语 18、语序 18、标点 17、体 16、口语 16、地名 16。
+**专名类型分布**：地名 421、人物 259、机构 96、男名 71、女名 60；状态全部为 `verified`（已校对）。
+**外来词**：不变格 105（其中 28 条为缩略语，如 США / МГУ / СМИ / РЖД / ПВО / ВИЧ / МЧС）、变格 110（按性别统计：m 104、n 48、pl 40、f 20、mf 3）。
+**术语领域分布**：business 71、tech 67、language 59、science 37、general 35、travel 34、legal 33、health 32、news 28、education 28、literature 13、daily 7。
+**难度 × 领域交叉分布**：运行 `python -m yasno_corpus.stats` 可直接查看完整矩阵（累计分布统计不会随版本漂移）。
 
 > 外部来源（Tatoeba 等）不进仓库，也不计入上面的条数；用 `yasno_corpus.tools.fetch_tatoeba` 拉取到 `sources/`，构建时用 `--with-sources` 一起打包。
 
@@ -46,7 +47,9 @@ pip install git+https://github.com/Ningqifeng2026/yasno-corpus.git
 from yasno_corpus import Corpus, get_corpus
 
 c = get_corpus()            # 单例，默认读包内 data/*.tsv
-print(c.stats())            # {'names': 734, 'terms': 362, 'loanwords': 170, 'sentences': 380, 'eval': 144}
+print(c.stats())            # {'names': 907, 'terms': 444, 'loanwords': 215, 'sentences': 500, 'eval': 160}
+
+c.distributions()           # 分布统计：难度/领域/交叉矩阵/标签/类型/性别（可直接 json.dumps）
 
 c.lookup_name("Пушкин")     # -> {'ru': 'Пушкин', 'zh': '普希金', ...}
 c.lookup_term("инфляция")   # -> {'ru': 'инфляция', 'zh': '通货膨胀', 'domain': 'business', ...}
@@ -72,6 +75,11 @@ for row in iter_pairs():              # 统一遍历平行句 {"id","ru","zh","d
 # 校验（表头 / 枚举 / 主键重复 / 长度上限 / 俄中相同等）
 python -m yasno_corpus.validate
 python -m yasno_corpus.validate --strict --json
+
+# 分布统计：难度 × 领域矩阵、评测集标签覆盖、专名类型、术语领域、外来词变格/性别
+python -m yasno_corpus.stats
+python -m yasno_corpus.stats --json          # 机器可读（等价于 Corpus.distributions()）
+python -m yasno_corpus.stats --data-dir path/to/data
 
 # 构建分发文件 → dist/（JSONL + SQLite + manifest.json）
 python -m yasno_corpus.build                 # 只打仓库内数据
@@ -113,6 +121,36 @@ $ python -m yasno_corpus.lookup 海参崴 --examples 0
       备注：海参崴为传统中文名
 ```
 
+### 分布统计 CLI（`stats`）
+
+`pip install` 之后也可以直接用控制台命令 `yasno-stats`（等价于 `python -m yasno_corpus.stats`）。它把 `Corpus.distributions()` 的结果打印成中文报表，方便核对数据是否「偏科」：句子在难度和领域上是否覆盖均匀、评测集 16 类难点是否都有题、专名/术语/外来词的结构是否合理。
+
+```text
+$ python -m yasno_corpus.stats
+Yasno ru-zh corpus v1.5.0
+总计    平行句 500 · 评测集 160 · 专名 907 · 术语 444 · 外来词 215
+
+平行句 500
+  难度    A1 36 · A2 128 · B1 139 · B2 89 · C1 54 · C2 54
+  领域    日常 82 · 商务 52 · 旅游 50 · 科技 43 · 语言 41 · 新闻 41 · 教育 39 · 综合 39 · 文学 39 · 科学 38 · 医疗 36
+  难度 × 领域
+            日常   旅游   商务   科技   文学   新闻   综合   语言   科学   教育   医疗
+  A1      14   9    1    1    0    0    3    3    0    2    3
+  A2      44   17   8    8    2    6    7    10   4    12   10
+  B1      20   15   20   14   10   11   7    13   10   10   9
+  B2      2    4    12   10   9    11   12   6    11   7    5
+  C1      1    3    6    5    7    6    4    5    7    5    5
+  C2      1    2    5    5    11   7    6    4    6    3    4
+
+评测集 160（标签覆盖 16/16）
+  标签    短句 27 · 格 24 · 否定 23 · 长句 19 · 数词 19 · 语气词 19 · 介词 19 · 成语 18 · 人名 18 · 多义 18 · 术语 18 · 语序 18 · 标点 17 · 体 16 · 口语 16 · 地名 16
+...
+```
+
+- `--json` 输出与 `Corpus.distributions()` 完全一致的 JSON（可管道给 `jq`）；`--data-dir DIR` 指向别的数据目录（例如外部合并语料或只含表头的空表，用来做脚本校验）。
+- 领域、难度、标签、专名类型等中文名映射集中在 `yasno_corpus/stats.py`，新增枚举时在对应字典里补一行即可。
+- 退出码：`0` 成功，`2` 参数错误。
+
 ### 分发产物（`dist/`，随 Release 提供）
 
 | 文件 | 内容 |
@@ -130,7 +168,7 @@ $ python -m yasno_corpus.lookup 海参崴 --examples 0
 `type ∈ {person, given_m, given_f, place, org, other}`；`gender ∈ {m, f, mf, ""}`；`status ∈ {verified, review}`；`alt` 为 `|` 分隔的备选译名（如英语/拉丁转写）。
 
 **`terms.tsv`** — `ru, zh, alt, domain, note, source, status`
-`domain ∈ {daily, tech, travel, business, news, literature, education, health, science, language, general, legal}`。
+`domain ∈ {daily, tech, travel, business, news, literature, education, health, science, language, general, legal}`（`legal` 只用于术语表；句子表不使用，见 `schema.TERM_DOMAINS`）。
 
 **`loanwords.tsv`** — `ru, gender, declension, zh, example, note, source`
 `gender ∈ {m, f, mf, n, pl, ""}`；`declension ∈ {indecl, decl}`；`example` 为一条含该词的短例句。
@@ -175,7 +213,7 @@ $ python -m yasno_corpus.lookup 海参崴 --examples 0
 见 [`CITATION.cff`](CITATION.cff)：
 
 ```
-大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.4.0) [Data set]. CC-BY-4.0.
+大连逍遥游咨询服务有限公司（Yasno）. (2026). Yasno ru-zh corpus (v1.5.0) [Data set]. CC-BY-4.0.
 https://github.com/Ningqifeng2026/yasno-corpus
 ```
 

@@ -94,6 +94,60 @@ class Corpus:
     def stats(self) -> Dict[str, int]:
         return {kind: len(self.table(kind)) for kind in schema.TABLES}
 
+    def distributions(self) -> Dict[str, object]:
+        """各表的分布统计（难度 / 领域 / 标签 / 类型 / 变格 …）。
+
+        返回一个可直接 `json.dumps` 的 dict；命令行 `python -m yasno_corpus.stats`
+        就是把它渲染成表格。``totals`` 与 :meth:`stats` 一致。
+        """
+        def count(rows: List[Dict[str, str]], key: str) -> Dict[str, int]:
+            out: Dict[str, int] = {}
+            for r in rows:
+                v = (r.get(key) or "").strip() or "—"
+                out[v] = out.get(v, 0) + 1
+            return dict(sorted(out.items(), key=lambda kv: (-kv[1], kv[0])))
+
+        sents = self.sentences()
+        levels = ("A1", "A2", "B1", "B2", "C1", "C2")
+        domains = (
+            "daily", "travel", "business", "tech", "literature", "news",
+            "general", "language", "science", "education", "health",
+        )
+        matrix: Dict[str, Dict[str, int]] = {lv: {dm: 0 for dm in domains} for lv in levels}
+        for r in sents:
+            lv, dm = r.get("level", ""), r.get("domain", "")
+            if lv in matrix and dm in matrix[lv]:
+                matrix[lv][dm] += 1
+
+        tag_counter: Dict[str, int] = {}
+        for r in self.eval_set():
+            for t in (r.get("tags") or "").split("|"):
+                t = t.strip()
+                if t:
+                    tag_counter[t] = tag_counter.get(t, 0) + 1
+
+        return {
+            "version": schema.VERSION,
+            "totals": self.stats(),
+            "sentences": {
+                "levels": dict(sorted(count(sents, "level").items())),
+                "domains": count(sents, "domain"),
+                "matrix": matrix,
+            },
+            "eval": {
+                "tags": dict(sorted(tag_counter.items(), key=lambda kv: (-kv[1], kv[0]))),
+            },
+            "names": {
+                "types": count(self.names(), "type"),
+                "statuses": count(self.names(), "status"),
+            },
+            "terms": {"domains": count(self.terms(), "domain")},
+            "loanwords": {
+                "declensions": count(self.loanwords(), "declension"),
+                "genders": count(self.loanwords(), "gender"),
+            },
+        }
+
     # ------------------------------------------------------------ 查词
     def _by_ru(self, kind: str) -> Dict[str, Dict[str, str]]:
         if kind not in self._index:
