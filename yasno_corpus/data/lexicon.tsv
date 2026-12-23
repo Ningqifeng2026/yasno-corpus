@@ -3554,3 +3554,448 @@ ru	stress	zh	pos	gender	aspect	pair	level	domain	example_ru	example_zh	note	sour
 закрепить	7	巩固	verb		pf	закреплять	B2	education	Учитель закрепил тему коротким тестом.	老师用一个小测验巩固了主题。	完成体；未完成体 закрепля́ть。	yasno-original	verified
 пересказывать	7	复述	verb		ipf	пересказать	B2	language	Ученик пересказывает текст своими словами.	学生用自己的话复述课文。	未完成体；完成体 пересказа́ть。	yasno-original	verified
 пересказать	9	复述	verb		pf	пересказывать	B2	language	Он пересказал содержание главы.	他复述了这一章的内容。	完成体；未完成体 переска́зывать。	yasno-original	verified
+аптечка	4	急救箱；药箱	noun	f			A2	health	В машине всегда лежит аптечка.	车里总是放着急救箱。	小型家用 / 车载药箱	yasno-original	verified
+медкарта	5	病历卡	noun	f			B1	health	Врач открыл медкарту и посмотрел анализы.	医生打开病历卡看了看化验结果。	медицинская карта 的缩合	yasno-original	verified
+аллерген	7	过敏原	noun	m			B2	health	Пыльца — частый аллерген весной.	花粉是春季常见的过敏原。	复数 аллергены	yasno-original	verified
+антиген	6	抗原	noun	m			C1	health	Вакцина учит иммунитет распознавать антиген.	疫苗让免疫系统学会识别抗原。	免疫学术语	yasno-original	verified
+гастрит	6	胃炎	noun	m			B2	health	Гастрит часто возникает из-за нерегулярного питания.	胃炎常由饮食不规律引起。	无复数常用	yasno-original	verified
+цирроз	5	肝硬化	noun	m			C1	health	Цирроз печени — тяжёлое хроническое заболевание.	肝硬化是一种严重的慢性疾病。	цирроз печени	yasno-original	verified
+тромб	3	血栓	noun	m			B2	health	Тромб может закупорить сосуд и вызвать инфаркт.	血栓可能堵塞血管并引发心肌梗死。	单音节，stress 指向 о	yasno-original	verified
+тромбоз	6	血栓形成	noun	m			C1	health	Тромбоз вен чаще встречается у пожилых людей.	静脉血栓在老年人中更常见。		yasno-original	verified
+атеросклероз	11	动脉粥样硬化	noun	m			C1	health	Атеросклероз сужает сосуды и повышает давление.	动脉粥样硬化使血管变窄并升高血压。		yasno-original	verified
+гипертония	9	高血压（病）	noun	f			B2	health	При гипертонии нужно регулярно измерять давление.	患高血压需要定期测血压。		yasno-original	verified
+гипотония	8	低血压	noun	f			C1	health	Слабость и головокружение могут быть признаками гипотонии.	乏力和头晕可能是低血压的表现。	与 гипертония 相对	yasno-original	verified
+тахикардия	9	心动过速	noun	f			C1	health	После бега у него началась тахикардия.	跑完步后他出现了心动过速。		yasno-original	verified
+стенокардия	10	心绞痛	noun	f			C1	health	Боль при стенокардии обычно длится несколько минут.	心绞痛的疼痛通常持续几分钟。		yasno-original	verified
+ишемия	5	缺血	noun	f			C1	health	Ишемия возникает из-за недостатка кровоснабжения.	缺血由血液供应不足引起。		yasno-original	verified
+некроз	5	坏死	noun	m			C1	health	Некроз тканей требует срочного лечения.	组织坏死需要紧急治疗。		yasno-original	verified
+метастаз	7	转移灶	noun	m			C1	health	Врачи обнаружили метастазы в лёгких.	医生在肺部发现了转移灶。	常用复数 метастазы	yasno-original	verified
+лейкемия	7	白血病	noun	f			C1	health	Лейкемия — злокачественное заболевание крови.	白血病是一种恶性血液病。		yasno-original	verified
+лейкоцит	7	白细胞	noun	m			B2	health	Лейкоциты защищают организм от инфекций.	白细胞保护机体免受感染。	常用复数	yasno-original	verified
+эритроцит	8	红细胞	noun	m			B2	health	Эритроциты переносят кислород по всему телу.	红细胞把氧气输送到全身。	常用复数	yasno-original	verified
+тромбоцит	8	血小板	noun	m			B2	health	Тромбоциты участвуют в свёртывании крови.	血小板参与血液凝固。	常用复数	yasno-original	verified
+гемоглобин	9	血红蛋白	noun	m			B2	health	Низкий гемоглобин часто говорит о дефиците железа.	血红蛋白低常说明缺铁。		yasno-original	verified
+глюкоза	5	葡萄糖	noun	f			B2	health	Врач попросил сдать кровь на глюкозу.	医生让去验血糖（葡萄糖）。	сдать кровь на глюкозу	yasno-original	verified
+холестерин	9	胆固醇	noun	m			B2	health	Высокий холестерин повышает риск инфаркта.	高胆固醇会增加心梗风险。		yasno-original	verified
+метаболизм	8	新陈代谢	noun	m			B2	health	В молодости метаболизм протекает быстрее.	年轻时新陈代谢更快。		yasno-original	verified
+эндокринология	11	内分泌学；内分泌科	noun	f			C1	health	Он работает врачом в отделении эндокринологии.	他在内分泌科当医生。		yasno-original	verified
+офтальмология	10	眼科学	noun	f			C1	health	Современная офтальмология лечит многие болезни глаз.	现代眼科学能治疗许多眼病。		yasno-original	verified
+дерматология	9	皮肤科学	noun	f			C1	health	Дерматология изучает болезни кожи.	皮肤科学是研究皮肤病的学科。		yasno-original	verified
+урология	5	泌尿学	noun	f			C1	health	Урология занимается лечением мочеполовой системы.	泌尿学负责治疗泌尿生殖系统疾病。		yasno-original	verified
+гинекология	8	妇科学	noun	f			C1	health	После университета она выбрала гинекологию.	大学毕业后她选择了妇科学。		yasno-original	verified
+психиатрия	9	精神病学	noun	f			B2	health	Психиатрия лечит депрессию и тревожные расстройства.	精神病学治疗抑郁和焦虑障碍。		yasno-original	verified
+наркология	7	成瘾医学	noun	f			C1	health	Наркология помогает избавиться от зависимости.	成瘾医学帮助摆脱依赖。		yasno-original	verified
+паразит	6	寄生虫	noun	m			B2	health	Гельминты — опасные паразиты человека.	蠕虫是人体危险的寄生虫。		yasno-original	verified
+грибок	5	真菌；霉菌	noun	m			B1	health	На ногте появился грибок, надо лечиться.	指甲上长了真菌，得治疗。	指真菌感染时常用	yasno-original	verified
+стерилизация	9	消毒；灭菌	noun	f			B2	health	Стерилизация инструментов обязательна в клинике.	诊所里器械灭菌是必须的。		yasno-original	verified
+дезинфекция	7	消毒（防疫）	noun	f			B2	health	После уборки проводят дезинфекцию помещений.	打扫后要对房间进行消毒。		yasno-original	verified
+гигиена	5	卫生	noun	f			A2	health	Личная гигиена важна для здоровья.	个人卫生对健康很重要。	личная гигиена	yasno-original	verified
+карантин	7	隔离检疫期	noun	m			B1	health	Из-за эпидемии школу закрыли на карантин.	因为疫情学校停课隔离。	на карантин	yasno-original	verified
+диспансер	8	门诊部；防治所	noun	m			C1	health	Он каждый год проходит осмотр в диспансере.	他每年都在防治所体检。		yasno-original	verified
+вакцинация	7	疫苗接种	noun	f			B2	health	Вакцинация защищает детей от опасных инфекций.	接种疫苗能保护儿童免受危险感染。		yasno-original	verified
+обследование	5	体检；检查	noun	n			B1	health	После обследования врач назначил лечение.	检查之后医生开了治疗方案。	пройти обследование	yasno-original	verified
+компилятор	7	编译器	noun	m			C1	tech	Компилятор превращает исходный код в машинный.	编译器把源代码转换成机器码。		yasno-original	verified
+интерпретатор	10	解释器	noun	m			C1	tech	Интерпретатор выполняет программу строка за строкой.	解释器逐行执行程序。		yasno-original	verified
+байт	2	字节	noun	m			B2	tech	Один килобайт равен тысяче двадцати четырём байтам.	一千字节等于一千零二十四字节。	单音节词	yasno-original	verified
+пиксель	2	像素	noun	m			B2	tech	На таком маленьком экране видно каждый пиксель.	这么小的屏幕上每个像素都看得见。		yasno-original	verified
+дисплей	6	显示屏	noun	m			B1	tech	Дисплей нового телефона очень яркий.	新手机的显示屏非常亮。		yasno-original	verified
+роутер	2	路由器	noun	m			B2	tech	Роутер раздаёт интернет на все устройства в доме.	路由器给家里所有设备提供网络。	也写 router 的音译	yasno-original	verified
+модем	4	调制解调器	noun	m			B2	tech	Без модема в деревне не было интернета.	没有调制解调器，村里就没有网。		yasno-original	verified
+флешка	3	U 盘	noun	f			B1	tech	Я скопировал документы на флешку.	我把文件复制到了 U 盘上。	口语，正式为 флеш-накопитель	yasno-original	verified
+картридж	2	墨盒；硒鼓	noun	m			B2	tech	В принтере заканчивается картридж.	打印机里的墨盒快用完了。		yasno-original	verified
+микрофон	7	麦克风	noun	m			B1	tech	Во время лекции она говорила в микрофон.	讲座时她对着麦克风讲话。		yasno-original	verified
+веб-камера	6	网络摄像头	noun	f			B1	tech	Во время созвона включите веб-камеру.	视频会议时请打开摄像头。	复合词，含连字符	yasno-original	verified
+хостинг	2	主机托管（服务）	noun	m			C1	tech	Сайт компании размещён на дешёвом хостинге.	公司网站放在便宜的主机托管上。		yasno-original	verified
+плагин	3	插件	noun	m			B2	tech	Для этой программы нужен плагин.	这个程序需要装一个插件。		yasno-original	verified
+шлюз	3	网关	noun	m			C1	tech	Шлюз соединяет локальную сеть с интернетом.	网关把局域网和互联网连接起来。	单音节词	yasno-original	verified
+кэш	2	缓存	noun	m			B2	tech	Чтобы ускорить сайт, очистите кэш браузера.	为了加快网站速度，请清除浏览器缓存。	也写 кеш	yasno-original	verified
+скрипт	4	脚本	noun	m			B2	tech	Скрипт автоматически загружает данные с сервера.	脚本自动从服务器下载数据。		yasno-original	verified
+фреймворк	3	框架	noun	m			C1	tech	Этот фреймворк упрощает создание сайтов.	这个框架简化了网站开发。		yasno-original	verified
+репозиторий	8	代码仓库	noun	m			C1	tech	Я отправил изменения в репозиторий проекта.	我把修改提交到了项目仓库。		yasno-original	verified
+коммит	2	提交（一次提交记录）	noun	m			B2	tech	В этом коммите исправлена ошибка входа.	这次提交修复了登录错误。		yasno-original	verified
+отладка	4	调试	noun	f			C1	tech	Отладка программы заняла целую ночь.	程序调试花了整整一夜。		yasno-original	verified
+тестировщик	7	测试员	noun	m			B2	tech	Тестировщик нашёл ошибку перед релизом.	测试员在发布前找到了错误。		yasno-original	verified
+разработчик	7	开发者	noun	m			B1	tech	Разработчик обещал выпустить обновление завтра.	开发者答应明天发布更新。		yasno-original	verified
+логин	2	登录名	noun	m			A2	tech	Я забыл свой логин от почты.	我忘了邮箱的登录名。		yasno-original	verified
+авторизация	8	授权；登录认证	noun	f			B2	tech	Без авторизации нельзя скачать файл.	未经授权不能下载文件。		yasno-original	verified
+аутентификация	11	身份验证	noun	f			C1	tech	Двухфакторная аутентификация защищает аккаунт.	双重身份验证保护账户。		yasno-original	verified
+шифр	2	密码；密码算法	noun	m			B2	tech	Сообщение зашифровано простым шифром.	消息用简单密码加密了。	单音节词	yasno-original	verified
+токен	2	令牌	noun	m			B2	tech	Приложение запрашивает токен доступа.	应用请求访问令牌。		yasno-original	verified
+криптография	9	密码学	noun	f			C1	tech	Криптография лежит в основе защищённой связи.	密码学是安全通信的基础。		yasno-original	verified
+блокчейн	6	区块链	noun	m			B2	tech	Блокчейн хранит записи в цепочке блоков.	区块链把记录保存在一条区块链上。		yasno-original	verified
+джойстик	3	游戏手柄；操纵杆	noun	m			B1	tech	Для этой игры нужен джойстик.	这个游戏需要手柄。		yasno-original	verified
+гарнитура	7	耳机（带麦克风）	noun	f			B2	tech	Наденьте гарнитуру, чтобы отвечать на звонки.	请戴上耳麦来接听电话。		yasno-original	verified
+проектор	4	投影仪	noun	m			B1	tech	Слайды показали через проектор.	幻灯片是通过投影仪放的。		yasno-original	verified
+видеокарта	7	显卡	noun	f			B2	tech	Для игр нужна мощная видеокарта.	玩游戏需要性能强劲的显卡。		yasno-original	verified
+беспилотник	7	无人机	noun	m			B2	tech	Беспилотник доставил лекарства в горную деревню.	无人机把药品送到了山村。		yasno-original	verified
+квадрокоптер	8	四旋翼飞行器	noun	m			B2	tech	Квадрокоптер снимал город с высоты.	四旋翼飞行器从高空拍摄城市。		yasno-original	verified
+завуч	2	教务主任	noun	m			B2	education	Завуч составил новое расписание уроков.	教务主任排了新的课程表。	口语缩合：заведующий учебной частью	yasno-original	verified
+курсовая	2	学年论文	noun	f			B2	education	Я почти закончил курсовую по истории.	我的历史学年论文快写完了。	курсовая работа 的口语省略	yasno-original	verified
+магистратура	10	硕士阶段	noun	f			B1	education	После бакалавриата он поступил в магистратуру.	本科毕业后他读了硕士。		yasno-original	verified
+бакалавриат	10	本科阶段	noun	m			B2	education	Бакалавриат длится четыре года.	本科阶段为期四年。		yasno-original	verified
+аспирантура	9	研究生院；博士阶段	noun	f			B2	education	После магистратуры она решила пойти в аспирантуру.	硕士毕业后她决定读博。		yasno-original	verified
+аспирант	6	研究生（博士生）	noun	m			B2	education	Аспирант готовит диссертацию третий год.	这名博士生写论文已经第三年了。		yasno-original	verified
+магистр	4	硕士	noun	m			B1	education	Он получил диплом магистра в прошлом году.	他去年拿到了硕士学位。		yasno-original	verified
+бакалавр	6	学士	noun	m			B1	education	Степень бакалавра можно получить за четыре года.	四年可以取得学士学位。		yasno-original	verified
+докторантура	10	博士后岗位；博士深造阶段	noun	f			C1	education	После защиты он остался в докторантуре.	答辩后他留在了博士深造阶段。		yasno-original	verified
+ректор	2	校长（高校）	noun	m			B1	education	Ректор университета выступил на открытии.	大学校长在开学典礼上致辞。		yasno-original	verified
+проректор	5	副校长（高校）	noun	m			C1	education	Проректор отвечает за научную работу.	副校长负责科研工作。		yasno-original	verified
+декан	4	院长（系主任）	noun	m			B1	education	Декан поздравил выпускников с окончанием учёбы.	院长祝贺毕业生完成学业。		yasno-original	verified
+кафедра	2	教研室	noun	f			B2	education	На кафедре русского языка работают десять преподавателей.	俄语教研室有十位教师。		yasno-original	verified
+факультет	8	系；学院	noun	m			A2	education	Она учится на филологическом факультете.	她在语文系学习。		yasno-original	verified
+вуз	2	高等院校	noun	m			B1	education	Этот вуз готовит врачей и инженеров.	这所高校培养医生和工程师。	单音节；высшее учебное заведение 的缩写	yasno-original	verified
+колледж	2	学院；专科学校	noun	m			B1	education	После школы он поступил в колледж.	中学毕业后他进了学院。		yasno-original	verified
+лицей	4	重点中学；公学	noun	m			B1	education	В лицее углублённо изучают математику.	重点中学里数学学得更深。		yasno-original	verified
+гимназия	5	文理中学	noun	f			B1	education	В гимназии дети учат два иностранных языка.	文理中学的学生学两门外语。		yasno-original	verified
+техникум	2	中等技术学校	noun	m			B2	education	В техникуме готовят будущих механиков.	中等技术学校培养未来的机械师。		yasno-original	verified
+училище	3	中等专业学校	noun	n			B1	education	Она поступила в музыкальное училище.	她考进了音乐中专。		yasno-original	verified
+дошкольник	5	学龄前儿童	noun	m			B1	education	В этом саду занимаются только дошкольники.	这个幼儿园只收学龄前儿童。		yasno-original	verified
+школьник	3	中小学生	noun	m			A1	education	Каждый школьник знает это правило.	每个中小学生都知道这条规则。		yasno-original	verified
+старшеклассник	9	高年级学生	noun	m			B2	education	Старшеклассники готовятся к экзаменам.	高年级学生正在备考。		yasno-original	verified
+зачётка	4	成绩册	noun	f			B2	education	Оценка за экзамен поставлена в зачётку.	考试成绩记进了成绩册。	зачётная книжка 的口语；含 ё，stress 在 ё	yasno-original	verified
+дневник	6	日记本；学生记事本	noun	m			A2	education	Учитель проверил дневник ученика.	老师检查了学生的记事本。		yasno-original	verified
+шпаргалка	6	小抄	noun	f			B1	education	Он спрятал шпаргалку в рукав.	他把小抄藏进了袖子里。		yasno-original	verified
+пересдача	7	补考	noun	f			B2	education	Пересдача экзамена назначена на пятницу.	补考安排在周五。		yasno-original	verified
+отчисление	7	退学；开除学籍	noun	n			B2	education	За неуспеваемость ему грозит отчисление.	因成绩不合格他面临退学。		yasno-original	verified
+стипендиат	9	奖学金获得者	noun	m			B2	education	Стипендиаты получают деньги каждый месяц.	奖学金获得者每月领钱。		yasno-original	verified
+плагиат	6	抄袭；剽窃	noun	m			B2	education	В работе обнаружен плагиат из чужой статьи.	论文里发现了抄袭别人文章的内容。		yasno-original	verified
+туроператор	8	旅游运营商	noun	m			B2	travel	Туроператор предложил выгодный тур в Египет.	旅游运营商推出了去埃及的优惠线路。		yasno-original	verified
+турагент	6	旅行社代理	noun	m			B2	travel	Турагент помог нам выбрать отель.	旅行社代理帮我们选了酒店。		yasno-original	verified
+экскурсовод	10	导游（讲解员）	noun	m			B1	travel	Экскурсовод рассказывал о каждом зале дворца.	导游讲解着宫殿的每个厅。		yasno-original	verified
+гид	2	导游；向导	noun	m			A2	travel	Гид встретил группу у входа в музей.	导游在博物馆入口迎接团队。		yasno-original	verified
+путеводитель	8	旅行指南	noun	m			B1	travel	По путеводителю мы нашли старую крепость.	我们照着旅行指南找到了古堡。		yasno-original	verified
+маршрут	6	路线	noun	m			B1	travel	Мы выбрали маршрут вдоль реки.	我们选了沿河的路线。		yasno-original	verified
+круиз	4	巡游；邮轮旅行	noun	m			B2	travel	Летом они отправились в круиз по Средиземному морю.	夏天他们乘邮轮游览了地中海。		yasno-original	verified
+поход	4	徒步旅行；行军	noun	m			B1	travel	В выходные мы идём в поход в горы.	周末我们去山里徒步。		yasno-original	verified
+кемпинг	2	露营地	noun	m			B2	travel	На берегу озера есть большой кемпинг.	湖岸上有一个很大的露营地。		yasno-original	verified
+вилла	2	别墅	noun	f			B1	travel	Они сняли виллу у самого моря.	他们在海边租了一栋别墅。		yasno-original	verified
+коттедж	5	乡间别墅；独栋小屋	noun	m			B2	travel	Коттедж стоит в тихом сосновом лесу.	小屋坐落在安静的松林里。		yasno-original	verified
+пансионат	8	度假疗养院	noun	m			B2	travel	В пансионате есть бассейн и сауна.	疗养院里有泳池和桑拿。		yasno-original	verified
+курорт	4	疗养地；度假胜地	noun	m			B1	travel	Этот курорт известен своими минеральными источниками.	这个疗养地以矿泉闻名。		yasno-original	verified
+набережная	2	滨河路；滨海路	noun	f			B1	travel	Вечером мы гуляли по набережной.	晚上我们在滨河路上散步。		yasno-original	verified
+бульвар	6	林荫大道	noun	m			B1	travel	На бульваре играли уличные музыканты.	林荫道上有街头音乐家在演奏。		yasno-original	verified
+собор	4	大教堂	noun	m			B1	travel	Собор на площади построен триста лет назад.	广场上的大教堂建于三百年前。		yasno-original	verified
+монастырь	7	修道院	noun	m			B2	travel	Монастырь окружён высокими стенами.	修道院被高墙环绕。		yasno-original	verified
+крепость	3	要塞；城堡	noun	f			B2	travel	Крепость стоит на высоком холме.	城堡矗立在高高的山丘上。		yasno-original	verified
+галерея	6	画廊；美术馆	noun	f			B1	travel	В городе открылась новая художественная галерея.	市里新开了一家美术馆。		yasno-original	verified
+океанариум	6	海洋馆	noun	m			B1	travel	Дети были в восторге от океанариума.	孩子们对海洋馆喜欢极了。		yasno-original	verified
+аквапарк	6	水上乐园	noun	m			B1	travel	В аквапарке работают десять горок.	水上乐园有十条滑道。		yasno-original	verified
+сувенир	6	纪念品	noun	m			A2	travel	Она привезла из поездки сувенир для брата.	她旅行回来给弟弟带了一件纪念品。		yasno-original	verified
+путёвка	4	旅游凭证；疗养券	noun	f			B2	travel	Мы купили путёвку на море на две недели.	我们买了两周的海滨旅游券。	含 ё，stress 在 ё	yasno-original	verified
+пересадка	6	换乘	noun	f			B1	travel	В Стамбуле у нас пересадка три часа.	我们在伊斯坦布尔换乘三个小时。		yasno-original	verified
+декларация	7	申报单	noun	f			B2	travel	На границе нужно заполнить декларацию.	在边境要填写申报单。		yasno-original	verified
+причастие	5	形动词；分词	noun	n			B2	language	Причастие описывает признак по действию.	形动词表示由动作形成的特征。		yasno-original	verified
+деепричастие	8	副动词	noun	n			C1	language	Деепричастие называет добавочное действие.	副动词表示次要动作。		yasno-original	verified
+инфинитив	8	动词不定式	noun	m			B2	language	Инфинитив не меняется по лицам.	不定式不按人称变化。		yasno-original	verified
+подлежащее	7	主语	noun	n			B2	language	Подлежащее отвечает на вопросы кто и что.	主语回答「кто」和「что」的问题。		yasno-original	verified
+сказуемое	3	谓语	noun	n			B2	language	Сказуемое согласуется с подлежащим.	谓语与主语保持一致。		yasno-original	verified
+дополнение	7	宾语；补语	noun	n			B2	language	Дополнение обычно стоит в винительном падеже.	宾语通常用第四格。		yasno-original	verified
+орфограмма	7	正字法规则点	noun	f			B2	language	В диктанте встретились три знакомые орфограммы.	听写里出现了三个学过的正字点。		yasno-original	verified
+гласная	3	元音	noun	f			A2	language	Безударная гласная проверяется ударением.	非重读元音靠重音来检验。	名词化的形容词	yasno-original	verified
+согласная	5	辅音	noun	f			A2	language	В русском языке есть звонкие и глухие согласные.	俄语里有浊辅音和清辅音。	名词化的形容词	yasno-original	verified
+приставка	6	前缀	noun	f			B1	language	Приставка стоит перед корнем.	前缀位于词根之前。		yasno-original	verified
+суффикс	2	后缀	noun	m			B1	language	Суффикс служит для образования новых слов.	后缀用来构成新词。		yasno-original	verified
+окончание	6	词尾	noun	n			A2	language	Окончание указывает на род и число.	词尾表示性和数。	语法义	yasno-original	verified
+наречие	4	副词	noun	n			B2	language	Наречие обычно не изменяется.	副词通常不变化。		yasno-original	verified
+местоимение	8	代词	noun	n			B1	language	Местоимение он заменяет имя существительное.	代词 он 代替名词。		yasno-original	verified
+числительное	5	数词	noun	n			B1	language	Числительное отвечает на вопрос сколько.	数词回答「сколько」。		yasno-original	verified
+прилагательное	7	形容词	noun	n			A2	language	Прилагательное согласуется с существительным в роде и падеже.	形容词与名词在性和格上一致。		yasno-original	verified
+существительное	8	名词	noun	n			A2	language	Имя существительное может быть одушевлённым и неодушевлённым.	名词可以是有生命的或无生命的。		yasno-original	verified
+глагол	5	动词	noun	m			A2	language	Глагол изменяется по временам и лицам.	动词随时态和人称变化。		yasno-original	verified
+падеж	4	格	noun	m			B1	language	В русском языке шесть падежей, и каждый из них отвечает на свой вопрос.	俄语有六个格，每个格都回答各自的问题。		yasno-original	verified
+ударение	5	重音	noun	n			A2	language	В слове ударение может падать на любую гласную.	一个词的重音可以落在任何一个元音上。		yasno-original	verified
+вдохновлять	9	激励；启发	verb		ipf	вдохновить	B2	daily	Учитель умеет вдохновлять учеников на большие дела.	老师善于激励学生做大事。	对：вдохнови́ть	yasno-original	verified
+вдохновить	8	激励；启发	verb		pf	вдохновлять	B2	daily	Его речь вдохновила команду на победу.	他的讲话鼓舞了团队去争取胜利。	对：вдохновля́ть	yasno-original	verified
+восхищать	7	使赞叹；使钦佩	verb		ipf	восхитить	B2	daily	Этот вид восхищает всех туристов.	这景色让所有游客赞叹。	对：восхити́ть	yasno-original	verified
+восхитить	7	使赞叹；使钦佩	verb		pf	восхищать	B2	daily	Новый спектакль восхитил зрителей.	新剧让观众赞叹不已。	对：восхища́ть	yasno-original	verified
+впечатлять	8	给人留下深刻印象	verb		ipf	впечатлить	B2	daily	Масштабы стройки впечатляют.	工程规模令人印象深刻。	对：впечатли́ть	yasno-original	verified
+впечатлить	8	给人留下深刻印象	verb		pf	впечатлять	B2	daily	Его ответ впечатлил комиссию.	他的回答给委员会留下了深刻印象。	对：впечатля́ть	yasno-original	verified
+выгонять	6	赶走；开除	verb		ipf	выгнать	B2	daily	Нельзя выгонять кошку на улицу.	不能把猫赶到街上。	对：вы́гнать	yasno-original	verified
+выгнать	2	赶走；开除	verb		pf	выгонять	B2	daily	Хозяин выгнал вора из дома.	主人把小偷赶出了屋子。	对：выгоня́ть	yasno-original	verified
+завидовать	4	羡慕	verb		ipf	позавидовать	B1	daily	Не стоит завидовать чужим успехам.	不必羡慕别人的成功。	接第三格：зави́довать кому	yasno-original	verified
+позавидовать	6	羡慕	verb		pf	завидовать	B1	daily	Я даже позавидовал его спокойствию.	我甚至羡慕起他的淡定来。	接第三格	yasno-original	verified
+заглядывать	5	往里看；顺道拜访	verb		ipf	заглянуть	B1	daily	Она заглядывала в каждый магазин на улице.	她把街上的每家店都瞧了一遍。	对：загляну́ть	yasno-original	verified
+заглянуть	7	往里看；顺道拜访	verb		pf	заглядывать	B1	daily	Загляни ко мне после работы.	下班后来我这儿坐坐。	对：загля́дывать	yasno-original	verified
+застревать	8	卡住；被困	verb		ipf	застрять	B2	daily	Ключ застревает в замке.	钥匙卡在锁里了。	对：застря́ть	yasno-original	verified
+застрять	6	卡住；被困	verb		pf	застревать	B2	daily	Мы застряли в пробке на два часа.	我们堵车堵了两个小时。	对：застрева́ть	yasno-original	verified
+злиться	3	生气	verb		ipf	разозлиться	B1	daily	Он злится на себя за ошибку.	他因犯错而生自己的气。	对：разозли́ться；接 на кого	yasno-original	verified
+разозлиться	7	生气起来	verb		pf	злиться	B1	daily	Она разозлилась и ушла.	她生气了就走了。	对：зли́ться	yasno-original	verified
+исключать	7	排除；开除	verb		ipf	исключить	B2	education	Этот вариант нельзя исключать.	这个方案不能排除。	对：исключи́ть	yasno-original	verified
+исключить	7	排除；开除	verb		pf	исключать	B2	education	Директор исключил студента из университета.	校长把学生开除了。	对：исключа́ть	yasno-original	verified
+кипятить	6	烧开；煮沸	verb		ipf	вскипятить	B1	daily	Нельзя кипятить воду дважды.	水不能烧开两次。	对：вскипяти́ть	yasno-original	verified
+вскипятить	8	烧开；煮沸	verb		pf	кипятить	B1	daily	Вскипяти молоко, пожалуйста.	请把牛奶烧开。	对：кипяти́ть	yasno-original	verified
+кусать	4	咬	verb		ipf	укусить	B1	daily	Комар кусает меня за руку.	蚊子咬我的手。	对：укуси́ть	yasno-original	verified
+укусить	5	咬（一口）	verb		pf	кусать	B1	daily	Собака укусила мальчика.	狗咬了男孩。	对：куса́ть	yasno-original	verified
+мириться	4	和好；容忍	verb		ipf	помириться	B1	daily	Они не хотят мириться после ссоры.	吵架后他们不想和好。	对：помири́ться；也接 с кем	yasno-original	verified
+помириться	6	和好	verb		pf	мириться	B1	daily	Друзья помирились через день.	朋友们过了一天就和好了。	对：мири́ться	yasno-original	verified
+морозить	4	冷冻；使上冻	verb		ipf	заморозить	B2	daily	Не морозь ягоды дважды.	别把浆果冻两次。	对：заморо́зить	yasno-original	verified
+заморозить	6	冷冻；冻结	verb		pf	морозить	B2	daily	Мама заморозила остатки супа.	妈妈把剩下的汤冻了起来。	对：моро́зить	yasno-original	verified
+обмениваться	4	交换；交流	verb		ipf	обменяться	B1	daily	Студенты обмениваются опытом.	学生们交流经验。	对：обменя́ться；接第五格	yasno-original	verified
+обменяться	6	交换；交流	verb		pf	обмениваться	B1	daily	Мы обменялись номерами телефонов.	我们交换了电话号码。	对：обме́ниваться；接第五格	yasno-original	verified
+ограничивать	6	限制	verb		ipf	ограничить	B2	health	Врач советует ограничивать потребление соли.	医生建议限制盐的摄入。	对：ограни́чить	yasno-original	verified
+ограничить	6	限制	verb		pf	ограничивать	B2	health	Начальник ограничил время собрания часом.	领导把会议时间限定为一小时。	对：ограни́чивать	yasno-original	verified
+очищать	5	清洁；清除	verb		ipf	очистить	B2	daily	Фильтр очищает воду от примесей.	过滤器清除水中的杂质。	对：очи́стить	yasno-original	verified
+очистить	3	清洁；清除	verb		pf	очищать	B2	daily	Он очистил стол от бумаг.	他把桌上的文件清理干净了。	对：очища́ть	yasno-original	verified
+переключать	9	转换；切换	verb		ipf	переключить	B2	tech	Он переключает каналы каждую минуту.	他每分钟换一次台。	对：переключи́ть	yasno-original	verified
+переключить	9	转换；切换	verb		pf	переключать	B2	tech	Переключи телевизор на другой канал.	把电视换到别的频道。	对：переключа́ть	yasno-original	verified
+повышать	6	提高；提拔	verb		ipf	повысить	B2	business	Эти упражнения повышают выносливость.	这些练习能提高耐力。	对：повы́сить	yasno-original	verified
+повысить	4	提高；提拔	verb		pf	повышать	B2	business	Ему повысили зарплату.	给他涨了工资。	对：повыша́ть	yasno-original	verified
+погружать	7	浸入；使沉浸	verb		ipf	погрузить	B2	daily	Солнце погружает город в золотой свет.	太阳把城市浸在金色的光里。	对：погрузи́ть；也指装车	yasno-original	verified
+погрузить	7	浸入；装载	verb		pf	погружать	B2	daily	Грузчики погрузили коробки в машину.	搬运工把箱子装上了车。	对：погружа́ть	yasno-original	verified
+покидать	6	离开；抛弃	verb		ipf	покинуть	B2	news	Он покидает дом рано утром.	他一大早就离家。	对：поки́нуть	yasno-original	verified
+покинуть	4	离开；抛弃	verb		pf	покидать	B2	news	Она покинула работу ради семьи.	她为了家庭辞去了工作。	对：покида́ть	yasno-original	verified
+покрывать	7	覆盖；涂抹	verb		ipf	покрыть	B2	daily	Снег покрывает поля.	雪覆盖着田野。	对：покры́ть	yasno-original	verified
+покрыть	5	覆盖；涂抹	verb		pf	покрывать	B2	daily	Она покрыла стол скатертью.	她给桌子铺上了桌布。	对：покрыва́ть	yasno-original	verified
+портить	2	损坏；弄坏	verb		ipf	испортить	B1	daily	Громкая музыка портит настроение.	吵闹的音乐破坏心情。	对：испо́ртить	yasno-original	verified
+испортить	4	损坏；弄坏	verb		pf	портить	B1	daily	Он испортил новый телефон.	他把新手机弄坏了。	对：по́ртить	yasno-original	verified
+посвящать	7	奉献；题赠	verb		ipf	посвятить	B2	literature	Он посвящает всё свободное время чтению.	他把所有空闲时间都用来读书。	对：посвяти́ть；接第三格或 во что	yasno-original	verified
+посвятить	7	奉献；题赠	verb		pf	посвящать	B2	literature	Она посвятила стихи матери.	她把诗献给母亲。	对：посвяща́ть	yasno-original	verified
+прерывать	7	打断；中断	verb		ipf	прервать	B2	daily	Не прерывай меня, пожалуйста.	请不要打断我。	对：прерва́ть	yasno-original	verified
+прервать	6	打断；中断	verb		pf	прерывать	B2	daily	Дождь прервал матч.	大雨中断了比赛。	对：прерыва́ть	yasno-original	verified
+придумывать	5	想出；编造	verb		ipf	придумать	B1	daily	Он любит придумывать новые игры.	他喜欢想新游戏。	对：приду́мать	yasno-original	verified
+придумать	5	想出；编造	verb		pf	придумывать	B1	daily	Кто придумал эту историю?	这个故事是谁编的？	对：приду́мывать	yasno-original	verified
+прощать	5	原谅	verb		ipf	простить	B1	daily	Я прощаю тебя.	我原谅你。	对：прости́ть	yasno-original	verified
+простить	6	原谅	verb		pf	прощать	B1	daily	Она не смогла его простить.	她无法原谅他。	对：проща́ть	yasno-original	verified
+пугать	4	吓唬	verb		ipf	испугать	B1	daily	Не пугай детей.	别吓唬孩子。	对：испуга́ть	yasno-original	verified
+испугать	6	吓着	verb		pf	пугать	B1	daily	Внезапный шум испугал ребёнка.	突然的响声把小孩吓着了。	对：пуга́ть	yasno-original	verified
+путать	2	弄混；混淆	verb		ipf	перепутать	B1	education	Никогда не путай эти слова.	永远不要混淆这两个词。	对：перепу́тать	yasno-original	verified
+перепутать	6	弄混；混淆	verb		pf	путать	B1	education	Он перепутал автобусы и уехал не туда.	他坐错了公交车，走错了地方。	对：пу́тать	yasno-original	verified
+разбираться	7	弄懂；搞清楚	verb		ipf	разобраться	B1	daily	Я плохо разбираюсь в технике.	我不太懂技术。	对：разобра́ться；接 в чём	yasno-original	verified
+разобраться	7	弄懂；搞清楚	verb		pf	разбираться	B1	daily	Давай разберёмся вместе.	我们一起弄清楚吧。	对：разбира́ться	yasno-original	verified
+раздражать	8	使恼火；刺激	verb		ipf	раздражить	B2	daily	Шум раздражает соседей.	噪音惹邻居恼火。	对：раздражи́ть	yasno-original	verified
+раздражить	8	使恼火；刺激	verb		pf	раздражать	B2	daily	Его грубость раздражила всех.	他的粗鲁惹怒了所有人。	对：раздража́ть	yasno-original	verified
+распознавать	10	识别；辨认	verb		ipf	распознать	B2	tech	Приложение распознаёт голос.	应用能识别语音。	对：распозна́ть	yasno-original	verified
+распознать	8	识别；辨认	verb		pf	распознавать	B2	tech	Врач распознал болезнь вовремя.	医生及时认出了病症。	对：распознава́ть	yasno-original	verified
+расспрашивать	7	仔细询问	verb		ipf	расспросить	B2	daily	Он расспрашивал меня о поездке.	他详细问我旅行的事。	对：расспроси́ть；接 о чём	yasno-original	verified
+расспросить	9	仔细询问	verb		pf	расспрашивать	B2	daily	Я расспросил соседа о новом доме.	我向邻居仔细打听了新房子。	对：расспра́шивать	yasno-original	verified
+растить	5	培育；养育	verb		ipf	вырастить	B2	daily	Бабушка растит внуков.	奶奶在带孙子们。	对：вы́растить	yasno-original	verified
+вырастить	2	培育；养育	verb		pf	растить	B2	daily	Крестьяне вырастили богатый урожай.	农民种出了丰收的庄稼。	对：расти́ть	yasno-original	verified
+реагировать	5	反应	verb		ipf	отреагировать	B1	daily	Он странно реагирует на замечания.	他对批评反应很奇怪。	对：отреаги́ровать；接 на что	yasno-original	verified
+отреагировать	7	作出反应	verb		pf	реагировать	B1	daily	Она спокойно отреагировала на новость.	她平静地回应了这个消息。	对：реаги́ровать	yasno-original	verified
+сердиться	5	生气	verb		ipf	рассердиться	B1	daily	Папа сердится на меня.	爸爸生我的气。	对：рассерди́ться；接 на кого	yasno-original	verified
+рассердиться	8	生气起来	verb		pf	сердиться	B1	daily	Он рассердился и хлопнул дверью.	他生气了，摔门走了。	对：серди́ться	yasno-original	verified
+скучать	5	想念；感到无聊	verb		ipf	соскучиться	B1	daily	Я скучаю по дому.	我想家。	对：соску́читься；接 по кому / по чему	yasno-original	verified
+соскучиться	5	开始想念	verb		pf	скучать	B1	daily	Он соскучился по друзьям.	他想念朋友们。	对：скуча́ть	yasno-original	verified
+снижать	5	降低；减少	verb		ipf	снизить	B2	business	Шум снижает работоспособность.	噪音会降低工作效率。	对：сни́зить	yasno-original	verified
+снизить	3	降低；减少	verb		pf	снижать	B2	business	Магазин снизил цены.	商店降了价。	对：снижа́ть	yasno-original	verified
+стучать	5	敲；叩	verb		ipf	постучать	A2	daily	Кто-то стучит в дверь.	有人在敲门。	对：постуча́ть（也用于敲桌面）	yasno-original	verified
+постучать	7	敲一下	verb		pf	стучать	A2	daily	Постучи громче, я не слышу.	敲响一点，我听不见。	对：стуча́ть	yasno-original	verified
+сушить	4	弄干；晒干	verb		ipf	высушить	B1	daily	Солнце сушит сено.	太阳晒着干草。	对：вы́сушить	yasno-original	verified
+высушить	2	弄干；吹干	verb		pf	сушить	B1	daily	Она высушила волосы феном.	她用吹风机吹干了头发。	对：суши́ть	yasno-original	verified
+толкать	5	推；撞	verb		ipf	толкнуть	B1	daily	Он толкает тележку по дороге.	他推着手推车沿路走。	对：толкну́ть	yasno-original	verified
+толкнуть	6	推一下；撞一下	verb		pf	толкать	B1	daily	Кто-то толкнул меня в спину.	有人从背后推了我一把。	对：толка́ть	yasno-original	verified
+тормозить	7	刹车；拖慢	verb		ipf	затормозить	B2	tech	Машина резко тормозит у перехода.	汽车在人行横道前急刹车。	对：затормози́ть	yasno-original	verified
+затормозить	9	刹住；拖慢	verb		pf	тормозить	B2	tech	Водитель затормозил перед светофором.	司机在红绿灯前停了下来。	对：тормози́ть	yasno-original	verified
+тревожить	5	打扰；使不安	verb		ipf	потревожить	B2	daily	Его кашель тревожит мать.	他的咳嗽让母亲不安。	对：потрево́жить	yasno-original	verified
+потревожить	7	打扰一下；使不安	verb		pf	тревожить	B2	daily	Простите, что потревожил вас.	抱歉打扰了您。	对：трево́жить	yasno-original	verified
+угадывать	3	猜中；猜到	verb		ipf	угадать	B1	daily	Ты легко угадываешь мои мысли.	你轻易就能猜出我的想法。	对：угада́ть	yasno-original	verified
+угадать	5	猜中；猜到	verb		pf	угадывать	B1	daily	Я угадал её любимый цвет.	我猜中了她最喜欢的颜色。	对：уга́дывать	yasno-original	verified
+укладывать	4	放置；哄睡	verb		ipf	уложить	B2	daily	Она укладывает ребёнка спать.	她哄孩子睡觉。	对：уложи́ть	yasno-original	verified
+уложить	5	放好；收拾；把…放躺下	verb		pf	укладывать	B2	daily	Он уложил чемодан за десять минут.	他十分钟就收拾好了箱子。	对：укла́дывать	yasno-original	verified
+украшать	6	装饰	verb		ipf	украсить	B1	daily	Дети украшают ёлку.	孩子们装饰圣诞树。	对：укра́сить（注意是 -кра́сить）	yasno-original	verified
+украсить	4	装饰	verb		pf	украшать	B1	daily	Цветы украсили комнату.	鲜花美化了房间。	对：украша́ть	yasno-original	verified
+уничтожать	8	消灭；销毁	verb		ipf	уничтожить	B2	news	Пожар уничтожает всё на пути.	大火吞噬沿途的一切。	对：уничто́жить	yasno-original	verified
+уничтожить	6	消灭；销毁	verb		pf	уничтожать	B2	news	Шторм уничтожил урожай.	风暴毁掉了庄稼。	对：уничтожа́ть	yasno-original	verified
+усложнять	7	使复杂化	verb		ipf	усложнить	B2	daily	Лишние детали усложняют задачу.	多余的细节让问题复杂化。	对：усложни́ть	yasno-original	verified
+усложнить	7	使复杂化	verb		pf	усложнять	B2	daily	Новое правило усложнило работу.	新规定使工作更复杂了。	对：усложня́ть	yasno-original	verified
+успокаивать	6	安抚；使平静	verb		ipf	успокоить	B2	daily	Мать успокаивает плачущего сына.	母亲安抚着哭闹的儿子。	对：успоко́ить	yasno-original	verified
+успокоить	6	安抚；使平静	verb		pf	успокаивать	B2	daily	Её слова успокоили меня.	她的话让我平静了下来。	对：успока́ивать	yasno-original	verified
+утешать	5	安慰	verb		ipf	утешить	B2	daily	Он утешает друга после неудачи.	朋友失败后他安慰他。	对：уте́шить	yasno-original	verified
+утешить	3	安慰	verb		pf	утешать	B2	daily	Нечем его утешить.	没什么能安慰他。	对：утеша́ть	yasno-original	verified
+шутить	4	开玩笑	verb		ipf	пошутить	A2	daily	Я не шучу.	我不是开玩笑。	对：пошути́ть	yasno-original	verified
+пошутить	6	开个玩笑	verb		pf	шутить	A2	daily	Он решил пошутить и рассмешил всех.	他想开个玩笑，把大家都逗笑了。	对：шути́ть	yasno-original	verified
+вязать	4	编织；捆绑	verb		ipf	связать	B1	daily	Бабушка вяжет шарф.	奶奶在织围巾。	对：связа́ть	yasno-original	verified
+связать	5	织成；捆；联系	verb		pf	вязать	B1	daily	Она связала мне тёплый свитер.	她给我织了一件暖和的毛衣。	对：вяза́ть	yasno-original	verified
+греть	3	加热；温暖	verb		ipf	согреть	B1	daily	Солнце греет землю.	太阳温暖着大地。	对：согре́ть	yasno-original	verified
+согреть	5	焐热；使暖和	verb		pf	греть	B1	daily	Чай согрел меня.	热茶让我暖和过来。	对：гре́ть	yasno-original	verified
+давить	4	压；挤	verb		ipf	надавить	B1	daily	Туфли давят ногу.	鞋子挤脚。	对：надави́ть	yasno-original	verified
+надавить	6	按一下；压一下	verb		pf	давить	B1	daily	Надави на кнопку.	按一下按钮。	对：дави́ть	yasno-original	verified
+драться	3	打架	verb		ipf	подраться	B1	daily	Мальчики дерутся на перемене.	男孩们课间打架。	对：подра́ться（过去时 дра́лись）	yasno-original	verified
+подраться	5	打一架	verb		pf	драться	B1	daily	Он подрался с братом.	他跟兄弟打了一架。	对：дра́ться	yasno-original	verified
+дуть	2	吹	verb		ipf	подуть	A2	daily	Ветер дует с моря.	风从海上吹来。	对：поду́ть	yasno-original	verified
+подуть	4	吹一吹	verb		pf	дуть	A2	daily	Подуй на чай, он горячий.	吹吹茶，很烫。	对：ду́ть	yasno-original	verified
+завтракать	2	吃早饭	verb		ipf	позавтракать	A2	daily	Я завтракаю в семь.	我七点吃早饭。	对：поза́втракать	yasno-original	verified
+позавтракать	4	吃完早饭	verb		pf	завтракать	A2	daily	Мы позавтракали и пошли гулять.	我们吃完早饭就去散步了。	对：за́втракать	yasno-original	verified
+колоть	4	刺；劈	verb		ipf	уколоть	B1	daily	Он колет дрова.	他在劈柴。	对：уколо́ть	yasno-original	verified
+уколоть	5	刺一下；扎一下	verb		pf	колоть	B1	daily	Оса уколола меня в ногу.	黄蜂刺了我的脚。	对：коло́ть	yasno-original	verified
+красить	3	涂；染；刷漆	verb		ipf	покрасить	B1	daily	Она красит губы помадой.	她涂口红。	对：покра́сить	yasno-original	verified
+покрасить	5	涂好；刷好；染好	verb		pf	красить	B1	daily	Мы покрасили забор в синий цвет.	我们把篱笆刷成了蓝色。	对：кра́сить	yasno-original	verified
+лепить	4	捏；塑造	verb		ipf	слепить	B1	daily	Дети лепят снеговика.	孩子们在堆雪人。	对：слепи́ть	yasno-original	verified
+слепить	5	捏成；塑造好	verb		pf	лепить	B1	daily	Он слепил фигурку из глины.	他用黏土捏了一个小人。	对：лепи́ть	yasno-original	verified
+мазать	2	涂抹	verb		ipf	намазать	B1	daily	Не мажь на хлеб слишком много масла.	面包上别抹太多油。	对：нама́зать	yasno-original	verified
+намазать	4	涂上；抹上	verb		pf	мазать	B1	daily	Она намазала щёки кремом.	她在脸颊上抹了面霜。	对：ма́зать	yasno-original	verified
+ароматный	5	芳香的；香甜的	adj				A2	daily	В кухне пахло ароматным кофе.	厨房里飘着咖啡的香气。	短尾 арома́тен, арома́тна	yasno-original	verified
+безвкусный	6	无味的；毫无品味的	adj				B1	daily	Суп оказался совершенно безвкусным.	汤完全没有味道。	短尾 безвку́сен	yasno-original	verified
+бесшумный	5	无声的；静音的	adj				B1	tech	У нас дома бесшумный холодильник.	我们家有一台静音冰箱。		yasno-original	verified
+брезгливый	7	嫌恶的；爱挑剔的	adj				C1	daily	Он был брезгливым с детства.	他从小就爱嫌弃。	短尾 брезгли́в	yasno-original	verified
+бережливый	7	节俭的；爱惜的	adj				B2	daily	Бабушка была бережливой хозяйкой.	奶奶是个节俭的当家人。		yasno-original	verified
+величественный	4	雄伟的；庄严的	adj				B2	literature	Перед нами открылся величественный вид на горы.	我们眼前展现出雄伟的山景。	短尾 вели́чествен	yasno-original	verified
+ветхий	2	破旧的；年久失修的	adj				B2	daily	Он живёт в ветхом деревянном доме.	他住在一栋破旧的木屋里。	短尾 ветх	yasno-original	verified
+виртуозный	6	技艺高超的	adj				C1	daily	Пианист показал виртуозную игру.	钢琴家展示了高超的演奏技艺。		yasno-original	verified
+выносливый	4	有耐力的；耐用的	adj				B2	daily	Для похода нужны выносливые люди.	徒步需要耐力好的人。		yasno-original	verified
+грамотный	3	识字的；内行的	adj				B1	education	Он грамотный специалист.	他是个内行的专家。	短尾 гра́мотен	yasno-original	verified
+громоздкий	5	笨重的；庞大累赘的	adj				B2	daily	Старый шкаф был слишком громоздким.	旧柜子太笨重了。	短尾 громо́здок	yasno-original	verified
+доверчивый	4	轻信的；容易相信人的	adj				B2	daily	Доверчивый человек легко попадает в беду.	轻信的人容易陷入麻烦。		yasno-original	verified
+жалостливый	2	怜悯的；富于同情的	adj				B2	literature	Жалостливая бабушка приютила котёнка.	好心的奶奶收留了小猫。		yasno-original	verified
+жизнерадостный	7	乐观开朗的	adj				B2	daily	Она всегда жизнерадостна и улыбается.	她总是乐观开朗、面带微笑。	短尾 жизнера́достна	yasno-original	verified
+заботливый	4	关心的；体贴的	adj				B1	daily	Заботливая мать проверила, тепло ли одет сын.	细心的母亲检查了儿子穿得暖不暖。		yasno-original	verified
+затейливый	4	精巧的；花样繁多的	adj				C1	literature	Ковёр украшал затейливый узор.	地毯上饰有精巧的花纹。	短尾 зате́йлив	yasno-original	verified
+изящный	3	优雅的；精美的	adj				B2	daily	У неё изящная фигура.	她身姿优雅。	短尾 изя́щен	yasno-original	verified
+корректный	5	得体的；礼貌的	adj				B2	business	Даже в споре он оставался корректным.	即使在争论中他也保持得体。		yasno-original	verified
+креативный	6	有创意的	adj				B2	business	Команда предложила креативный рекламный проект.	团队提出了有创意的广告方案。		yasno-original	verified
+любознательный	7	好学的；求知欲强的	adj				C1	education	Любознательный ребёнок задаёт много вопросов.	好学的孩子会问很多问题。		yasno-original	verified
+меланхоличный	9	忧郁的	adj				C1	literature	У него меланхоличный характер.	他性格忧郁。		yasno-original	verified
+молчаливый	7	沉默寡言的	adj				B2	daily	Он был молчаливым соседом.	他是个沉默寡言的邻居。		yasno-original	verified
+наблюдательный	7	观察敏锐的	adj				B2	daily	Наблюдательный человек заметил бы это сразу.	观察敏锐的人会立刻注意到这一点。		yasno-original	verified
+настойчивый	5	坚持的；执着的	adj				B2	daily	Он проявил настойчивый интерес к делу.	他对这件事表现出执着的兴趣。	短尾 насто́йчив	yasno-original	verified
+невежливый	4	不礼貌的	adj				B1	daily	Невежливый ответ обидел клиента.	不礼貌的回答冒犯了客户。		yasno-original	verified
+невзрачный	6	不起眼的；相貌平平的	adj				C1	literature	На вид он был невзрачным человеком.	他看起来是个不起眼的人。	短尾 невзра́чен	yasno-original	verified
+нелюдимый	6	孤僻的；不爱与人来往的	adj				C1	daily	Нелюдимый старик редко выходил из дома.	孤僻的老人很少出门。	短尾 нелюди́м	yasno-original	verified
+обаятельный	4	有魅力的；迷人的	adj				B2	daily	У неё обаятельная улыбка.	她有迷人的笑容。		yasno-original	verified
+общительный	4	善于交际的	adj				B1	daily	Он общительный и быстро находит друзей.	他善于交际，很快就交到朋友。		yasno-original	verified
+отзывчивый	4	热心的；乐于助人的	adj				B2	daily	Отзывчивый сосед всегда поможет.	热心的邻居总会帮忙。		yasno-original	verified
+педантичный	7	一丝不苟的；拘泥细节的	adj				C1	daily	Педантичный бухгалтер проверяет каждую цифру.	一丝不苟的会计核对每个数字。		yasno-original	verified
+перспективный	9	有前途的	adj				B2	business	Это перспективная отрасль.	这是一个有前景的行业。		yasno-original	verified
+покладистый	5	随和的；好商量的	adj				C1	daily	Невеста была спокойной и покладистой.	新娘文静随和。	短尾 покла́дист	yasno-original	verified
+практичный	6	实用的；务实的	adj				B1	daily	Практичная хозяйка выбрала удобную сумку.	务实的女主人选了实用的包。		yasno-original	verified
+предпринимчивый	9	有进取心的；有闯劲的	adj				C1	business	Предприимчивый молодой человек открыл своё дело.	有闯劲的年轻人自己创业了。		yasno-original	verified
+придирчивый	5	吹毛求疵的；挑剔的	adj				C1	daily	Придирчивый покупатель проверил каждый шов.	挑剔的顾客检查了每一道缝线。		yasno-original	verified
+прилежный	5	勤奋的；用功的	adj				B2	education	Прилежная ученица всегда делала домашнее задание.	勤奋的女学生总是做家庭作业。	短尾 приле́жен	yasno-original	verified
+равнодушный	7	冷漠的；无动于衷的	adj				B2	daily	Он равнодушен к спорту.	他对体育漠不关心。	短尾 равноду́шен；接 к чему	yasno-original	verified
+разговорчивый	7	健谈的	adj				B2	daily	Разговорчивый парикмахер не замолкал ни на минуту.	健谈的理发师一刻也不停嘴。		yasno-original	verified
+рассеянный	5	心不在焉的；分散的	adj				B2	daily	Рассеянный студент забыл тетрадь в аудитории.	心不在焉的学生把本子忘在了教室。	短尾 рассе́ян, рассе́янна	yasno-original	verified
+расточительный	7	挥霍的；浪费的	adj				C1	business	Он вёл расточительный образ жизни.	他过着挥霍的生活。		yasno-original	verified
+ревнивый	5	嫉妒的；醋意的	adj				B2	literature	Ревнивый муж следил за каждым её шагом.	嫉妒的丈夫盯着她的一举一动。	短尾 ревни́в	yasno-original	verified
+самодостаточный	9	自给自足的；独立自足的	adj				C1	daily	Она самостоятельная и самодостаточная личность.	她是个独立自足的人。		yasno-original	verified
+самолюбивый	8	自尊心强的；自负的	adj				C1	daily	Самолюбивый человек не терпит насмешек.	自尊心强的人受不了嘲笑。	短尾 самолюби́в	yasno-original	verified
+сговорчивый	5	好商量的；随和的	adj				C1	business	Сговорчивый клиент согласился на новые условия.	好商量的客户同意了新条件。	短尾 сгово́рчив	yasno-original	verified
+скудный	3	贫乏的；稀少的	adj				C1	literature	На скудной земле плохо растёт пшеница.	贫瘠的土地上小麦长不好。	短尾 ску́ден	yasno-original	verified
+скрытный	4	内敛的；不爱吐露的	adj				B2	daily	Скрытный человек не рассказывает о себе.	内敛的人不谈论自己。	短尾 скры́тен	yasno-original	verified
+сметливый	6	机灵的；精明能干的	adj				C1	daily	Сметливый мальчик быстро понял задачу.	机灵的男孩很快弄懂了题目。	短尾 сметли́в	yasno-original	verified
+сообразительный	8	机灵的；领悟快的	adj				B2	daily	Он сообразительный и схватывает всё на лету.	他很机灵，一点就通。		yasno-original	verified
+стеснительный	6	腼腆的；不好意思的	adj				B1	daily	Стеснительный ребёнок боялся выйти к доске.	腼腆的孩子不敢上黑板。	短尾 стесни́телен	yasno-original	verified
+требовательный	3	严格的；要求高的	adj				B2	education	Требовательный учитель проверяет всё до мелочей.	严格的老师查得一丝不苟。	短尾 тре́бователен	yasno-original	verified
+угрюмый	4	阴郁的；闷闷不乐的	adj				C1	literature	Он сидел угрюмый и молчал.	他阴沉着脸坐着不说话。	短尾 угрю́м	yasno-original	verified
+хвастливый	7	好吹嘘的	adj				C1	daily	Хвастливый рассказ о подвигах всем надоел.	自吹自擂的英勇故事让大家都听烦了。	短尾 хвастли́в	yasno-original	verified
+хладнокровный	9	冷静的；沉着的	adj				C1	daily	Хладнокровный лётчик не растерялся в аварии.	冷静的飞行员在事故中没有慌乱。	短尾 хладнокро́вен	yasno-original	verified
+целеустремлённый	12	目标明确的；有志向的	adj				B2	daily	Целеустремлённый человек не боится трудностей.	目标明确的人不怕困难。	含 ё，stress 在 ё；短尾 целеустремлён	yasno-original	verified
+бесценный	5	无价的；极宝贵的	adj				B2	daily	Опыт учителя бесценен для молодых коллег.	老师的经验对年轻同事来说是无价的。	短尾 бесце́нен, бесце́нна	yasno-original	verified
+многочисленный	7	众多的；大量的	adj				B2	news	Многочисленные туристы заполнили улицы.	众多游客挤满了街道。	常用复数	yasno-original	verified
+неповторимый	9	独一无二的；不可重复的	adj				B2	literature	Это был неповторимый вечер.	那是一个独一无二的夜晚。		yasno-original	verified
+непосредственный	7	直接的；直率自然的	adj				C1	daily	Он простой и непосредственный в общении.	他与人交往直率自然。		yasno-original	verified
+непривычный	7	不习惯的；不寻常的	adj				B2	daily	Мне непривычен такой поздний подъём.	我不习惯这么晚起床。	短尾 непривы́чен；接 кому	yasno-original	verified
+впоследствии	6	后来；事后	adv				B2	daily	Он узнал об этом впоследствии, уже из газет.	他后来才从报纸上知道这件事。		yasno-original	verified
+накануне	6	在前一天；前夕	adv				B2	daily	Накануне экзамена она повторила все правила.	考试前一天她复习了所有规则。	也作前置词：накану́не чего	yasno-original	verified
+наспех	2	匆忙地	adv				B2	daily	Он завтракал наспех и убежал.	他匆匆吃了早饭就跑了。		yasno-original	verified
+наутро	3	第二天早晨	adv				B1	literature	Наутро погода переменилась.	第二天早晨天气变了。		yasno-original	verified
+исподтишка	10	暗地里；偷偷地	adv				C1	daily	Он всегда действует исподтишка.	他总是暗地里行事。		yasno-original	verified
+поодиночке	7	一个一个地；单独地	adv				B2	daily	Студенты заходили в кабинет поодиночке.	学生们一个个走进办公室。		yasno-original	verified
+врасплох	7	措手不及地；出其不意地	adv				B2	daily	Дождь застал нас врасплох.	大雨让我们措手不及。	заста́ть враспло́х	yasno-original	verified
+наедине	7	单独地；两人私下地	adv				B2	daily	Он хотел поговорить с ней наедине.	他想和她单独谈谈。	наедине́ с кем	yasno-original	verified
+поневоле	6	不由自主地；不得已	adv				B2	daily	Пришлось поневоле согласиться.	不得不违心地同意了。		yasno-original	verified
+невзначай	8	无意中；不经意地	adv				C1	daily	Он невзначай задел мою чашку.	他不小心碰了我的杯子。		yasno-original	verified
+дотла	5	彻底地；精光（烧光）	adv				B2	daily	Старый дом сгорел дотла.	老房子烧得精光。	сгоре́ть дотла́	yasno-original	verified
+сгоряча	7	一气之下；一时冲动	adv				B2	daily	Сгоряча он сказал лишнее.	他一气之下多说了话。		yasno-original	verified
+поистине	3	真正地；确实	adv				C1	literature	Это поистине замечательное открытие.	这真是了不起的发现。		yasno-original	verified
+пополам	6	对半；平分	adv				B2	daily	Мы разделили пиццу пополам.	我们把披萨平分成两半。		yasno-original	verified
+взамен	5	作为交换；作为替代	adv				B2	daily	Он отдал старый велосипед, а взамен получил новый.	他交回旧自行车，换来了一辆新的。	也作前置词：взаме́н чего	yasno-original	verified
+вдалеке	7	在远处	adv				B2	literature	Вдалеке показались горы.	远处出现了群山。		yasno-original	verified
+наотрез	6	断然地；坚决地	adv				C1	daily	Он наотрез отказался участвовать.	他断然拒绝参加。	отказа́ться наотре́з	yasno-original	verified
+впритык	6	紧挨着；勉强够	adv				C1	daily	Зарплаты хватает впритык.	工资勉强够用。		yasno-original	verified
+заново	2	重新；从头	adv				B2	daily	Придётся начать всё заново.	只好从头再来。	на́чать за́ново	yasno-original	verified
+сызнова	2	重新；再次	adv				C1	literature	Он сызнова перечитал письмо.	他又从头读了一遍信。	口语常用 за́ново	yasno-original	verified
+подчас	5	有时；时而	adv				C1	literature	Подчас он бывает очень строг.	他有时非常严厉。		yasno-original	verified
+затемно	2	天亮前；天黑时	adv				B2	daily	Мы вышли из дома затемно.	我们天不亮就出门了。		yasno-original	verified
+засветло	2	天没黑的时候	adv				B2	daily	Он вернулся засветло.	他天没黑就回来了。		yasno-original	verified
+втайне	3	暗自；私下	adv				C1	literature	Она втайне мечтала о поездке.	她暗自梦想着去旅行。		yasno-original	verified
+украдкой	4	偷偷地；瞟一眼地	adv				C1	literature	Он украдкой взглянул на часы.	他偷偷看了一眼表。		yasno-original	verified
+шёпотом	2	低声地；耳语地	adv				B1	daily	Ребёнок говорил шёпотом, чтобы не разбудить маму.	孩子小声说话，怕吵醒妈妈。	含 ё，stress 在 ё	yasno-original	verified
+наизнанку	6	反着；里朝外	adv				B2	daily	Он надел свитер наизнанку.	他把毛衣穿反了。		yasno-original	verified
+вполголоса	6	低声地；压低声音	adv				B2	daily	Они разговаривали вполголоса.	他们低声交谈。		yasno-original	verified
+понапрасну	7	白白地；徒劳	adv				B2	daily	Не трать время понапрасну.	别白白浪费时间。		yasno-original	verified
+заодно	6	顺便；一齐	adv				B2	daily	Заодно купи хлеб.	顺便买点面包。		yasno-original	verified
+поставить цель	5	定下目标	phrase				B1	daily	Он поставил перед собой цель выучить русский язык.	他给自己定下了学好俄语的目标。	也作 поста́вить себе́ цель	yasno-original	verified
+достичь цели	5	达到目标	phrase				B1	daily	Чтобы достичь цели, нужно много работать.	要达到目标必须努力工作。	未完成体 достига́ть цели	yasno-original	verified
+решить проблему	4	解决问题	phrase				A2	daily	Инженеры нашли способ решить проблему.	工程师们找到了解决问题的办法。		yasno-original	verified
+соблюдать правила	7	遵守规则	phrase				B1	education	Водители обязаны соблюдать правила дорожного движения.	司机必须遵守交通规则。	也作 соблюда́ть пра́вила	yasno-original	verified
+нарушать закон	6	违法	phrase				B2	news	Нельзя нарушать закон ради прибыли.	不能为了利益违法。		yasno-original	verified
+подать заявление	4	提交申请	phrase				B1	business	Он подал заявление на отпуск.	他提交了休假申请。		yasno-original	verified
+выполнить обещание	2	履行诺言	phrase				B2	daily	Он всегда выполняет обещание.	他总是兑现承诺。		yasno-original	verified
+сдержать слово	3	信守诺言	phrase				B2	daily	Ты должен сдержать слово.	你必须说到做到。		yasno-original	verified
+взять на себя	3	承担；揽下	phrase				B2	daily	Не бойся взять на себя ответственность.	别怕承担责任。	也作 бра́ть на себя́	yasno-original	verified
+приложить усилия	7	下功夫；作出努力	phrase				B2	daily	Нужно приложить усилия, чтобы сдать экзамен.	要通过考试得下功夫。		yasno-original	verified
+оставить без внимания	4	置之不理	phrase				B2	daily	Учитель не мог оставить без внимания такую ошибку.	老师不能对这样的错误置之不理。		yasno-original	verified
+признать ошибку	6	承认错误	phrase				B1	daily	Честный человек умеет признать ошибку.	诚实的人敢于认错。		yasno-original	verified
+извлечь пользу	5	得到教益；获益	phrase				B2	daily	Из этой истории можно извлечь пользу.	从这件事里可以得到教益。		yasno-original	verified
+подать пример	4	做出榜样	phrase				B2	daily	Старший брат подал пример младшему.	哥哥给弟弟做出了榜样。		yasno-original	verified
+принять меры	5	采取措施	phrase				B2	news	Полиция приняла меры безопасности.	警方采取了安全措施。		yasno-original	verified
+быть в курсе	9	了解情况	phrase				B2	daily	Держите меня в курсе событий.	请让我随时了解情况。	也作 держа́ть в ку́рсе	yasno-original	verified
+быть в состоянии	13	能够；处于…状态	phrase				B2	daily	Он не был в состоянии ответить.	他无法回答。	后接不定式	yasno-original	verified
+выйти из положения	2	摆脱困境	phrase				B2	daily	Он сумел выйти из положения.	他设法摆脱了困境。		yasno-original	verified
+прийти на помощь	6	前来帮忙	phrase				B1	daily	Друзья всегда придут на помощь.	朋友们总会来帮忙。	未完成体 приходи́ть на по́мощь	yasno-original	verified
+встать на защиту	4	挺身保护；捍卫	phrase				B2	news	Он встал на защиту обиженного.	他站出来保护受欺负的人。	接 кого / чего	yasno-original	verified
+набрать вес	5	长胖；增重	phrase				B1	daily	За зиму он набрал вес.	一冬天他胖了。	反义：сбро́сить вес	yasno-original	verified
+взять отпуск	3	休假	phrase				B1	business	Я решил взять отпуск в июле.	我决定七月休假。		yasno-original	verified
+уйти в отпуск	4	去休假	phrase				B1	business	Директор ушёл в отпуск до сентября.	经理休假到九月。		yasno-original	verified
+встать на ноги	4	自立；恢复健康	phrase				B2	daily	Молодой человек быстро встал на ноги.	年轻人很快自立了。		yasno-original	verified
+заложить основу	6	奠定基础	phrase				B2	science	Эти открытия заложили основу современной физики.	这些发现奠定了现代物理学的基础。	接 чего	yasno-original	verified
+войти в моду	5	流行起来	phrase				B2	daily	Такие цвета снова вошли в моду.	这些颜色又流行起来了。		yasno-original	verified
+выйти из моды	2	过时	phrase				B2	daily	Длинные юбки вышли из моды.	长裙过时了。		yasno-original	verified
+принять на работу	5	录用；招聘	phrase				B1	business	Компания приняла на работу двух инженеров.	公司录用了两名工程师。		yasno-original	verified
+попасть в беду	4	陷入困境；遭遇不幸	phrase				B2	daily	Доверчивый человек легко попадёт в беду.	轻信的人容易陷入麻烦。		yasno-original	verified
+заключить мир	7	缔结和约	phrase				B2	news	Стороны решили заключить мир.	双方决定缔结和约。		yasno-original	verified
+так что	2	所以；因此	conj				B1	daily	Он опоздал, так что мы ушли без него.	他迟到了，所以我们没等他就走了。		yasno-original	verified
+как только	6	一…就…	conj				B1	daily	Как только он вернётся, позвони мне.	他一回来就给我打电话。		yasno-original	verified
+в то время как	8	当…的时候；而	conj				B2	daily	Она готовила, в то время как дети играли.	孩子们玩的时候她在做饭。		yasno-original	verified
+для того чтобы	8	为了	conj				B1	daily	Он приехал, для того чтобы поговорить с директором.	他来这里是为了和经理谈谈。		yasno-original	verified
+несмотря на то что	8	尽管	conj				B2	daily	Несмотря на то что шёл дождь, мы вышли из дома.	尽管下着雨，我们还是出了门。	旧拼写「не смотря на то что」已废	yasno-original	verified
+тем не менее	9	尽管如此；然而	conj				B2	news	Он устал, тем не менее продолжал работать.	他累了，但仍然继续工作。		yasno-original	verified
+коли	2	既然；如果	conj				C1	literature	Коли ты согласен, начнём работу.	既然你同意，我们就开始吧。	口语 / 旧式	yasno-original	verified
+дабы	2	为了；以便	conj				C1	literature	Говори тише, дабы не разбудить ребёнка.	小声点，以免吵醒孩子。	书面语，后接不定式	yasno-original	verified
+нежели	2	比；较之	conj				C1	literature	Он лучше читает, нежели пишет.	他读得比写得好。	书面语，同 чем	yasno-original	verified
+с тех пор как	8	自从	conj				B2	daily	С тех пор как он уехал, я его не видел.	自从他走了，我就没见过他。		yasno-original	verified
+хотя бы	4	至少；哪怕	particle				B1	daily	Дай мне хотя бы минуту подумать.	至少给我一分钟想想。		yasno-original	verified
+всего лишь	5	只不过；仅仅	particle				B1	daily	Это всего лишь шутка.	这不过是个玩笑。		yasno-original	verified
+чуть не	2	差点儿	particle				B1	daily	Я чуть не опоздал на поезд.	我差点误了火车。		yasno-original	verified
+что за	3	多么…；什么…	particle				B1	daily	Что за странный звук?	这是什么怪声音？	感叹 / 疑问语气	yasno-original	verified
+едва ли	4	未必；几乎不	particle				B2	daily	Едва ли он придёт сегодня.	他今天未必会来。		yasno-original	verified
+всё-таки	3	毕竟；终究	particle				B2	daily	Он всё-таки решил поехать.	他终究还是决定去。	含 ё，stress 在 ё	yasno-original	verified
+аж	1	甚至；竟	particle				C1	daily	Он бежал аж до самой станции.	他一路跑到了车站。	口语，强调程度	yasno-original	verified
+всё же	3	毕竟；还是	particle				B2	daily	Всё же ты был прав.	毕竟你还是对的。	含 ё，stress 在 ё	yasno-original	verified
+в продолжение	10	在…期间；持续	prep				C1	daily	В продолжение часа он молчал.	整整一个小时他都没说话。	接第二格	yasno-original	verified
+в целях	4	为了；以求	prep				B2	news	В целях безопасности вход закрыт.	为了安全，入口关闭。	接第二格	yasno-original	verified
+по мере	5	随着；按	prep				B2	daily	По мере сил мы старались помогать.	我们尽力帮忙。	接第二格：по ме́ре чего	yasno-original	verified
+в силу	4	由于	prep				B2	news	В силу обстоятельств поездка отменилась.	由于情况变化，旅行取消了。	接第二格	yasno-original	verified
+в отличие от	6	与…不同	prep				B2	daily	В отличие от брата, он хорошо плавает.	与哥哥不同，他游泳游得好。	接第二格	yasno-original	verified
+в сравнении с	8	与…相比	prep				B2	daily	В сравнении с прошлым годом доходы выросли.	与去年相比，收入增加了。	接第五格	yasno-original	verified
+за счёт	6	靠；由…承担费用	prep				B2	business	Расходы покрыли за счёт резервного фонда.	费用从储备基金里支出。	接第二格	yasno-original	verified
+со стороны	10	从…方面；从旁观者看	prep				B2	daily	Со стороны это выглядело смешно.	从旁观者看这很可笑。	接第二格	yasno-original	verified
+путём	4	通过；借助	prep				B2	news	Он выучил язык путём постоянного общения.	他通过不断交流学会了这门语言。	含 ё，stress 在 ё；接第二格	yasno-original	verified
+посредством	5	借助；通过	prep				C1	news	Связь поддерживалась посредством радио.	通过无线电保持联系。	接第二格	yasno-original	verified
+в отношении	8	关于；对于	prep				B2	business	Он был вежлив в отношении всех.	他对所有人都很有礼貌。	接第二格	yasno-original	verified
+в качестве	4	作为	prep				B1	business	Он пришёл в качестве наблюдателя.	他作为观察员来了。	接第二格	yasno-original	verified
+необходимо	8	必须	pred				B1	daily	Необходимо вовремя платить налоги.	必须按时缴税。	后接不定式	yasno-original	verified
+невозможно	7	不可能；无法	pred				B1	daily	Без воды невозможно жить.	没有水无法生存。	后接不定式	yasno-original	verified
+обидно	3	遗憾；气人	pred				B1	daily	Обидно, что мы опоздали.	我们迟到了，真遗憾。	后接 что / кому	yasno-original	verified
+досадно	4	可惜；扫兴	pred				B2	daily	Досадно, что праздник отменили.	节日取消了，真扫兴。	后接 что	yasno-original	verified
+неловко	4	不好意思；不自在	pred				B1	daily	Мне неловко за свою ошибку.	我为自己的错误感到不好意思。	接 кому за что	yasno-original	verified
+недостаточно	7	不够；不足	pred				B2	daily	Одной книги недостаточно.	一本书不够。	接第二格	yasno-original	verified
+ого	3	哇；噢	interj				A2	daily	Ого, какой большой дом!	哇，好大的房子！		yasno-original	verified
+вау	2	哇	interj				A2	daily	Вау, как красиво!	哇，真漂亮！	口语 / 借自英语	yasno-original	verified
+боже	2	天哪	interj				B1	daily	Боже, сколько цветов!	天哪，这么多花！	Бо́же мой	yasno-original	verified
+тьфу	4	呸	interj				B2	daily	Тьфу, какая гадость!	呸，真恶心！		yasno-original	verified
+стоп	3	停；且慢	interj				A2	daily	Стоп, дальше нельзя!	停，不能再往前了！	借自英语	yasno-original	verified
+караул	5	救命啊	interj				B2	daily	Караул, пожар!	救命啊，着火了！	呼救用语	yasno-original	verified
+который	4	哪个；那个	pron				A1	daily	Дом, который стоит на углу, очень старый.	街角那栋房子很旧。	关系代词	yasno-original	verified
+никакой	6	任何…都不；没有	pron				B1	daily	Никакой разницы я не вижу.	我看不出任何差别。	与否定词连用	yasno-original	verified
+ничей	4	不属于任何人的	pron				B2	daily	Эта книга ничья, можешь взять.	这本书没主，你可以拿走。		yasno-original	verified
+некто	2	某人；有人	pron				C1	literature	Некто оставил записку на столе.	有人在桌上留了张条子。	只有第一格	yasno-original	verified
+кое-кто	2	有些人；某些人	pron				B2	daily	Кое-кто уже ушёл.	有些人已经走了。	含连字符	yasno-original	verified
+тридцать	3	三十	num				A1	daily	В классе тридцать учеников.	班上有三十个学生。		yasno-original	verified
+полтора	7	一个半（阳性 / 中性）	num				B1	daily	Мы ждали полтора часа.	我们等了一个半小时。	阴性 полторы́	yasno-original	verified
+оба	1	两个（阳性 / 中性）	num				A2	daily	Оба друга пришли на встречу.	两个朋友都来赴约了。	阴性 о́бе	yasno-original	verified
+обе	1	两个（阴性）	num				A2	daily	Обе девочки хорошо поют.	两个女孩都唱得好。	阳性 / 中性 о́ба	yasno-original	verified
+одиннадцатый	3	第十一	num				A2	daily	Он живёт на одиннадцатом этаже.	他住在十一楼。	序数词	yasno-original	verified
+двадцатый	6	第二十	num				A2	daily	Двадцатый век изменил мир.	二十世纪改变了世界。	序数词	yasno-original	verified
+сотый	2	第一百	num				B2	daily	Он стал сотым посетителем музея.	他成了博物馆的第一百位参观者。	序数词	yasno-original	verified
+тысячный	2	第一千	num				B2	daily	Тысячный посетитель получил подарок.	第一千位参观者得到了礼物。	序数词	yasno-original	verified
